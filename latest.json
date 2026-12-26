@@ -1,6 +1,6 @@
 {
- "version": "5.8.1",
- "notes": "- The update window and every other window stay inside the screen. Long ones scroll, and their buttons stay in view.\n",
+ "version": "5.8.2",
+ "notes": "- Last played counts from when you stopped playing, and the time keeps up by itself.\n- Only the controller you are really using is announced and counted.\n- The first screen shows just the last game you played.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1366,15 +1366,15 @@
   },
   {
    "path": "source/engine.go",
-   "sha256": "1484cdf61f84f850767ccc10b89caaf2f55dd6b9c8b09d3fec974a1707ec2f0e",
-   "size": 5310,
-   "packed": 2110
+   "sha256": "6cfbefbd7cb80e46fecfe20bb80002b6e602f1a8e1ad2d25952ceab7bcd09530",
+   "size": 5344,
+   "packed": 2111
   },
   {
    "path": "source/extras.go",
-   "sha256": "d991b951a71eee108d6549326434010a1893e1f1825dbf81a465221066e6f013",
-   "size": 3888,
-   "packed": 1541
+   "sha256": "daf539ca5a25ca4c732dddc5bbd67c226c4cc1475125f88e00c9bec6dcb42966",
+   "size": 3988,
+   "packed": 1586
   },
   {
    "path": "source/feed.go",
@@ -1408,7 +1408,7 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "890147a0ce85e364ba4dcc3107b61b5907bc8704fc2b9a6610bf315f7cc9b237",
+   "sha256": "2d1f348b574cd8c3ac15669e1e58180bc0a6734533b92aee6e980d8e591deef9",
    "size": 39149,
    "packed": 37673
   },
@@ -1444,15 +1444,15 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "b1d115cfe2a1140c468b14988e35e964c31aeb0fd16936c3fe71e0ff46f624a9",
+   "sha256": "25378aaf0d45265965ed89ace5927fa43339d97385d91b92141dce86bd3591a2",
    "size": 29452,
    "packed": 9043
   },
   {
    "path": "source/native.go",
-   "sha256": "23620c61d2e95a745487c099e5e1841d28e56d0c808fed6de65bdae13632ae0f",
-   "size": 16488,
-   "packed": 6066
+   "sha256": "2cfe328fd337a56f380897c424025c9f844f52f454977354a78b59ef5f00f3a0",
+   "size": 16638,
+   "packed": 6100
   },
   {
    "path": "source/openfile.go",
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "c24ef98726ba96619ac5a297efb488cfdddb025cb9099be6d231e01c779b84b2",
-   "size": 110626,
-   "packed": 37410
+   "sha256": "06c188126e24fa5d5e367dee2e08beafd9a3a4a9e2422207695fa03ea6b8690b",
+   "size": 111374,
+   "packed": 37690
   },
   {
    "path": "source/web/chat.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "70585f5b76c881bc4aaea51f84cb3a4f35f91ecc03d4d5315c8460a0c771fe39",
-   "size": 15704,
-   "packed": 5738
+   "sha256": "16ddadc19c1d4ec0d2d752c39f3b81ebf8e6708b53619b8a4be8fb3400df429e",
+   "size": 16054,
+   "packed": 5829
   },
   {
    "path": "source/web/notes.js",
@@ -2044,7 +2044,7 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "38dd9f05f17d7b33f5a2d69a136aefe25b3237cf3b762eddf72ac267e906e153",
+   "sha256": "3f7c52acf8564452070e1494910fa219f7ad8e54e3dbbdd39a6f3f88fd48f943",
    "size": 67892,
    "packed": 14475
   },
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "2d43bbefcfbef1ff36073675297f488151c08ee34738629a0a3dff64b292e472",
-   "size": 28625920,
-   "packed": 22202727
+   "sha256": "67169212e048c541d3f7237a1db68fee82eea5ec664e5d4a810c611edde09599",
+   "size": 28627968,
+   "packed": 22203360
   }
  ]
 }
