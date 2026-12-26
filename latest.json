@@ -1,6 +1,6 @@
 {
- "version": "5.8.0",
- "notes": "- Parties. Up to eight people talk with each other, whether they are playing, browsing or doing nothing. Friends can join by themselves.\n- Notifications. Messages, invitations and friend requests show up while you play, wait at the bell, and can appear in Windows too.\n- Your own profile picture, next to your name everywhere friends see you.\n- Find friends by their PlayStation name or gamertag, if they let themselves be found, and see their picture first.\n- Quality presets from Low to Ultra. Joydrome picks one for your computer, and you can change it for everything or per console.\n- Numbers on the screen: frames per second, slow moments and more. Settings \u003e Picture and sound, or F7.\n- Less delay between button and picture on NES, SNES, Master System and Genesis.\n- Real accounts: sign in with Microsoft for your gamertag and picture, and get your PlayStation name through Discord. Each appears once it is switched on for Joydrome.\n- Forgot your password? A recovery email can bring you back, once it is switched on for Joydrome.\n- Games fill the whole screen on every console. No more glow around the edges. Black bars a game draws itself can be removed under Picture and sound.\n- High picture quality costs much less: the graphics card shrinks each picture to your screen first.\n- The Look page could stop opening after you had been on other settings pages.\n- PS3 online looked like a PlayStation sign-in. It is a separate fan network, and the page says so now. It also stops you if you type your PlayStation email there.\n",
+ "version": "5.8.1",
+ "notes": "- The update window and every other window stay inside the screen. Long ones scroll, and their buttons stay in view.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1408,9 +1408,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "0adbebae4d2ec5879530720151693a8476d62a3c4b28a131726a2df43f436225",
+   "sha256": "890147a0ce85e364ba4dcc3107b61b5907bc8704fc2b9a6610bf315f7cc9b237",
    "size": 39149,
-   "packed": 37672
+   "packed": 37673
   },
   {
    "path": "source/import.go",
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "d38600759156c09b2f98638c55f2ff74551ab8d85e47838f7477cd682854dc84",
+   "sha256": "b1d115cfe2a1140c468b14988e35e964c31aeb0fd16936c3fe71e0ff46f624a9",
    "size": 29452,
    "packed": 9043
   },
@@ -1576,9 +1576,9 @@
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "bea0a9b97e3c8e8767eb67b62851e3e1258d3f61192329ae53153ba63b9fa01f",
-   "size": 12404,
-   "packed": 4599
+   "sha256": "b1290ec14de491d12c64e03e79dbb49c7b0301458a27da18b75f86f0a82b87e9",
+   "size": 12452,
+   "packed": 4620
   },
   {
    "path": "source/web/crew.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "3d98d764431ee1d9b52d47cdd3898cc1cd7da2dd48db008476a863ab007ac9f9",
-   "size": 15443,
-   "packed": 5671
+   "sha256": "70585f5b76c881bc4aaea51f84cb3a4f35f91ecc03d4d5315c8460a0c771fe39",
+   "size": 15704,
+   "packed": 5738
   },
   {
    "path": "source/web/notes.js",
@@ -2044,9 +2044,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "2fdf53a57c23e9d277fb0f2e14e5bff70257e95578be6107c2bed7bc485601e8",
-   "size": 67238,
-   "packed": 14299
+   "sha256": "38dd9f05f17d7b33f5a2d69a136aefe25b3237cf3b762eddf72ac267e906e153",
+   "size": 67892,
+   "packed": 14475
   },
   {
    "path": "source/web/sound.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "c3baa862219a496069a3f5a293a57c1dff0e02ef13cd7e3ce58bcb9b224c39ed",
-   "size": 28624896,
-   "packed": 22202415
+   "sha256": "2d43bbefcfbef1ff36073675297f488151c08ee34738629a0a3dff64b292e472",
+   "size": 28625920,
+   "packed": 22202727
   }
  ]
 }
