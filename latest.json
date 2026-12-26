@@ -1,12 +1,12 @@
 {
- "version": "5.7.0",
- "notes": "- Quick Resume. Pick a game and you are back in the exact moment you left it, even if you just closed the window. Switch between games from the pause menu.\n- Rewind. Hold Select + L1, or Backspace, to go back in time. For consoles up to the PS1.\n- Clips and screenshots. Select + Square keeps the last 30 seconds, Select + Triangle takes a picture. They have their own section, and you can send them to friends.\n- Challenges. Send friends the exact moment you are in and see who does it best.\n- Messages, quick phrases and voice chat with friends, also while you play.\n- Your phone can be a controller. Scan a code and play, up to four phones.\n- Party night. Quick rounds from different games with one score for everyone, under Friends.\n- RetroAchievements. Sign in with your free account from their site and earn real achievements in older games.\n- Favorites, collections, sorting and search, in the Games section. Or press / on the keyboard.\n- Art around older games in place of the black bars: old television, handheld, arcade cabinet and more. Choose it under Picture and sound, or per console under Look.\n- Menu music with a tune for every menu style, and sound packs.\n- Showcase. Leave Joydrome alone for five minutes and it plays your clips, like a machine in an arcade.\n- Cheat codes for each game, for playing by yourself.\n- Fast forward has a shortcut too: Select + R1, or Tab. All shortcuts are in Settings \u003e While you play.\n",
+ "version": "5.8.0",
+ "notes": "- Parties. Up to eight people talk with each other, whether they are playing, browsing or doing nothing. Friends can join by themselves.\n- Notifications. Messages, invitations and friend requests show up while you play, wait at the bell, and can appear in Windows too.\n- Your own profile picture, next to your name everywhere friends see you.\n- Find friends by their PlayStation name or gamertag, if they let themselves be found, and see their picture first.\n- Quality presets from Low to Ultra. Joydrome picks one for your computer, and you can change it for everything or per console.\n- Numbers on the screen: frames per second, slow moments and more. Settings \u003e Picture and sound, or F7.\n- Less delay between button and picture on NES, SNES, Master System and Genesis.\n- Real accounts: sign in with Microsoft for your gamertag and picture, and get your PlayStation name through Discord. Each appears once it is switched on for Joydrome.\n- Forgot your password? A recovery email can bring you back, once it is switched on for Joydrome.\n- Games fill the whole screen on every console. No more glow around the edges. Black bars a game draws itself can be removed under Picture and sound.\n- High picture quality costs much less: the graphics card shrinks each picture to your screen first.\n- The Look page could stop opening after you had been on other settings pages.\n- PS3 online looked like a PlayStation sign-in. It is a separate fan network, and the page says so now. It also stops you if you type your PlayStation email there.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
-   "sha256": "de85993a127715e4fc4dc7cd2b41ea792f3acdd2e2d232a2146a43c1e00b0200",
-   "size": 374784,
-   "packed": 190966
+   "sha256": "1c5f143c9f88e3ac6ad2859b3be55eb830255d4602307f968a59b04896ee2719",
+   "size": 378880,
+   "packed": 192804
   },
   {
    "path": "engine/fceumm_libretro.dll",
@@ -640,9 +640,9 @@
   },
   {
    "path": "source/engine/corehost.c",
-   "sha256": "fc2a01a59438b242ecef0b06bd34ccb7992303dfe3f17580cbcc452656698354",
-   "size": 39622,
-   "packed": 13055
+   "sha256": "e9e4c5e3dd27aa55c2b6bf1cb6f23a3abd8e8d83b1d0e46566f702c1d098adb3",
+   "size": 42849,
+   "packed": 14043
   },
   {
    "path": "source/engine/gambatte-joydrome.patch",
@@ -1354,9 +1354,9 @@
   },
   {
    "path": "source/engine/vk.h",
-   "sha256": "ad4ca71af72cd507b45abe15e6d55130449e244a2dd5e63550163f720f5c69ad",
-   "size": 12761,
-   "packed": 4313
+   "sha256": "05cef25a68f6d35522f3f69c41e60a50dcd5e20107668c08bd28831fd9244261",
+   "size": 16482,
+   "packed": 5207
   },
   {
    "path": "source/engine/vulkan/libretro_vulkan.h",
@@ -1372,9 +1372,9 @@
   },
   {
    "path": "source/extras.go",
-   "sha256": "aeb147a2b7229138bd2bca69e3ac74d2274f57dac7bcc5e668abc608cb210e26",
+   "sha256": "d991b951a71eee108d6549326434010a1893e1f1825dbf81a465221066e6f013",
    "size": 3888,
-   "packed": 1540
+   "packed": 1541
   },
   {
    "path": "source/feed.go",
@@ -1408,7 +1408,7 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "ee3c6cfdb9e706529bf095bd71df293cd5f50645e254e0289b589bdf481637e2",
+   "sha256": "0adbebae4d2ec5879530720151693a8476d62a3c4b28a131726a2df43f436225",
    "size": 39149,
    "packed": 37672
   },
@@ -1437,16 +1437,22 @@
    "packed": 1128
   },
   {
+   "path": "source/links.go",
+   "sha256": "a86fc109024cf3709724f449a0f514c4ffe3543387037b01a936ff8a3b3d7162",
+   "size": 17718,
+   "packed": 6123
+  },
+  {
    "path": "source/main.go",
-   "sha256": "9eda39f54b4350c8a77986b5a36d4c865ded736ecb5307e18df55c826a159c54",
-   "size": 29047,
-   "packed": 8965
+   "sha256": "d38600759156c09b2f98638c55f2ff74551ab8d85e47838f7477cd682854dc84",
+   "size": 29452,
+   "packed": 9043
   },
   {
    "path": "source/native.go",
-   "sha256": "8bd81ae8893a6b31a629ff2b8b520b17037a847a88a0f594b5de20d67dc80dd5",
-   "size": 16336,
-   "packed": 6016
+   "sha256": "23620c61d2e95a745487c099e5e1841d28e56d0c808fed6de65bdae13632ae0f",
+   "size": 16488,
+   "packed": 6066
   },
   {
    "path": "source/openfile.go",
@@ -1534,33 +1540,39 @@
   },
   {
    "path": "source/web/account.js",
-   "sha256": "4bfb4706ca0ba1aa63ba4392d9bb8d135a11724e0505737499daf915a6088bd4",
-   "size": 16570,
-   "packed": 6040
+   "sha256": "cdc8c362f1bcd88f25e3a5581c3a77b3ae03094b195fc092e5e4ec9497cfbd69",
+   "size": 17055,
+   "packed": 6244
+  },
+  {
+   "path": "source/web/accounts.js",
+   "sha256": "f971ea9088ed649f076cb8344fcbc4e7716574451bbe7d0b72cd0ab829739fc6",
+   "size": 12888,
+   "packed": 4281
   },
   {
    "path": "source/web/app.css",
-   "sha256": "7a2338d5178d4428a84eb1792ffb63286cdca885ce56618ae69c7cd9e4bc2f18",
-   "size": 16775,
-   "packed": 4412
+   "sha256": "afd08c4f05c13eab0386b3f6810d748e606bc16de3e3beb2c8445f2d1a01ba02",
+   "size": 16967,
+   "packed": 4454
   },
   {
    "path": "source/web/app.js",
-   "sha256": "807d857d2ee939e26b7d5fed04b9e4e3a5fbf3b0ae78592a08f3beea9e4b57a4",
-   "size": 109208,
-   "packed": 36816
+   "sha256": "c24ef98726ba96619ac5a297efb488cfdddb025cb9099be6d231e01c779b84b2",
+   "size": 110626,
+   "packed": 37410
   },
   {
    "path": "source/web/chat.js",
-   "sha256": "6cc99f39f67366a63fcc34f8331a0190755bdb45598d2fe0df4b9b7977d3a38d",
-   "size": 11664,
-   "packed": 4111
+   "sha256": "e5ae5e6448d7489a272c84c798ff01f7c4b508a429a9c3d4e441000f94e2c093",
+   "size": 11806,
+   "packed": 4122
   },
   {
    "path": "source/web/clips.js",
-   "sha256": "50d8a2ba0e9d9870a45ee200e1890169ee68b504957763c9a8a8c910a7ec76c0",
-   "size": 18734,
-   "packed": 6962
+   "sha256": "c07190824a9a9bea19c201379dbc034faf7b4ab28bd6de7838c034ff6465adab",
+   "size": 18780,
+   "packed": 6983
   },
   {
    "path": "source/web/controls.js",
@@ -1569,10 +1581,16 @@
    "packed": 4599
   },
   {
+   "path": "source/web/crew.js",
+   "sha256": "e3bc3eb7b5857e49cf12ed1fb6ab27aeee01b8655d11678662b80b1d2eeecfab",
+   "size": 23446,
+   "packed": 7767
+  },
+  {
    "path": "source/web/dares.js",
-   "sha256": "d3eedcfa2ee7beaaed666858e35d9f1e893d868d63e3ca0d2a9bad2252c35362",
-   "size": 15568,
-   "packed": 5395
+   "sha256": "916cf261b4eeb816f0adb551e04d5af754ac921f70cedc27a30de18b730211b4",
+   "size": 16511,
+   "packed": 5684
   },
   {
    "path": "source/web/ejs/LICENSE.txt",
@@ -1713,6 +1731,12 @@
    "packed": 840
   },
   {
+   "path": "source/web/faces.js",
+   "sha256": "b7974fec9b88524a700377bc252c32c634774b14b9bbe324b69ed8c0f5ba6c95",
+   "size": 5962,
+   "packed": 2740
+  },
+  {
    "path": "source/web/files.js",
    "sha256": "aca3fd488ba84ac93c297ac20cdb2507e3f24ac82a63cc85f932eeb64705a65f",
    "size": 13763,
@@ -1798,9 +1822,9 @@
   },
   {
    "path": "source/web/friends.js",
-   "sha256": "d3e52c3a853938c14e28b59f0cf9629c949acd6a5a4fab9bc01b7c96216df6e5",
-   "size": 33797,
-   "packed": 11024
+   "sha256": "5ab41458a5bc8a121b323a002ebb5bcb54921d10f93a1cba1de34a71ec214de5",
+   "size": 36299,
+   "packed": 11851
   },
   {
    "path": "source/web/icon.svg",
@@ -1852,9 +1876,9 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "14d9a723fdf91a8967c0cc2d46de76e4d863de361685e7a33789732c92837985",
-   "size": 2737,
-   "packed": 865
+   "sha256": "d2a45efef3d17fb1ff682dada644ea03a0d14201d12d2753cc70e5a32bd241d7",
+   "size": 3099,
+   "packed": 921
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -1894,27 +1918,27 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "a55b13ce385cc41a334e249449eb4311798b2e70dac0e92a87a6faa4505873e1",
-   "size": 14840,
-   "packed": 5231
+   "sha256": "bff9f4d8747c1780c3900846f9d4ed86cfbd87f279bc5c1e826e6adc576a63e8",
+   "size": 14958,
+   "packed": 5263
   },
   {
    "path": "source/web/moments.js",
-   "sha256": "e888b91673b63844b3a0490369a388370bfba2a233720d633b5d6ddc92f7b332",
-   "size": 16286,
-   "packed": 6085
+   "sha256": "08fa5b042e936c3a98a797e519613bd61b78db20680b7de971596563b7cca29e",
+   "size": 16516,
+   "packed": 6188
   },
   {
    "path": "source/web/music.js",
-   "sha256": "ee5882eb94023f9da4b76abbde3da60093eee78fb9f71f7a45149183db77bddc",
-   "size": 9328,
-   "packed": 3683
+   "sha256": "527caa525fcbcd3d978962ade6cdcd86a2d347a33e9dd12603d89f61cca777c2",
+   "size": 9340,
+   "packed": 3687
   },
   {
    "path": "source/web/native.js",
-   "sha256": "63240fa37ed710eece7305346b96f6bf844f4742d3dd3aab73fe6a8ce0079e1e",
-   "size": 30152,
-   "packed": 11284
+   "sha256": "4a6fdd6e16dc623f929ba729a6a6198996e88a00cbbc871dc859d4f45287511f",
+   "size": 30884,
+   "packed": 11544
   },
   {
    "path": "source/web/net.js",
@@ -1924,15 +1948,21 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "e99d3a2184096077424f022c1458cc1c0c2aaba83493dba8c13fff2d54e66a41",
-   "size": 13616,
-   "packed": 5041
+   "sha256": "3d98d764431ee1d9b52d47cdd3898cc1cd7da2dd48db008476a863ab007ac9f9",
+   "size": 15443,
+   "packed": 5671
+  },
+  {
+   "path": "source/web/notes.js",
+   "sha256": "e8fd9303769f93032b5c409d0d0e0f6278d22c1a736b8a59ddfab9cfd126ae20",
+   "size": 5096,
+   "packed": 2102
   },
   {
    "path": "source/web/online.js",
-   "sha256": "a858edc18a9d808297620e45380481d582c150ef085b12fd595558b9dbdc6155",
-   "size": 26542,
-   "packed": 8581
+   "sha256": "59e620a6000553e18703d5bb251e09e3b25e554d5afd4c683ceeb0291e3fc3d8",
+   "size": 26677,
+   "packed": 8618
   },
   {
    "path": "source/web/pad.html",
@@ -1966,15 +1996,21 @@
   },
   {
    "path": "source/web/players.js",
-   "sha256": "6c23c3dd387dbffd1a69572d30e7c44b31c4d7ba81684ad7b3ae70b3f97dbde1",
-   "size": 20006,
-   "packed": 6741
+   "sha256": "e0709498ab38d4c7a7a0ace449aaa687b75eebef46a4beed8ee6f743ba263450",
+   "size": 20023,
+   "packed": 6752
   },
   {
    "path": "source/web/progress.js",
    "sha256": "20f6349625b1583fbe4d57f5348f6b38009aeeddaf19cabcb8fa74990acbce5d",
    "size": 11301,
    "packed": 4230
+  },
+  {
+   "path": "source/web/quality.js",
+   "sha256": "0f51c3195840b08168ca768df1eab0d100971bba0f12199ef92f533436d796c2",
+   "size": 13896,
+   "packed": 5643
   },
   {
    "path": "source/web/scene.js",
@@ -2008,9 +2044,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "b53e83bc9658b3af91dc29c016d94c275fc469d29c06a394dec0a63e91f6b882",
-   "size": 62890,
-   "packed": 13457
+   "sha256": "2fdf53a57c23e9d277fb0f2e14e5bff70257e95578be6107c2bed7bc485601e8",
+   "size": 67238,
+   "packed": 14299
   },
   {
    "path": "source/web/sound.js",
@@ -2032,15 +2068,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "29a873144b3fdbacdb04999334ddfa4b64406fea11465b685472a7f7354b600d",
-   "size": 9505,
-   "packed": 3996
+   "sha256": "4b613beae6d49a1a25c78872a9e608aabb15247df0c3103a20242f467b9ea3e1",
+   "size": 9947,
+   "packed": 4152
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "e60c4efbc6256471b311f3a2ebe9d210a267e11a4a172688102a862f0df10acb",
-   "size": 28490240,
-   "packed": 22152483
+   "sha256": "c3baa862219a496069a3f5a293a57c1dff0e02ef13cd7e3ce58bcb9b224c39ed",
+   "size": 28624896,
+   "packed": 22202415
   }
  ]
 }
