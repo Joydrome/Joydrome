@@ -1,12 +1,12 @@
 {
- "version": "5.6.1",
- "notes": "- Joydrome knows its own page on GitHub now. New versions arrive by themselves, with nothing to paste or set up.\n- An update only downloads the files that changed, so most are much smaller.\n",
+ "version": "5.7.0",
+ "notes": "- Quick Resume. Pick a game and you are back in the exact moment you left it, even if you just closed the window. Switch between games from the pause menu.\n- Rewind. Hold Select + L1, or Backspace, to go back in time. For consoles up to the PS1.\n- Clips and screenshots. Select + Square keeps the last 30 seconds, Select + Triangle takes a picture. They have their own section, and you can send them to friends.\n- Challenges. Send friends the exact moment you are in and see who does it best.\n- Messages, quick phrases and voice chat with friends, also while you play.\n- Your phone can be a controller. Scan a code and play, up to four phones.\n- Party night. Quick rounds from different games with one score for everyone, under Friends.\n- RetroAchievements. Sign in with your free account from their site and earn real achievements in older games.\n- Favorites, collections, sorting and search, in the Games section. Or press / on the keyboard.\n- Art around older games in place of the black bars: old television, handheld, arcade cabinet and more. Choose it under Picture and sound, or per console under Look.\n- Menu music with a tune for every menu style, and sound packs.\n- Showcase. Leave Joydrome alone for five minutes and it plays your clips, like a machine in an arcade.\n- Cheat codes for each game, for playing by yourself.\n- Fast forward has a shortcut too: Select + R1, or Tab. All shortcuts are in Settings \u003e While you play.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
-   "sha256": "97acc4ec5be05eeb16101fb69090c9a0848ec4ffc84f2ef956433f3d75b82876",
-   "size": 71168,
-   "packed": 37410
+   "sha256": "de85993a127715e4fc4dc7cd2b41ea792f3acdd2e2d232a2146a43c1e00b0200",
+   "size": 374784,
+   "packed": 190966
   },
   {
    "path": "engine/fceumm_libretro.dll",
@@ -627,6 +627,12 @@
    "packed": 2436
   },
   {
+   "path": "source/clips.go",
+   "sha256": "1a620c493a8e69137fa6758551955c1e8dd2323e725b901dc990cdd4896634d2",
+   "size": 4709,
+   "packed": 1865
+  },
+  {
    "path": "source/disc.go",
    "sha256": "272a314f580924c48b1a41deb2ecd09a95e9de32423745b8dd26920f790968de",
    "size": 10736,
@@ -634,9 +640,9 @@
   },
   {
    "path": "source/engine/corehost.c",
-   "sha256": "9ae8614bef22f93aa7c8a093cb3f30e1320ad84a8ccdcaf42e95a18b4cbae1fb",
-   "size": 35289,
-   "packed": 11614
+   "sha256": "fc2a01a59438b242ecef0b06bd34ccb7992303dfe3f17580cbcc452656698354",
+   "size": 39622,
+   "packed": 13055
   },
   {
    "path": "source/engine/gambatte-joydrome.patch",
@@ -693,6 +699,12 @@
    "packed": 5281
   },
   {
+   "path": "source/engine/licenses/mp4-muxer.txt",
+   "sha256": "75c54aae7ef6ad652f684f9dd3b71e4dcef86ccebd88cf441ceed7f5eec037c5",
+   "size": 1065,
+   "packed": 656
+  },
+  {
    "path": "source/engine/licenses/noble.txt",
    "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
    "size": 1109,
@@ -723,6 +735,12 @@
    "packed": 6937
   },
   {
+   "path": "source/engine/licenses/rcheevos.txt",
+   "sha256": "bf820c034966a3b6be050bb85f94ec841a0b972bd5d477e362337d0574b5c219",
+   "size": 1078,
+   "packed": 664
+  },
+  {
    "path": "source/engine/licenses/snes9x.txt",
    "sha256": "70efeee282d82a6e9d26aeed5466d08c632369858371dc6a4644c8dcedc2be78",
    "size": 7047,
@@ -747,6 +765,594 @@
    "packed": 506
   },
   {
+   "path": "source/engine/ra.h",
+   "sha256": "0d20354359dcc976f0385dd72ecd5386250083d212b5cce1017aa9efa09a12bb",
+   "size": 6443,
+   "packed": 2394
+  },
+  {
+   "path": "source/engine/rcheevos/LICENSE",
+   "sha256": "bf820c034966a3b6be050bb85f94ec841a0b972bd5d477e362337d0574b5c219",
+   "size": 1078,
+   "packed": 664
+  },
+  {
+   "path": "source/engine/rcheevos/include/module.modulemap",
+   "sha256": "34c639d6d41252c49a6fdbf298669b7826baeac3412770ccdf967d12cd235f70",
+   "size": 1282,
+   "packed": 268
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_api_editor.h",
+   "sha256": "fee5ef463ec2595a71a5bfb325a798153877f885c9cad1de6ee1891a521139a1",
+   "size": 14236,
+   "packed": 1854
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_api_info.h",
+   "sha256": "5c553b7dd109e854b3d3bfbecb9fb69b56cf922c25f88d04d9fe9bb162410f2a",
+   "size": 11489,
+   "packed": 1845
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_api_request.h",
+   "sha256": "2d27109deb502ed447cb821815a04c30bec37b90b1016f805960efc056a2d9bc",
+   "size": 2133,
+   "packed": 840
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_api_runtime.h",
+   "sha256": "34d22b460b8ac02c9d66d5f6e14020d815d00954a811ba9ae41c0d3a0c05a8ab",
+   "size": 16451,
+   "packed": 2658
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_api_user.h",
+   "sha256": "bdb866fe0a865eea2697fda384c724e42bb496a417104d8654aab45f9b3a5c67",
+   "size": 10306,
+   "packed": 1697
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_client.h",
+   "sha256": "25a9302e5b840f05c5ea89b0d95a7a8e3fe59757293cad294326c0cccad77629",
+   "size": 36930,
+   "packed": 6812
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_client_callbacks.h",
+   "sha256": "9c87c09a9b0ef8dd3575d9d13b6b10ce4d9073f49addad4cad04000f8db8ef6a",
+   "size": 1702,
+   "packed": 648
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_client_raintegration.h",
+   "sha256": "8b4f9eaa7b16f024e5616cc32aecad7bb6be69bdf011a95ea63871c872509d91",
+   "size": 4403,
+   "packed": 1108
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_consoles.h",
+   "sha256": "73c1178e501692a11fb702eb1d90d25a7c47ed1d02678c619bc087c9755b132b",
+   "size": 4517,
+   "packed": 1458
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_error.h",
+   "sha256": "b8d8214fe7ed4c0bb86420f1bfc4c4cb63548907b2c1001fea2083a55554763a",
+   "size": 1610,
+   "packed": 627
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_export.h",
+   "sha256": "9683f979bb152781677ffd952a68fdddcb5d951eb227e96a2d1f7fd0feb3be62",
+   "size": 3081,
+   "packed": 989
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_hash.h",
+   "sha256": "cd97feb2325c98cc3c8415da8b5b171d7be03751f35c1f207c19162f4d6c9fe1",
+   "size": 8796,
+   "packed": 2107
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_runtime.h",
+   "sha256": "d10863351b73cbfac8de324571075297654062dad126d677c81cc1d717d0a994",
+   "size": 5968,
+   "packed": 1226
+  },
+  {
+   "path": "source/engine/rcheevos/include/rc_util.h",
+   "sha256": "12840744dcca64ffd2e5f0a1c92fca2e235236edd5a66d8787d1d26189254344",
+   "size": 1445,
+   "packed": 580
+  },
+  {
+   "path": "source/engine/rcheevos/include/rcheevos.h",
+   "sha256": "793d0d3a84d0f91507cfd606e0d69b4bcf431db0c3f8c3416a8473c76e54b3a7",
+   "size": 113,
+   "packed": 104
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_common.c",
+   "sha256": "3940242026398792f0cf856f6f4ab9579c839312ada74a7b54cd35907127e5ea",
+   "size": 48385,
+   "packed": 9301
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_common.h",
+   "sha256": "0e5a049b8dd87273d8a824fa38596b7e925a0973024ad2d1318e5565f7525d5e",
+   "size": 5826,
+   "packed": 1055
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_editor.c",
+   "sha256": "5ec75e98e44da22deaa53844831725c0207b643a3bd301b882117bfbb3ccecdf",
+   "size": 27523,
+   "packed": 3878
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_info.c",
+   "sha256": "a97ccb95a8e027fc87ba01d758a05e94c4fa69b50533a5ca01f9571d5ec425f2",
+   "size": 24877,
+   "packed": 3372
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_runtime.c",
+   "sha256": "bf10b2ef4f61340ab7043b473093820ef468d180faa6bfa8c2ee9473a1591e25",
+   "size": 38912,
+   "packed": 5686
+  },
+  {
+   "path": "source/engine/rcheevos/src/api/rc_api_user.c",
+   "sha256": "ff1a5b5a047a5155791f65915b05e5091cde00cf9a0940936bc437238ba8711b",
+   "size": 19191,
+   "packed": 2862
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client.c",
+   "sha256": "603a10d660bdcc3de775f2fa2924a7ddab6bc75d50e1c773b4457cc40e829551",
+   "size": 20739,
+   "packed": 4395
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client.vcxproj",
+   "sha256": "162ae1cef322a3d236d3d5879cf516c50425e529c3c5c5a959a80718a80dba99",
+   "size": 7434,
+   "packed": 1287
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client.vcxproj.filters",
+   "sha256": "cca7457abbb7885d486409795522d746b9c92437f3b520f3eb973672e912db9b",
+   "size": 11578,
+   "packed": 1315
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_async.c",
+   "sha256": "ce665f3a5e36c0c77b1aa49290aabb015c4f4861be6d9d5542a280bde236ca79",
+   "size": 2722,
+   "packed": 722
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_async.h",
+   "sha256": "29fff40dca25f46171c2fc0b630addfe4acd5300aff009877e8d77568ccc1149",
+   "size": 2387,
+   "packed": 579
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_do_frame.c",
+   "sha256": "0eaf1d98a74bfcc86c4bf9489db3deb4c5864ab788e85b9a37ac9e9f31da3ae0",
+   "size": 75469,
+   "packed": 12214
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_do_frame.h",
+   "sha256": "44ab9b7100ad30dbbfab938880983dce721e6f5b2fb7eacce4bbeec47f262870",
+   "size": 4514,
+   "packed": 1138
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_external.c",
+   "sha256": "a7e479db74d6d82ca95eae49c9113ea240f4a5b379c79187c2f1e71649fe5c0a",
+   "size": 16690,
+   "packed": 2632
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_external.h",
+   "sha256": "cc3ef167537227c7d39c440249b3b08f28d5025300e786ed0df419e0b1badae0",
+   "size": 11269,
+   "packed": 1833
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_external_versions.h",
+   "sha256": "f5967b43b8920e0ca74931975c74909802c56233839800c5861f0600a359a129",
+   "size": 5853,
+   "packed": 901
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_game.c",
+   "sha256": "b44e4101529e2dc82aefae28c65949ff3e643bca95fbb614c171f88a58ccfe56",
+   "size": 61270,
+   "packed": 8995
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_game.h",
+   "sha256": "ab68bc9eb457ae7b1fe60b6a558cf70221caefc3508b6e35307b3df9c9c0741c",
+   "size": 13465,
+   "packed": 2674
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_info.c",
+   "sha256": "41ec5032f04684bbcf43bcfab8a9cd66b8fdbfa2c7ed627000492181fa07f100",
+   "size": 22081,
+   "packed": 2807
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_internal.h",
+   "sha256": "d7cb2ed2ea78cd048f6b4e6968d6f84a0ac47bbd293db414e032b679363891ad",
+   "size": 9777,
+   "packed": 2431
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_load.c",
+   "sha256": "a2d726abcf26d72a9ddc070edaef0834ab1a4e66b7ff5161ac05eab01541f0a7",
+   "size": 70441,
+   "packed": 11925
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_load.h",
+   "sha256": "3d2c790af39f9433aadc24bd9aded684626c6d67e38164dd7b903998c8e3feca",
+   "size": 3672,
+   "packed": 1117
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_raintegration.c",
+   "sha256": "af262f0b68ca7963307fb6731d5f893c86bd250699732c55e4e4ee9b2a318d45",
+   "size": 21785,
+   "packed": 4608
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_raintegration_internal.h",
+   "sha256": "0cdb26cec7749dff297a44094555b8a35135713f7ad90cb18ed95fc5e8ca9aeb",
+   "size": 2909,
+   "packed": 696
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_server.c",
+   "sha256": "72f936dfd8734ec043c3129b33d84521aa0d90d22633cd09f0954c45603145a6",
+   "size": 5091,
+   "packed": 1621
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_server.h",
+   "sha256": "5c0e884f3052af8ffbf522ff02eb99f59efd622db5f144417c14eb7f43a99d5b",
+   "size": 2305,
+   "packed": 711
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_types.natvis",
+   "sha256": "a78dc23c0933413ce9dea87230323b2dda1629dfe2f09d97cc62b8bd7080db6a",
+   "size": 26347,
+   "packed": 2947
+  },
+  {
+   "path": "source/engine/rcheevos/src/client/rc_client_user.c",
+   "sha256": "4702ec187d82b6ea735c6d48a88b28839bcfc92c07845e46b976ff03c1c7e9c1",
+   "size": 9583,
+   "packed": 2020
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/aes.c",
+   "sha256": "fcec65c83dc460e78115a44ddb43c6d89cd0fd79d1cc0c36766acabc2638e0c1",
+   "size": 16910,
+   "packed": 5278
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/aes.h",
+   "sha256": "cf769a50604be6d7a8d940675131c44ce834356ddf090419ae68abb2996b1f68",
+   "size": 1695,
+   "packed": 710
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_cdreader.c",
+   "sha256": "ac6ee3abda9efe3b855b2562f6135b1bf9d999166f121aad42a53d37c18ac630",
+   "size": 25517,
+   "packed": 5463
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash.c",
+   "sha256": "fdc451857cd5b3b6f38290fedf920f1b02c89235676bd505f0429fc750f97747",
+   "size": 49985,
+   "packed": 9551
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash.vcxproj",
+   "sha256": "5dc622addc301c3e356960b9a4d51d6c5771b906e7174a6d7c408ff0871f3991",
+   "size": 2508,
+   "packed": 712
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash.vcxproj.filters",
+   "sha256": "c19a49fa165a725dab50be635a1610c7d39145645d326d9c06a0a51e88775d91",
+   "size": 2310,
+   "packed": 536
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash_disc.c",
+   "sha256": "07fe230a4d4d03e668a98efff21222aa47b1561c275f5bb7c8eb5ccfe039a0a7",
+   "size": 62543,
+   "packed": 12801
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash_encrypted.c",
+   "sha256": "fc94a83444dff9ea56125a335071b242fc74355905c087b9019ddcc3aea960f9",
+   "size": 23701,
+   "packed": 5342
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash_internal.h",
+   "sha256": "c14d0ff4808fb43a5eaad6e858b49b6b8dabeaec81d1cebb9edcafb82fefad7e",
+   "size": 6477,
+   "packed": 1437
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash_rom.c",
+   "sha256": "776c1056eddf4703a4060ea854be6a65e88e1f667de6137866a279d9f04bf768",
+   "size": 18124,
+   "packed": 4228
+  },
+  {
+   "path": "source/engine/rcheevos/src/hash/rc_hash_zip.c",
+   "sha256": "2508a9c0f91b115f8a40f830137888de17e9d72540e83bc5bb297bf793a286b9",
+   "size": 28711,
+   "packed": 7432
+  },
+  {
+   "path": "source/engine/rcheevos/src/libretro/rc_libretro.c",
+   "sha256": "6dd286c610568c75c04a06ecf9cfd2169447643e27cea1205fa423cf410090da",
+   "size": 32838,
+   "packed": 7503
+  },
+  {
+   "path": "source/engine/rcheevos/src/libretro/rc_libretro.h",
+   "sha256": "222d342b041ff3dbebc8723f19f6d30f5d13ccae8e0ee0f56887f4f2d2cb8e50",
+   "size": 4538,
+   "packed": 1044
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_alloc.c",
+   "sha256": "af007681af7e05593a4daffb403d77f59022ebcac2fb8f5fb38649c5a562b559",
+   "size": 13621,
+   "packed": 2962
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_alloc.h",
+   "sha256": "3ed6e731c5d911d83d51cda00a5de8a79b78830cbef4728eef40b713c7a1e0e1",
+   "size": 4011,
+   "packed": 1015
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_condition.c",
+   "sha256": "0a63b7ab9a6e179f44ccced31284e9c2f890cc30a06b3f27019296d992a9a309",
+   "size": 29329,
+   "packed": 5322
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_condition.h",
+   "sha256": "f7ee5424423fa1251b0dbe3a9cf9e62cacb9f8e19b089dd5dce312e0e3f0bad8",
+   "size": 4727,
+   "packed": 1399
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_condset.c",
+   "sha256": "2623a61792d2c44fcc7f8b464bdee8a64dd93e672edb6334b9366a1a01b745ce",
+   "size": 28346,
+   "packed": 5622
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_condset.h",
+   "sha256": "97daa9c79bb3b1a3f5999982335f1a9c9eb6a59f5a3eac3e9afaa1ef2920cf3c",
+   "size": 3144,
+   "packed": 826
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_consoleinfo.c",
+   "sha256": "ea191584518488a3b9ecb6f663c3924a57cf8e816387b0deac493c9c005ea5a9",
+   "size": 62370,
+   "packed": 13780
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_eval_state.h",
+   "sha256": "153db30809da34f587fbb02018dcaa87453cfabb0d170ee13aaf0538fb5fda75",
+   "size": 3391,
+   "packed": 934
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_format.c",
+   "sha256": "8458dc2a0e555420646bf2f80f10277f949a17917628af4c921f920f0c87f769",
+   "size": 9889,
+   "packed": 1768
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_format.h",
+   "sha256": "9ab273596d7c1e93559274c68d7d694346a31f16e916f934b62687b2511ea61f",
+   "size": 2226,
+   "packed": 591
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_lboard.c",
+   "sha256": "f93480541b8292e6a965d23bcf148a75dbf386da45562f8848c2dbf23e93cb40",
+   "size": 9832,
+   "packed": 2198
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_lboard.h",
+   "sha256": "9be96b45ad291ca4ba18e843fdd4b7dc3620ad5cdf04db975bcddc82b3a8b840",
+   "size": 3675,
+   "packed": 1104
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_memref.c",
+   "sha256": "a325b61a1ea35ea735d4cb84f58fb1978c8c04b392abe8a682e758e9c32c2922",
+   "size": 30141,
+   "packed": 6306
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_memref.h",
+   "sha256": "dc1635a8025507eac68cbb63791471c070781cb173c0896b037d3745c8c2a82c",
+   "size": 4063,
+   "packed": 1144
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_modified_memref.h",
+   "sha256": "4f1de1226041060fd7ae32d89dd701c36e7151f25781233edbf11a40214e45b3",
+   "size": 3952,
+   "packed": 977
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_operand.c",
+   "sha256": "f3cb4c7486202e47f0404cec79544404a77ba0b36b681e1d2b200133c7979bf3",
+   "size": 14717,
+   "packed": 3438
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_operand.h",
+   "sha256": "1707259c0c9e9d09a3b8466ad3fd55373591dd57e5a95ff3cc151a38995dc2ca",
+   "size": 4098,
+   "packed": 1177
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_operator.h",
+   "sha256": "9601518d53b7649daef827c256f247f3867b06015d67c2398a88f16c7e8b1333",
+   "size": 1385,
+   "packed": 335
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_parse_state.h",
+   "sha256": "0345416698347d1e450a9060c2124375d9e533cbd1e9093b849bb7f3c85f7956",
+   "size": 4788,
+   "packed": 1354
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_richpresence.c",
+   "sha256": "7a5bd76e1f93a2428f3edc34802e639f2a60917422d1400f6b3d427e41479f9f",
+   "size": 30768,
+   "packed": 7142
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_richpresence.h",
+   "sha256": "8e7e094c0fa6a96b877a51e295300e31efae8253aa2a28232689eb05e29b863a",
+   "size": 5592,
+   "packed": 1457
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_runtime.c",
+   "sha256": "93b1ae3b3a7af3faef66d1c919896d5ed3c8db90a4637f832c4590a657f925a6",
+   "size": 31952,
+   "packed": 5696
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_runtime_progress.c",
+   "sha256": "fbbe3bbc85c54d4b08e092a71ade7efc3f2acec077030a67c5fc4ada374f627b",
+   "size": 36455,
+   "packed": 6244
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_runtime_types.natvis",
+   "sha256": "f1998523bf374d1a2948f92a367c65250a905b51a6fc7372d93cf05ff87a825d",
+   "size": 36055,
+   "packed": 4141
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_trigger.c",
+   "sha256": "9836cc5701b1eb536a7d2c1ef9b50f63c249dfabbf1f6849ed60272c4c2aa832",
+   "size": 10487,
+   "packed": 2676
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_trigger.h",
+   "sha256": "d23a48d73879c23cfc8807768909c9c453e27a65a4fa07ed75ddc9b980500b84",
+   "size": 3757,
+   "packed": 1132
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_typed_value.c",
+   "sha256": "e4a1e1ce6f43e924874f9fdd4ddd372eed59c958108429454701098c0657d877",
+   "size": 13263,
+   "packed": 2107
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_typed_value.h",
+   "sha256": "0a8e7968edcf6cd8f5cbc5218a45e7fba44cc67a55f3a145b24153a340376939",
+   "size": 3267,
+   "packed": 807
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_validate.c",
+   "sha256": "c37a407ab8f290db2504ddd45767de8d2cff966516bc21a8aabda1c6438b0c1e",
+   "size": 55650,
+   "packed": 9657
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_validate.h",
+   "sha256": "f1b84f301bc326da292461276768857af497d91df5ba9fb243ff55b8d063b4b1",
+   "size": 1695,
+   "packed": 368
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_value.c",
+   "sha256": "344157dfededc75131afba5a5781996d03ab8eae03bc1ade82aab280f3b95033",
+   "size": 15538,
+   "packed": 4107
+  },
+  {
+   "path": "source/engine/rcheevos/src/runtime/rc_value.h",
+   "sha256": "a34ed5d955b6b284773c45b95be8b264712853f3a82b6104a3713e8cfca2d1c4",
+   "size": 3929,
+   "packed": 1074
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/md5.c",
+   "sha256": "fd38ee6a43316007d4aa816f23c24a8355c58df106b4c54e43ec44afc55df521",
+   "size": 12439,
+   "packed": 4315
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/md5.h",
+   "sha256": "8341e2a307d7cfaeb816b261d92ce87a07be62e3eb58c98d2c769e75a6e2b959",
+   "size": 3392,
+   "packed": 1611
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/rc_compat.c",
+   "sha256": "0ff1eb764859e63ac1e3376265b5cb9a31d5bc33db35beb7d9f9667473ef04c8",
+   "size": 7438,
+   "packed": 2249
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/rc_compat.h",
+   "sha256": "fd0f4e98a30ad80d5c44514302036fd8072f13479b3e2e00d4f31f875f1c04b6",
+   "size": 3444,
+   "packed": 1289
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/rc_util.c",
+   "sha256": "8e7a44443c9062054ee97bb9c60148ea7f14116a42d525d8abe3835a0a5c9666",
+   "size": 6648,
+   "packed": 2141
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/rc_version.c",
+   "sha256": "210091300446cf20bcbfc8f80c747c543a5a99e143887cf6aff16ab5f5a245a3",
+   "size": 157,
+   "packed": 131
+  },
+  {
+   "path": "source/engine/rcheevos/src/util/rc_version.h",
+   "sha256": "99db64703fd642b32812efe3b6fefb4843a2f1da6352aed3cb0d89cefcaafe0d",
+   "size": 1148,
+   "packed": 355
+  },
+  {
    "path": "source/engine/vk.h",
    "sha256": "ad4ca71af72cd507b45abe15e6d55130449e244a2dd5e63550163f720f5c69ad",
    "size": 12761,
@@ -766,9 +1372,9 @@
   },
   {
    "path": "source/extras.go",
-   "sha256": "7ce5abfe434bb6a23fbf4327b8321257f4ffd3f0fa7a07f52ddafe51b3f58aab",
-   "size": 3802,
-   "packed": 1514
+   "sha256": "aeb147a2b7229138bd2bca69e3ac74d2274f57dac7bcc5e668abc608cb210e26",
+   "size": 3888,
+   "packed": 1540
   },
   {
    "path": "source/feed.go",
@@ -802,9 +1408,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "ab6c0aff4f06dacf85fac35678a30f97dbee25c352167faf1550db14b0268d27",
+   "sha256": "ee3c6cfdb9e706529bf095bd71df293cd5f50645e254e0289b589bdf481637e2",
    "size": 39149,
-   "packed": 37673
+   "packed": 37672
   },
   {
    "path": "source/import.go",
@@ -832,15 +1438,15 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "22b80e58356ac1b70f1b1c3f91ed0f8a12fa0b613f674b9ef5cd7b3e16cd002b",
-   "size": 28384,
-   "packed": 8826
+   "sha256": "9eda39f54b4350c8a77986b5a36d4c865ded736ecb5307e18df55c826a159c54",
+   "size": 29047,
+   "packed": 8965
   },
   {
    "path": "source/native.go",
-   "sha256": "90f95dff8c02a8f7a9041c988edebb4af138ff0d54a2092d005d5db67c96ddde",
-   "size": 14455,
-   "packed": 5347
+   "sha256": "8bd81ae8893a6b31a629ff2b8b520b17037a847a88a0f594b5de20d67dc80dd5",
+   "size": 16336,
+   "packed": 6016
   },
   {
    "path": "source/openfile.go",
@@ -865,6 +1471,18 @@
    "sha256": "f6399d44aea479d183044e2fd99f09efbaa2cdfc98522e51e501cc12704ea60e",
    "size": 6893,
    "packed": 2690
+  },
+  {
+   "path": "source/phone.go",
+   "sha256": "980a15b3b87ff9aa7dc5d11fa62da28f8da6f42a04bb24d5264dd95ea405d77e",
+   "size": 6243,
+   "packed": 2662
+  },
+  {
+   "path": "source/ra.go",
+   "sha256": "37be3b2681010cedca4f8da1a7ecefa0ad0360baf661ec6d6beffc0bee5274e5",
+   "size": 4157,
+   "packed": 1907
   },
   {
    "path": "source/rpcn.go",
@@ -898,9 +1516,9 @@
   },
   {
    "path": "source/sync.go",
-   "sha256": "44ef05951d772aba1679f117d5e34187319b38eed2884f4cd4a5d8642a1c61fe",
-   "size": 6743,
-   "packed": 2525
+   "sha256": "dab54dfa4fa08e317907bd3e1dcf6c5046bb511890217263cad6f379adca7d23",
+   "size": 6955,
+   "packed": 2560
   },
   {
    "path": "source/systems.go",
@@ -916,9 +1534,9 @@
   },
   {
    "path": "source/web/account.js",
-   "sha256": "e00d8623b74e837b918b4bee39c447685deeed198374beba2665ca99bc54f354",
-   "size": 16549,
-   "packed": 6030
+   "sha256": "4bfb4706ca0ba1aa63ba4392d9bb8d135a11724e0505737499daf915a6088bd4",
+   "size": 16570,
+   "packed": 6040
   },
   {
    "path": "source/web/app.css",
@@ -928,15 +1546,33 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "dd4120b84e58d2bc1def700c95afae4af817919c2657c1d61c5a0392649ad8bf",
-   "size": 105154,
-   "packed": 35486
+   "sha256": "807d857d2ee939e26b7d5fed04b9e4e3a5fbf3b0ae78592a08f3beea9e4b57a4",
+   "size": 109208,
+   "packed": 36816
+  },
+  {
+   "path": "source/web/chat.js",
+   "sha256": "6cc99f39f67366a63fcc34f8331a0190755bdb45598d2fe0df4b9b7977d3a38d",
+   "size": 11664,
+   "packed": 4111
+  },
+  {
+   "path": "source/web/clips.js",
+   "sha256": "50d8a2ba0e9d9870a45ee200e1890169ee68b504957763c9a8a8c910a7ec76c0",
+   "size": 18734,
+   "packed": 6962
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "7bde071c155be6d1c72331e45fb25ba45e2f0ad75b397157c256b503bc0ac639",
-   "size": 12373,
-   "packed": 4591
+   "sha256": "bea0a9b97e3c8e8767eb67b62851e3e1258d3f61192329ae53153ba63b9fa01f",
+   "size": 12404,
+   "packed": 4599
+  },
+  {
+   "path": "source/web/dares.js",
+   "sha256": "d3eedcfa2ee7beaaed666858e35d9f1e893d868d63e3ca0d2a9bad2252c35362",
+   "size": 15568,
+   "packed": 5395
   },
   {
    "path": "source/web/ejs/LICENSE.txt",
@@ -1155,10 +1791,16 @@
    "packed": 49804
   },
   {
+   "path": "source/web/frames.js",
+   "sha256": "e733f0658dc444f997a58bc4ccfbdb64c99bbad3a6792a75bce39a2ddc953381",
+   "size": 13386,
+   "packed": 4085
+  },
+  {
    "path": "source/web/friends.js",
-   "sha256": "4333b4c3f3a1b329d2a01b66cd7b00a2b120c3cc91942675872fc24b9af9c409",
-   "size": 32672,
-   "packed": 10759
+   "sha256": "d3e52c3a853938c14e28b59f0cf9629c949acd6a5a4fab9bc01b7c96216df6e5",
+   "size": 33797,
+   "packed": 11024
   },
   {
    "path": "source/web/icon.svg",
@@ -1210,15 +1852,27 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "82c5aa3865bca75b52ad3a2e809c76b5bfd113c071829b7ff94c38b2b3a8a0dd",
-   "size": 2276,
-   "packed": 793
+   "sha256": "14d9a723fdf91a8967c0cc2d46de76e4d863de361685e7a33789732c92837985",
+   "size": 2737,
+   "packed": 865
   },
   {
    "path": "source/web/lib/keys.min.js",
    "sha256": "c08ad63ea5290504b67b63d8aa7e999554e8d0b50c30a1709ff2e9ba91c7d2fd",
    "size": 60009,
    "packed": 22528
+  },
+  {
+   "path": "source/web/lib/mp4-muxer-LICENSE.txt",
+   "sha256": "75c54aae7ef6ad652f684f9dd3b71e4dcef86ccebd88cf441ceed7f5eec037c5",
+   "size": 1065,
+   "packed": 656
+  },
+  {
+   "path": "source/web/lib/mp4-muxer.js",
+   "sha256": "cc4d30bd20b9ffe0b15f59cf0de3e1930626ccd46a5146e36e4d619d7fecf63d",
+   "size": 73921,
+   "packed": 14893
   },
   {
    "path": "source/web/lib/peerjs-LICENSE.txt",
@@ -1233,16 +1887,34 @@
    "packed": 22781
   },
   {
+   "path": "source/web/lib/qrcode.js",
+   "sha256": "79ec86f82856005b1c887905cfccfcfbec3821ca61c7fd5a952faa5f778f791c",
+   "size": 56694,
+   "packed": 11740
+  },
+  {
    "path": "source/web/looks.js",
-   "sha256": "b37015694b0c38f88b73b8a953b09e09d3998536d342bc930580bbcd792c41b9",
-   "size": 14641,
-   "packed": 5165
+   "sha256": "a55b13ce385cc41a334e249449eb4311798b2e70dac0e92a87a6faa4505873e1",
+   "size": 14840,
+   "packed": 5231
+  },
+  {
+   "path": "source/web/moments.js",
+   "sha256": "e888b91673b63844b3a0490369a388370bfba2a233720d633b5d6ddc92f7b332",
+   "size": 16286,
+   "packed": 6085
+  },
+  {
+   "path": "source/web/music.js",
+   "sha256": "ee5882eb94023f9da4b76abbde3da60093eee78fb9f71f7a45149183db77bddc",
+   "size": 9328,
+   "packed": 3683
   },
   {
    "path": "source/web/native.js",
-   "sha256": "c92627a161fb38bcf9be0ca0e86d202ff878dc2c36b65ace95d8c14ea5064ffe",
-   "size": 27548,
-   "packed": 10435
+   "sha256": "63240fa37ed710eece7305346b96f6bf844f4742d3dd3aab73fe6a8ce0079e1e",
+   "size": 30152,
+   "packed": 11284
   },
   {
    "path": "source/web/net.js",
@@ -1252,15 +1924,33 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "2c4ada407eb3290c102ac7eed47d05edbd2d63639e708d26891c77fd63af5919",
-   "size": 11902,
-   "packed": 4407
+   "sha256": "e99d3a2184096077424f022c1458cc1c0c2aaba83493dba8c13fff2d54e66a41",
+   "size": 13616,
+   "packed": 5041
   },
   {
    "path": "source/web/online.js",
    "sha256": "a858edc18a9d808297620e45380481d582c150ef085b12fd595558b9dbdc6155",
    "size": 26542,
    "packed": 8581
+  },
+  {
+   "path": "source/web/pad.html",
+   "sha256": "283d9cd96cdff319199c8269da5165ba4ecaaf8781c0388b0686d144c142970c",
+   "size": 11112,
+   "packed": 4468
+  },
+  {
+   "path": "source/web/party.js",
+   "sha256": "8a8561b3992c436c01110bc0c492ed748745c3b70da044d738d59f3c6d122196",
+   "size": 9122,
+   "packed": 3476
+  },
+  {
+   "path": "source/web/phone.js",
+   "sha256": "249a4fa6aeab3ddfbdddcb59900a187bd99b28c714f8cd277b38ca7291f64517",
+   "size": 4969,
+   "packed": 2340
   },
   {
    "path": "source/web/player.html",
@@ -1276,21 +1966,21 @@
   },
   {
    "path": "source/web/players.js",
-   "sha256": "d6d23e086dc0636e91ee2471975e4ae03fd08447f6c791003c6bae6d4c1b9468",
-   "size": 19837,
-   "packed": 6699
+   "sha256": "6c23c3dd387dbffd1a69572d30e7c44b31c4d7ba81684ad7b3ae70b3f97dbde1",
+   "size": 20006,
+   "packed": 6741
   },
   {
    "path": "source/web/progress.js",
-   "sha256": "accc8e60c852ba5876efc5c259a69644c7c9db289340b8a84b2e6318665b3459",
-   "size": 11248,
-   "packed": 4211
+   "sha256": "20f6349625b1583fbe4d57f5348f6b38009aeeddaf19cabcb8fa74990acbce5d",
+   "size": 11301,
+   "packed": 4230
   },
   {
    "path": "source/web/scene.js",
-   "sha256": "1ee10293236ac689c717f3552c15dcc91b39e9c4357a205626c94096cd98395f",
-   "size": 33520,
-   "packed": 11746
+   "sha256": "5d3a091d4b870835e7f85f9297ef714ce28663aec093459af388a23b4395093b",
+   "size": 33547,
+   "packed": 11755
   },
   {
    "path": "source/web/setup.css",
@@ -1311,10 +2001,16 @@
    "packed": 2358
   },
   {
+   "path": "source/web/shelf.js",
+   "sha256": "849f24dca9d1c7ba9b759d2be7dc15e8689eac7c96668ebd96762546ac99828e",
+   "size": 7568,
+   "packed": 2886
+  },
+  {
    "path": "source/web/skins.css",
-   "sha256": "77330f703a1e1a851be166f42a335d7747f74dede612292b8713fca6060a1ae9",
-   "size": 55815,
-   "packed": 11901
+   "sha256": "b53e83bc9658b3af91dc29c016d94c275fc469d29c06a394dec0a63e91f6b882",
+   "size": 62890,
+   "packed": 13457
   },
   {
    "path": "source/web/sound.js",
@@ -1336,15 +2032,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "c08a106e1462a8d822fdf3578daa6d9cd8a8b4423e87dcd65a7cc3210fc730f1",
-   "size": 8518,
-   "packed": 3597
+   "sha256": "29a873144b3fdbacdb04999334ddfa4b64406fea11465b685472a7f7354b600d",
+   "size": 9505,
+   "packed": 3996
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "53f9ac74a63873b1ec61841c1a8db7c0a86612f2d1e9add1fde3d83825ac5bbd",
-   "size": 28144128,
-   "packed": 22050800
+   "sha256": "e60c4efbc6256471b311f3a2ebe9d210a267e11a4a172688102a862f0df10acb",
+   "size": 28490240,
+   "packed": 22152483
   }
  ]
 }
