@@ -1,0 +1,1350 @@
+{
+ "version": "5.6.1",
+ "notes": "- Joydrome knows its own page on GitHub now. New versions arrive by themselves, with nothing to paste or set up.\n- An update only downloads the files that changed, so most are much smaller.\n",
+ "files": [
+  {
+   "path": "engine/corehost.exe",
+   "sha256": "97acc4ec5be05eeb16101fb69090c9a0848ec4ffc84f2ef956433f3d75b82876",
+   "size": 71168,
+   "packed": 37410
+  },
+  {
+   "path": "engine/fceumm_libretro.dll",
+   "sha256": "89f4b34a2477384dd9fae161e3a028d05175e3db45ceb895461002ad5a49ca7c",
+   "size": 4468736,
+   "packed": 867379
+  },
+  {
+   "path": "engine/gambatte_libretro.dll",
+   "sha256": "d112e2f04b473eb50a020c07996139730231c1275a28227498557deffa03d744",
+   "size": 4108800,
+   "packed": 476610
+  },
+  {
+   "path": "engine/genesis_plus_gx_libretro.dll",
+   "sha256": "f182b5a57952705012aec2a5b4c7d4608b8ba43bb17ac08c8dcb2586e1b54c64",
+   "size": 8915968,
+   "packed": 955600
+  },
+  {
+   "path": "engine/melondsds_libretro.dll",
+   "sha256": "85ceb035f963d2a18c72e2fbb459f584bf66b9409d698c0996f0fa31e7c401b1",
+   "size": 5170688,
+   "packed": 2190183
+  },
+  {
+   "path": "engine/mgba_libretro.dll",
+   "sha256": "675710a39fc63f544e70653b4b68f498479da8f2e8f6a3ef74de1b06b5261d04",
+   "size": 3129344,
+   "packed": 617954
+  },
+  {
+   "path": "engine/pcsx2_libretro.dll",
+   "sha256": "91979f1a28c603c8bb9c06c3ada03a2609ece7b2d2da65317751f9afe8ca542a",
+   "size": 17240064,
+   "packed": 6933664
+  },
+  {
+   "path": "engine/pcsx_rearmed_libretro.dll",
+   "sha256": "f9680154beb467f375e18931ff27da6c7a5331bf94e9ccc6b33898fcdf349ae5",
+   "size": 7018496,
+   "packed": 864893
+  },
+  {
+   "path": "engine/ppsspp_libretro.dll",
+   "sha256": "d5ac76a2c2c9128ecc8837969da57b5c651bd4bcc52ffdd8d786ee03755bf372",
+   "size": 28616704,
+   "packed": 9424103
+  },
+  {
+   "path": "engine/prosystem_libretro.dll",
+   "sha256": "b0e786d4ab92be0fdff8cc8ba841632522bb191e7ca5802b04bbe7b65b677945",
+   "size": 250880,
+   "packed": 92731
+  },
+  {
+   "path": "engine/snes9x_libretro.dll",
+   "sha256": "0e591407fe99bd4f78c3aabd0b3907f97f8dfe1f5c4d783cbd9454d0eb94587a",
+   "size": 3988992,
+   "packed": 1446792
+  },
+  {
+   "path": "engine/stella2014_libretro.dll",
+   "sha256": "14105240df1a16a4fdc4949a994380bd5805afa44ed5bb9521acb2ed83ef04f6",
+   "size": 2489856,
+   "packed": 719537
+  },
+  {
+   "path": "engine/system/PPSSPP/Inconsolata-Regular.ttf",
+   "sha256": "e0267abf9d734e2b9f766f8cb7a496b552c57cdfeacfa0efdc5bfd21940ae145",
+   "size": 101748,
+   "packed": 50780
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_Condensed-Bold.ttf",
+   "sha256": "da69d6f3193e279c892451c17f7e4926aecd4aeaf7300171ddb44c70551260ca",
+   "size": 146580,
+   "packed": 88447
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_Condensed-Italic.ttf",
+   "sha256": "9fe1c2390bbce960ebba517eec37659fdd1c7a59dd256da6274b5b4d88509575",
+   "size": 152248,
+   "packed": 93081
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_Condensed-Light.ttf",
+   "sha256": "3f1a3f85852fafc3a198904f6efc1fce5ae1013775ac40da35bd52ec82d38e41",
+   "size": 145952,
+   "packed": 86491
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_Condensed-Regular.ttf",
+   "sha256": "d8e6f7c5a1356d41dd82b0c00219febd21c791cc5cd1ecf8a0323cbeafe6496c",
+   "size": 145908,
+   "packed": 85846
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_SemiCondensed-Bold.ttf",
+   "sha256": "9546beff853a4463ca5580b94c08417c4ad93b764178fa693a57dd9724c62cc4",
+   "size": 159828,
+   "packed": 97693
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_SemiCondensed-Italic.ttf",
+   "sha256": "a0be8c6896ca6a3cc80826ef4f1bb6bf1b76f70ac96e175ba14380e91b1d484d",
+   "size": 165332,
+   "packed": 102593
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_SemiCondensed-Light.ttf",
+   "sha256": "e66b579b05c6369013e6f1709403517d41b0c54126d1d7bbd000ad64b11602cd",
+   "size": 159264,
+   "packed": 95974
+  },
+  {
+   "path": "engine/system/PPSSPP/Roboto_SemiCondensed-Regular.ttf",
+   "sha256": "59a71a1b097ac011567ab34d8ae5e19c5ddd69eeadfdbf29c0a575ceb2cf70f3",
+   "size": 159088,
+   "packed": 95369
+  },
+  {
+   "path": "engine/system/PPSSPP/adhoc-servers.json",
+   "sha256": "51b0832f5f3bf99bc220cad58f3077c36e99fdd1bbcf4ef196e51d45408c5448",
+   "size": 9380,
+   "packed": 2049
+  },
+  {
+   "path": "engine/system/PPSSPP/asciifont_atlas.meta",
+   "sha256": "92ab3d61d17e6fa2111a80bd75d89cc241f2a85461d0f3e58198f84adcf35c9c",
+   "size": 7115,
+   "packed": 7143
+  },
+  {
+   "path": "engine/system/PPSSPP/asciifont_atlas.zim",
+   "sha256": "1020b3cc03eced719dceec715b547f849b5594c4b7085143eab50ed3e3d87afc",
+   "size": 82980,
+   "packed": 82860
+  },
+  {
+   "path": "engine/system/PPSSPP/cheats.json",
+   "sha256": "1a00056219c0a89778e94d7343a563279881b14feca4b2f9c49311d5ccff1ab4",
+   "size": 207,
+   "packed": 168
+  },
+  {
+   "path": "engine/system/PPSSPP/compat.ini",
+   "sha256": "111b3d1d2997a86e69194c5158ecac20b8518262ad378abaad19c813116218ea",
+   "size": 66645,
+   "packed": 20715
+  },
+  {
+   "path": "engine/system/PPSSPP/compatvr.ini",
+   "sha256": "b6b35eb7ad124bb464dd21b2abf3501d3783ed18974df4062e1dcbaab0c0799c",
+   "size": 24386,
+   "packed": 7601
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/jpn0.pgf",
+   "sha256": "d363cec75fecfafd1511e370e48c748c30199c694b83a4026be34d799b192917",
+   "size": 4316284,
+   "packed": 3687335
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/kr0.pgf",
+   "sha256": "6b0b3a8be9e709d6af02223d077675e1530f9879f42656377a9d8d42e2614333",
+   "size": 1641624,
+   "packed": 1041703
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn0.pgf",
+   "sha256": "1184f16bc89bad1fea49093806784470281af54f279b57ef0378ce33e6603870",
+   "size": 38236,
+   "packed": 21427
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn1.pgf",
+   "sha256": "0cb72bdce33780b78596001fdc6842c244aac06e813fddf28e3437e4db45dd5b",
+   "size": 38124,
+   "packed": 22097
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn10.pgf",
+   "sha256": "ff8fcdebca739eaa81c07caabd78b3e3eafb89cac0e68caf7aaf7a2b25514e85",
+   "size": 31316,
+   "packed": 16297
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn11.pgf",
+   "sha256": "ebb94efd7d18143d6c6d54ae7aa5cc801d8c56dc7ca613c779cc60dc8b640a16",
+   "size": 29072,
+   "packed": 14915
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn12.pgf",
+   "sha256": "c71f3dee57b8a105a88791dd041a008adb918b14a3892a1b18ed6a63f721201a",
+   "size": 29756,
+   "packed": 15200
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn13.pgf",
+   "sha256": "25b0efa79cf1b6656b35356483ad2b1191626550d59b5943ed681e82b945bd73",
+   "size": 29072,
+   "packed": 14979
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn14.pgf",
+   "sha256": "bc2c9389ac33f120b4be4fd3efc467de12fd886ec147969a4309ea270ccc1da3",
+   "size": 31516,
+   "packed": 16437
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn15.pgf",
+   "sha256": "4ab43137ebed97d8bbec829b32d4b343f9895e0b14ec1c884c1b44dfa35d5204",
+   "size": 30232,
+   "packed": 15971
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn2.pgf",
+   "sha256": "ecfdfc8c7f1ee367dda81ff3177af626b5bf64014315ce0c389903c40964b4bf",
+   "size": 40944,
+   "packed": 24204
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn3.pgf",
+   "sha256": "82bf8f0b60fd7e513560b29c52f6c721ade05910a144704c17f78aba298d9b08",
+   "size": 40760,
+   "packed": 24720
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn4.pgf",
+   "sha256": "250babd8a242d7eaaa84284c78d5e2273b29e61d0d8c01b65414e3248d7c1164",
+   "size": 39484,
+   "packed": 22512
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn5.pgf",
+   "sha256": "e30b45662d37516c590ca070c831b44a6883587e223abd28082cb017623474f7",
+   "size": 39236,
+   "packed": 23188
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn6.pgf",
+   "sha256": "a0fb14123ceb1ef81cb230cbf0688de594d0725de234a2ad710cd9b89391c7e9",
+   "size": 41920,
+   "packed": 24865
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn7.pgf",
+   "sha256": "9a4d35eeeee93fe8b5434e8dff79dabf7bbd914ad0d6461fb60d36eb178bf2c8",
+   "size": 41696,
+   "packed": 25564
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn8.pgf",
+   "sha256": "c8620bdd244585bbf993a82903168f6ec8464d4cbcad238d4e0ca5623c1ba3c1",
+   "size": 29976,
+   "packed": 15079
+  },
+  {
+   "path": "engine/system/PPSSPP/flash0/font/ltn9.pgf",
+   "sha256": "e250f2782e0c72707ce16f73331e2604daa84c488c8b9c959e2296867c1710bf",
+   "size": 27664,
+   "packed": 13735
+  },
+  {
+   "path": "engine/system/PPSSPP/font_atlas.meta",
+   "sha256": "26a173366b420596279d69894384387e4867e66be73cedd1ee5cda5ec96a31fa",
+   "size": 54676,
+   "packed": 54700
+  },
+  {
+   "path": "engine/system/PPSSPP/font_atlas.zim",
+   "sha256": "5929677cbfb28fd9040f6c16cf479d5ac54b205f5df180d100d3b1a210df0353",
+   "size": 1029864,
+   "packed": 1028393
+  },
+  {
+   "path": "engine/system/PPSSPP/infra-dns.json",
+   "sha256": "ede65ffe82aeb3cd3ab42aabf84b576fbd23700797f9ed76001c4ee5ead0f79d",
+   "size": 17074,
+   "packed": 2445
+  },
+  {
+   "path": "engine/system/PPSSPP/knownfuncs.ini",
+   "sha256": "62d8206027f13869fbd51b5ae2a73829dc38a787cc01252c03cd4f3767b96bbc",
+   "size": 11068,
+   "packed": 5449
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/README.md",
+   "sha256": "5bce8cf4a2bd04da57dddfc2eacd27c9e01173baad2c1f3ed0d3a3859e4843d7",
+   "size": 1060,
+   "packed": 642
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ar_AE.ini",
+   "sha256": "2e4e4328f734b983681c17ab78231aa6b81666d5ba8604bf4fb2642d03ba2df1",
+   "size": 129002,
+   "packed": 37634
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/az_AZ.ini",
+   "sha256": "0972d91f79c10cf70838ed2d7e284d1e024563ceb81c3c7e556386ecb79804e0",
+   "size": 98605,
+   "packed": 34761
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/be_BY.ini",
+   "sha256": "f4639ebb828e0d599c430ce8c0d49979605733c44591f5235986917dc3371f3d",
+   "size": 142817,
+   "packed": 39952
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/bg_BG.ini",
+   "sha256": "02ba6816f58ec63331c342d4914150dbf3da91d416021dedfb6644ad01f4aacc",
+   "size": 149123,
+   "packed": 39885
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ca_ES.ini",
+   "sha256": "7cf17d78ec735bd058d826a39fda4d230f3c468ec0875b620b8bfd28df1019cd",
+   "size": 112385,
+   "packed": 34103
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/cz_CZ.ini",
+   "sha256": "b071b57e7178ee1bdabb3c88b75afe6db898b84659201975df7fab480a62d743",
+   "size": 111308,
+   "packed": 35349
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/da_DK.ini",
+   "sha256": "24f728aecef9bd058afe4601288329d09798926de6f8b629a0113c2288719d77",
+   "size": 107246,
+   "packed": 32892
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/de_DE.ini",
+   "sha256": "d42b394e3a59c48851fcadc228c681cb4a97446188ae751447ccbf723e64e643",
+   "size": 91560,
+   "packed": 32824
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/dr_ID.ini",
+   "sha256": "1d41c4c0f4a5d0adf16f4f6c6ab3c6c1273c48cc9e2d2e3c6ef3f81d9062266f",
+   "size": 81882,
+   "packed": 25999
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/en_US.ini",
+   "sha256": "de0430da16115e7be7af1bd3280d74b358cfafaaf6126c068ed2afd2461cb00d",
+   "size": 81774,
+   "packed": 24908
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/es_ES.ini",
+   "sha256": "27af1dfbf8607b67bd4720dc240519b4e5e934b7a48e820640f4e27704961a59",
+   "size": 99977,
+   "packed": 33356
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/es_LA.ini",
+   "sha256": "7775f1a47fc4dfbb39f5bc094b5517c395346d11a9e1c463b513922129cb6400",
+   "size": 101778,
+   "packed": 33533
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/fa_IR.ini",
+   "sha256": "741cf2e26e92208d5c869ee63debb3b1e0becd4a438ab42b26477f44a01b1f68",
+   "size": 134593,
+   "packed": 37014
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/fi_FI.ini",
+   "sha256": "7fede9b2db20a59b8712d1b111559e9b431efa1a606ab34228998620ecff0910",
+   "size": 103475,
+   "packed": 34462
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/fr_FR.ini",
+   "sha256": "b7eee8cce8ff4fdfa1b3c17d6a253ed8f26650dfdf296ffe04e7e7f14cb712aa",
+   "size": 104872,
+   "packed": 35009
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/gl_ES.ini",
+   "sha256": "e00e5925528c4676a16b06d290c625dc72095b3e319b331b99dbbf71a248c1b6",
+   "size": 113634,
+   "packed": 33794
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/gr_EL.ini",
+   "sha256": "e23c0293b6311cd99387e7d94199fb6b152834c0c0a979adc917bd5042c300cb",
+   "size": 154774,
+   "packed": 41512
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/he_IL.ini",
+   "sha256": "a502f4181a65f3902c72bf69d450e0ea24f73e9f9b63d033f66fea412bd5a7e9",
+   "size": 127586,
+   "packed": 35387
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/hr_HR.ini",
+   "sha256": "11b30e90653f9564063065f22365b5048e5efc1a74deb2b066f4e97183fbdd2e",
+   "size": 107388,
+   "packed": 34211
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/hu_HU.ini",
+   "sha256": "16dd2963439ed922e931eb6d371765b74cf9aed679fa075c913198d1860d67bd",
+   "size": 103450,
+   "packed": 35568
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/id_ID.ini",
+   "sha256": "17572d0b2a923e0f45dc97f1ad6e177ae19691636382d585d0bfb165fe08b740",
+   "size": 94912,
+   "packed": 31515
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/it_IT.ini",
+   "sha256": "9d2d14ae4e63478540eda27991f7e82fe36ba3c4ba06a8014cfbcccd23b34f5e",
+   "size": 99074,
+   "packed": 33122
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ja_JP.ini",
+   "sha256": "385a83064c4ca147a8f2a31f4aac720260edb3385403ca6dc9b05b32d25794c7",
+   "size": 116361,
+   "packed": 37643
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/jv_ID.ini",
+   "sha256": "00ffe328b76ef3d1f81792d46f4f887746c5740936fab860d4d5e6cb3eeda9f8",
+   "size": 82939,
+   "packed": 27422
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/km_KH.ini",
+   "sha256": "c5d4aaa0a275c3cb35eddc64e08b6a0b64b5b87a15f994a11919357d653f2106",
+   "size": 153169,
+   "packed": 37119
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ko_KR.ini",
+   "sha256": "e4207757534142afbf15ed8e451a8d56ea8e4eb7df7692ccc96227c44d0c4c03",
+   "size": 100922,
+   "packed": 35316
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ku_SO.ini",
+   "sha256": "6e42eda1e0bfe87a1952c285ed82adb23bbfda56a9ca727645e7ace5256265c4",
+   "size": 87424,
+   "packed": 28024
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/lo_LA.ini",
+   "sha256": "e166c75af507a0a106e98e486de5ecba0f37698017a83fcd5775f2a84d8d77e0",
+   "size": 101912,
+   "packed": 29791
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/lt-LT.ini",
+   "sha256": "8c4fc097d42e44f32f992ed890c92a356dbc8cb52e2d7a89a96c64e352220464",
+   "size": 117414,
+   "packed": 35858
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ms_MY.ini",
+   "sha256": "44f3535a65e00fa8ed89767a5fede05487b8df6d579937945dd3bf29f4b9e386",
+   "size": 94777,
+   "packed": 32011
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/nl_NL.ini",
+   "sha256": "620828518e67aeb3a9040bbd84d63f174b868e2b802e631eea81303ca80c09f9",
+   "size": 112418,
+   "packed": 33624
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/nn_NO.ini",
+   "sha256": "d0b413c6db2bbe778173419c69a162e57c79b4101484bd3e267f066d905cbaaa",
+   "size": 92956,
+   "packed": 32799
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/no_NO.ini",
+   "sha256": "a0056ed515a584c9e0a1deda2ada3eb2e9db83d4f56b3d9b73692e153ff96002",
+   "size": 94242,
+   "packed": 32942
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/pl_PL.ini",
+   "sha256": "419c2c2fc4007b32b47099d6123f487c6b67db23cc96265eb25d7fc82d4a0f19",
+   "size": 98555,
+   "packed": 35083
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/pt_BR.ini",
+   "sha256": "4ab5cedcf87be971180244e9661da56f2cad14eec0a045f249fa505a5c83bd83",
+   "size": 94411,
+   "packed": 33123
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/pt_PT.ini",
+   "sha256": "663a3546f2e704fcd363656234ef4c58841d8a36943ffb4e8ae80a51f445dcb8",
+   "size": 101586,
+   "packed": 34158
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ro_RO.ini",
+   "sha256": "7beaebd2cb25ca0e4874f5cb545932c632acefc5f8b475284883467be9b1bac3",
+   "size": 114263,
+   "packed": 34149
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/ru_RU.ini",
+   "sha256": "fd50d9539e1aa7033813427012656d59191b9cc864fcc7a24c42dd80762b3493",
+   "size": 130922,
+   "packed": 39437
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/sv_SE.ini",
+   "sha256": "242e8a18795ae209f58884c0e9ccf447e210b2ce70391d3361e94c0b1a63ba07",
+   "size": 90164,
+   "packed": 32107
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/tg_PH.ini",
+   "sha256": "1a98292c163a4c0bc8a11567c179303da811aba0d34bd8f0188b3e31a9b1b81a",
+   "size": 105856,
+   "packed": 32774
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/th_TH.ini",
+   "sha256": "04d1136624a777a4b36e823190e490a5a68030721bf6c6ee8e1d4c419942d1cd",
+   "size": 167193,
+   "packed": 40189
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/tr_TR.ini",
+   "sha256": "97b2ac226db738bcf23d245ac91c43fa722180e92ac0791bacecc3308609f4d9",
+   "size": 96853,
+   "packed": 33701
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/uk_UA.ini",
+   "sha256": "6aa96e74e7f59ab7adf03118769b3e57ebf08df65b167815e2c9354165998ab6",
+   "size": 133326,
+   "packed": 39964
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/vi_VN.ini",
+   "sha256": "e1f406fee1b06d0e3f8d2ad034c7b0a7521adbffeaac17a656b4a6a1692c03fb",
+   "size": 117474,
+   "packed": 34602
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/zh_CN.ini",
+   "sha256": "0cfc735c00a1c4c594fef34b327bcc9dcfc72cacdc0faa61db2a3dfc45f6ebb7",
+   "size": 86559,
+   "packed": 35355
+  },
+  {
+   "path": "engine/system/PPSSPP/lang/zh_TW.ini",
+   "sha256": "f7bd3e625e6cff30e19e2e223c8b02cf0f984ca928be93d5a98e0539eecb3516",
+   "size": 88206,
+   "packed": 34386
+  },
+  {
+   "path": "engine/system/PPSSPP/langregion.ini",
+   "sha256": "fb7189ff698bdd525885325ceb968b752134ee1d888c9c044b8d341526ed7d90",
+   "size": 1349,
+   "packed": 921
+  },
+  {
+   "path": "engine/system/PPSSPP/ppge_atlas.meta",
+   "sha256": "2eadb18c05d8f492b46c23bcbad4f4811c98cf717145536ccfe136787845f2ed",
+   "size": 50242,
+   "packed": 50285
+  },
+  {
+   "path": "engine/system/PPSSPP/ppge_atlas.zim",
+   "sha256": "3ab7fcf6956d0281ada94d501fc6d1cfa8fc034f139e25fed6c829f723d92a95",
+   "size": 666530,
+   "packed": 665780
+  },
+  {
+   "path": "engine/system/PPSSPP/redump.csv",
+   "sha256": "a4c6f0cffaf3876843a01419101ce5781f9d1f26d0e71890d2f0ca5f1a5c3a64",
+   "size": 566812,
+   "packed": 254468
+  },
+  {
+   "path": "source/browse.go",
+   "sha256": "718645e21e01f8e33a9bbe9173552b7f6433723581e42eea05415be8a3ff94e2",
+   "size": 10057,
+   "packed": 3626
+  },
+  {
+   "path": "source/build.bat",
+   "sha256": "cf51e9b9d094fbcbdeac302baa1a02deb8e52dec08cbbf7e97e347970931e600",
+   "size": 262,
+   "packed": 212
+  },
+  {
+   "path": "source/build.sh",
+   "sha256": "daf2ee2b43cbecba728e086afcf229c2ff8acf00c77dac03fb1148d133361546",
+   "size": 187,
+   "packed": 168
+  },
+  {
+   "path": "source/carts.go",
+   "sha256": "421d30590ee5e550400a570c1fd6e824e1070b778a135040ece9b1cf7ec7b18a",
+   "size": 5811,
+   "packed": 2436
+  },
+  {
+   "path": "source/disc.go",
+   "sha256": "272a314f580924c48b1a41deb2ecd09a95e9de32423745b8dd26920f790968de",
+   "size": 10736,
+   "packed": 3598
+  },
+  {
+   "path": "source/engine/corehost.c",
+   "sha256": "9ae8614bef22f93aa7c8a093cb3f30e1320ad84a8ccdcaf42e95a18b4cbae1fb",
+   "size": 35289,
+   "packed": 11614
+  },
+  {
+   "path": "source/engine/gambatte-joydrome.patch",
+   "sha256": "f5a339380b31221cf7b0fd0b06828ae089e27815774b257e0180e23bff29353c",
+   "size": 2218,
+   "packed": 1033
+  },
+  {
+   "path": "source/engine/libretro.h",
+   "sha256": "a86ec650f65b49cb23ecbab97191d97be2be6d30f66a29d440cc2b89b54ac981",
+   "size": 474353,
+   "packed": 123180
+  },
+  {
+   "path": "source/engine/licenses/fceumm.txt",
+   "sha256": "a6996dcf0c334281f734560926e079b2dbbd5b78e81c0ca00a413ec01e1cd2fb",
+   "size": 18010,
+   "packed": 6823
+  },
+  {
+   "path": "source/engine/licenses/font-jura.txt",
+   "sha256": "54d85ef76f1fcf89671e196a9bca6b02683c68277caa89d89ff1b63a5fe9c421",
+   "size": 4379,
+   "packed": 1976
+  },
+  {
+   "path": "source/engine/licenses/font-silkscreen.txt",
+   "sha256": "86c5e9c9382cdcc5948704fdfe60f2aa164a719746931219a42736ecd9cefbd3",
+   "size": 4394,
+   "packed": 1975
+  },
+  {
+   "path": "source/engine/licenses/gambatte.txt",
+   "sha256": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+   "size": 17987,
+   "packed": 6808
+  },
+  {
+   "path": "source/engine/licenses/genesis-plus-gx.txt",
+   "sha256": "642c163624269243d1f6b29d759d4e3a2d161bdc272c90d82ecbeec82ae26755",
+   "size": 63857,
+   "packed": 16682
+  },
+  {
+   "path": "source/engine/licenses/melonds-ds.txt",
+   "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "size": 35149,
+   "packed": 12083
+  },
+  {
+   "path": "source/engine/licenses/mgba.txt",
+   "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+   "size": 16726,
+   "packed": 5281
+  },
+  {
+   "path": "source/engine/licenses/noble.txt",
+   "sha256": "4f221aee6e072336700c408c68ab3b96a3fc09f6aebe6f48f1bd99e5ef13faec",
+   "size": 1109,
+   "packed": 695
+  },
+  {
+   "path": "source/engine/licenses/pcsx2-lrps2.txt",
+   "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+   "size": 35147,
+   "packed": 12091
+  },
+  {
+   "path": "source/engine/licenses/pcsx_rearmed.txt",
+   "sha256": "0efb4db8000c609bd2f06e61fcbc59af05519d122f5b3597b7c493224946c61d",
+   "size": 18730,
+   "packed": 7163
+  },
+  {
+   "path": "source/engine/licenses/ppsspp.txt",
+   "sha256": "ff265754cbb2e0d3b674f90a79ef5bbaa1f7f1075aec9f5e241524520e5049fa",
+   "size": 19740,
+   "packed": 7441
+  },
+  {
+   "path": "source/engine/licenses/prosystem.txt",
+   "sha256": "9fae8c2ae211ea4b3515621484bb0a558a0ca62d05c9534265c7e223bdf981b0",
+   "size": 18347,
+   "packed": 6937
+  },
+  {
+   "path": "source/engine/licenses/snes9x.txt",
+   "sha256": "70efeee282d82a6e9d26aeed5466d08c632369858371dc6a4644c8dcedc2be78",
+   "size": 7047,
+   "packed": 2087
+  },
+  {
+   "path": "source/engine/licenses/stella2014.txt",
+   "sha256": "310782e1abd43c4de6217c513e328bddf999d39302d67c6e05b10a59959827af",
+   "size": 15174,
+   "packed": 5758
+  },
+  {
+   "path": "source/engine/licenses/versions.txt",
+   "sha256": "9c4a1c62baeecb03149e00ad7ad978c2b3ac6d2ee79227a104a9be7a35fdec36",
+   "size": 1069,
+   "packed": 649
+  },
+  {
+   "path": "source/engine/ppsspp-joydrome.patch",
+   "sha256": "fc541089cd0cb590482083b10635ccbd7382e24547fcf68f0d4b6b88dbb0e4b7",
+   "size": 809,
+   "packed": 506
+  },
+  {
+   "path": "source/engine/vk.h",
+   "sha256": "ad4ca71af72cd507b45abe15e6d55130449e244a2dd5e63550163f720f5c69ad",
+   "size": 12761,
+   "packed": 4313
+  },
+  {
+   "path": "source/engine/vulkan/libretro_vulkan.h",
+   "sha256": "3fe4247091b40648872bff07b66e3d950c657bcf317d714aa510014948596d12",
+   "size": 25135,
+   "packed": 7956
+  },
+  {
+   "path": "source/engine.go",
+   "sha256": "1484cdf61f84f850767ccc10b89caaf2f55dd6b9c8b09d3fec974a1707ec2f0e",
+   "size": 5310,
+   "packed": 2110
+  },
+  {
+   "path": "source/extras.go",
+   "sha256": "7ce5abfe434bb6a23fbf4327b8321257f4ffd3f0fa7a07f52ddafe51b3f58aab",
+   "size": 3802,
+   "packed": 1514
+  },
+  {
+   "path": "source/feed.go",
+   "sha256": "a0a43a152460f70aff80cef922831e656ed2f754cc321c633c13dcb348434e2d",
+   "size": 5673,
+   "packed": 2253
+  },
+  {
+   "path": "source/find.go",
+   "sha256": "52ee28bbef585f4e165083be67af61ae41f365353cf9e4ad30306383e0fd0c27",
+   "size": 14261,
+   "packed": 5136
+  },
+  {
+   "path": "source/formats.go",
+   "sha256": "810d5af447b6fc36ca4c1100e2003b2ba7852fb8a32aa5598b82cdb3cec9c492",
+   "size": 4127,
+   "packed": 1859
+  },
+  {
+   "path": "source/go.mod",
+   "sha256": "f1616ee500ce9431a5d99ebe71b5d9a72698425bfb224e19f09267a26442dfe0",
+   "size": 25,
+   "packed": 49
+  },
+  {
+   "path": "source/icon.go",
+   "sha256": "5b5c1e7b492c4b4c901c0dcd3593c77c71287b73a48d93e1a7a8da0e651d412c",
+   "size": 3800,
+   "packed": 1430
+  },
+  {
+   "path": "source/icon_windows_amd64.syso",
+   "sha256": "ab6c0aff4f06dacf85fac35678a30f97dbee25c352167faf1550db14b0268d27",
+   "size": 39149,
+   "packed": 37673
+  },
+  {
+   "path": "source/import.go",
+   "sha256": "8d4c32b4cd55ef35ecef422b011457cfb4b7cd0e8ae0092cac001c31527032fc",
+   "size": 5213,
+   "packed": 2164
+  },
+  {
+   "path": "source/install.go",
+   "sha256": "0a0c173e3cefdc06e3b5c83bf4ccff27d020cdbf3e308542ce3cc29301314ba5",
+   "size": 5161,
+   "packed": 2152
+  },
+  {
+   "path": "source/library.go",
+   "sha256": "cb12ee8fb6c8ff7179109c20715c1955ec07b57b18f6c4706c5fc0d276c9c7db",
+   "size": 10993,
+   "packed": 4127
+  },
+  {
+   "path": "source/link.go",
+   "sha256": "3bc7d7ef102dff94734c3f47ec60851b9be33ce3578b9e9ddf5ea96d869ef407",
+   "size": 2357,
+   "packed": 1128
+  },
+  {
+   "path": "source/main.go",
+   "sha256": "22b80e58356ac1b70f1b1c3f91ed0f8a12fa0b613f674b9ef5cd7b3e16cd002b",
+   "size": 28384,
+   "packed": 8826
+  },
+  {
+   "path": "source/native.go",
+   "sha256": "90f95dff8c02a8f7a9041c988edebb4af138ff0d54a2092d005d5db67c96ddde",
+   "size": 14455,
+   "packed": 5347
+  },
+  {
+   "path": "source/openfile.go",
+   "sha256": "a82de2319814b8af94d8939aef8807dee76f037b5c9e20d0f9d0ff28efc4c04d",
+   "size": 3423,
+   "packed": 1616
+  },
+  {
+   "path": "source/os_other.go",
+   "sha256": "956f992ef18c65e951a0eb6ce2b90aa33c2f5c1f92f0ab668944608f7de8356f",
+   "size": 2022,
+   "packed": 878
+  },
+  {
+   "path": "source/os_windows.go",
+   "sha256": "7ce35bd240a5225fd53e84b384c56a5ce668f4c6b4268a0d21b19bd9b584b0b7",
+   "size": 4197,
+   "packed": 1867
+  },
+  {
+   "path": "source/pack.go",
+   "sha256": "f6399d44aea479d183044e2fd99f09efbaa2cdfc98522e51e501cc12704ea60e",
+   "size": 6893,
+   "packed": 2690
+  },
+  {
+   "path": "source/rpcn.go",
+   "sha256": "4b07d470acf6efce9f82050681bcae722b04c872d175357b519e8a819638c996",
+   "size": 10715,
+   "packed": 4216
+  },
+  {
+   "path": "source/setup.go",
+   "sha256": "4137ad2be5f65c9e9c6996ca712821fbfc4e445eff71ed2c74c463b3e41e47a4",
+   "size": 15797,
+   "packed": 5460
+  },
+  {
+   "path": "source/share.go",
+   "sha256": "8ab267e00d97293bdf9dd57f1b66a95f00d3bf8aa1f0b3425f509355eb0f5373",
+   "size": 707,
+   "packed": 440
+  },
+  {
+   "path": "source/shell_other.go",
+   "sha256": "6229eb97fe4f41f92969e4d7485ba9a3b86b9e876343ca6ae7d1aeb4878d9b0d",
+   "size": 1905,
+   "packed": 784
+  },
+  {
+   "path": "source/shell_windows.go",
+   "sha256": "e4e805c5209e1e4977587e5965dbd561ccf3eab3f1c574171a545cc8946e5d16",
+   "size": 8455,
+   "packed": 3315
+  },
+  {
+   "path": "source/sync.go",
+   "sha256": "44ef05951d772aba1679f117d5e34187319b38eed2884f4cd4a5d8642a1c61fe",
+   "size": 6743,
+   "packed": 2525
+  },
+  {
+   "path": "source/systems.go",
+   "sha256": "cb7a0383765e1bd365fd86cd383ee785a4c5527257c009708f6f7cb60abd40af",
+   "size": 18190,
+   "packed": 6334
+  },
+  {
+   "path": "source/update.go",
+   "sha256": "855a08d6b6ec8ef072d450ac4ac1e17ed060d7d7915f494e4561894bf1b08259",
+   "size": 9775,
+   "packed": 3497
+  },
+  {
+   "path": "source/web/account.js",
+   "sha256": "e00d8623b74e837b918b4bee39c447685deeed198374beba2665ca99bc54f354",
+   "size": 16549,
+   "packed": 6030
+  },
+  {
+   "path": "source/web/app.css",
+   "sha256": "7a2338d5178d4428a84eb1792ffb63286cdca885ce56618ae69c7cd9e4bc2f18",
+   "size": 16775,
+   "packed": 4412
+  },
+  {
+   "path": "source/web/app.js",
+   "sha256": "dd4120b84e58d2bc1def700c95afae4af817919c2657c1d61c5a0392649ad8bf",
+   "size": 105154,
+   "packed": 35486
+  },
+  {
+   "path": "source/web/controls.js",
+   "sha256": "7bde071c155be6d1c72331e45fb25ba45e2f0ad75b397157c256b503bc0ac639",
+   "size": 12373,
+   "packed": 4591
+  },
+  {
+   "path": "source/web/ejs/LICENSE.txt",
+   "sha256": "a617fab6d251b3302b1cb2c1c94f52d1c584f6fcb2fc218ec1a475bc08053a61",
+   "size": 35111,
+   "packed": 12086
+  },
+  {
+   "path": "source/web/ejs/compression/extract7z.js",
+   "sha256": "4ac9933b995a516cb6b3ca4027db860278372a20c21c405d93ceb1998498853a",
+   "size": 280155,
+   "packed": 74124
+  },
+  {
+   "path": "source/web/ejs/compression/extractzip.js",
+   "sha256": "3cc825428724213acd43d30552a78008e0869b2326de17dee240dbff9ee2f629",
+   "size": 196199,
+   "packed": 57382
+  },
+  {
+   "path": "source/web/ejs/compression/libunrar.js",
+   "sha256": "bc35b98ec95020ec047f4762de3e66629741eee3826022195498d2a1e0fc102c",
+   "size": 66684,
+   "packed": 21573
+  },
+  {
+   "path": "source/web/ejs/compression/libunrar.wasm",
+   "sha256": "e4ea9bd0b13a9767916b424469e30205f47f267ecd9125ed56fb9ff0b9bc1b58",
+   "size": 173799,
+   "packed": 74036
+  },
+  {
+   "path": "source/web/ejs/cores/melonds-LICENSE.txt",
+   "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+   "size": 35147,
+   "packed": 12091
+  },
+  {
+   "path": "source/web/ejs/cores/melonds-thread-wasm.data",
+   "sha256": "2f81a605d8eab544aabdac01ada45a21c3a8d9f9ccdf4ec1238c942cbd0631ca",
+   "size": 1255844,
+   "packed": 1256252
+  },
+  {
+   "path": "source/web/ejs/cores/pcsx_rearmed-LICENSE.txt",
+   "sha256": "0efb4db8000c609bd2f06e61fcbc59af05519d122f5b3597b7c493224946c61d",
+   "size": 18730,
+   "packed": 7163
+  },
+  {
+   "path": "source/web/ejs/cores/pcsx_rearmed-wasm.data",
+   "sha256": "fe5515f6c29f093f0e8c01824b213804f1f76eb9cb4c97c72fe2cc17606bfbc2",
+   "size": 1039627,
+   "packed": 1039970
+  },
+  {
+   "path": "source/web/ejs/cores/ppsspp-LICENSE.txt",
+   "sha256": "ff265754cbb2e0d3b674f90a79ef5bbaa1f7f1075aec9f5e241524520e5049fa",
+   "size": 19740,
+   "packed": 7441
+  },
+  {
+   "path": "source/web/ejs/cores/ppsspp-assets.zip",
+   "sha256": "046f52792a06e3b6d07c8ff3961f11271102080760be4b2c38b1a3260054bad4",
+   "size": 10873836,
+   "packed": 10856104
+  },
+  {
+   "path": "source/web/ejs/cores/ppsspp-thread-wasm.data",
+   "sha256": "cb46c33a3a8444b707f7a03fe00414d916ab55a41e85fbf0c59611aa643252da",
+   "size": 4581537,
+   "packed": 4582960
+  },
+  {
+   "path": "source/web/ejs/cores/reports/melonds.json",
+   "sha256": "568f4ca9e4fb6ca8220d48047ae5ee3a7a1452c820b6718ef8b3888efed05a6a",
+   "size": 167,
+   "packed": 148
+  },
+  {
+   "path": "source/web/ejs/cores/reports/pcsx_rearmed.json",
+   "sha256": "93b99266955ab16e9aa0faa0d6338f4a29b50c197764dd48be945573a5b449c1",
+   "size": 149,
+   "packed": 138
+  },
+  {
+   "path": "source/web/ejs/cores/reports/ppsspp.json",
+   "sha256": "4816d70f1ba5f7081da671ca185d0e048035362df3329b532c7892d4bad343bb",
+   "size": 167,
+   "packed": 148
+  },
+  {
+   "path": "source/web/ejs/emulator.css",
+   "sha256": "0ba5b1ce183b6ecb95c17e54e89fbae77697ebb94ec23caca5fd19f9b569defe",
+   "size": 33532,
+   "packed": 5314
+  },
+  {
+   "path": "source/web/ejs/src/GameManager.js",
+   "sha256": "f026130eda3648557498c54c70cbb5b36fd71b088e7e42e5a13e413aab11d888",
+   "size": 19048,
+   "packed": 4317
+  },
+  {
+   "path": "source/web/ejs/src/compression.js",
+   "sha256": "bd6723ec29fee8de81118cfbddfcb53301b8f41f7c6fb22c2de44dedbf111c2c",
+   "size": 6409,
+   "packed": 1699
+  },
+  {
+   "path": "source/web/ejs/src/emulator.js",
+   "sha256": "24ebac4baf739892046b82c3bdf01d5b6795b801b77d289e43a4c7d59f9666be",
+   "size": 341775,
+   "packed": 64875
+  },
+  {
+   "path": "source/web/ejs/src/gamepad.js",
+   "sha256": "27707ee9256cf3e1a6f32d1c3c42f2aed991d637773699fff566008229cc09c8",
+   "size": 6054,
+   "packed": 1504
+  },
+  {
+   "path": "source/web/ejs/src/nipplejs.js",
+   "sha256": "cf745190f5dc5db942ad54f5683d56c6d6da445646f4b4fc23c049c9985a04df",
+   "size": 20259,
+   "packed": 6224
+  },
+  {
+   "path": "source/web/ejs/src/shaders.js",
+   "sha256": "79bcd4c35740b2858fc28f2f1894ddb8f483f1aba6f564869a713515726fe902",
+   "size": 139565,
+   "packed": 37030
+  },
+  {
+   "path": "source/web/ejs/src/storage.js",
+   "sha256": "06759f310bb2d782d2728e1d3417a0d8f613eff935d2959c1a705670041a6f2e",
+   "size": 4600,
+   "packed": 840
+  },
+  {
+   "path": "source/web/files.js",
+   "sha256": "aca3fd488ba84ac93c297ac20cdb2507e3f24ac82a63cc85f932eeb64705a65f",
+   "size": 13763,
+   "packed": 5315
+  },
+  {
+   "path": "source/web/fonts/figtree.woff2",
+   "sha256": "85d7f36bea5381fb9d47b8bf214dcac04a358c7f8676cb186cf0ecbc4ca3968f",
+   "size": 19472,
+   "packed": 19432
+  },
+  {
+   "path": "source/web/fonts/jura4.woff2",
+   "sha256": "fe5bfaac974f83e44e16b52d09bda64fca2916d09fd71deedea32046ab7fe812",
+   "size": 13424,
+   "packed": 13452
+  },
+  {
+   "path": "source/web/fonts/jura6.woff2",
+   "sha256": "d7641941129172111e1c9c4e6c1ebf2ecf0613fe087e3bbb82adcfdc8fae344e",
+   "size": 13656,
+   "packed": 13684
+  },
+  {
+   "path": "source/web/fonts/oxanium5.woff2",
+   "sha256": "630d60908857884430c6cae7569bfe434a00be27254078c907960ab624b970b6",
+   "size": 8552,
+   "packed": 8580
+  },
+  {
+   "path": "source/web/fonts/oxanium7.woff2",
+   "sha256": "7e4a2dd9c11bae9db248a7456a3d85dcfe1c6a2dba9a5dce3f6407c58224e2fa",
+   "size": 8320,
+   "packed": 8348
+  },
+  {
+   "path": "source/web/fonts/round5.woff2",
+   "sha256": "a7cd9c2e02d0f849e46827926f2791aeb687b3a3689d0a2fce621cb61bfaf96f",
+   "size": 21044,
+   "packed": 21077
+  },
+  {
+   "path": "source/web/fonts/round8.woff2",
+   "sha256": "cc68600a7ce6114792aa0e01cb0d56300a85fae2164072aaf3b7ec981a0b35ca",
+   "size": 21736,
+   "packed": 21769
+  },
+  {
+   "path": "source/web/fonts/saira4.woff2",
+   "sha256": "dc06c1d83a7b883228245fc6f03bef602ba9893d5538729b3dde61d57bb5b7ff",
+   "size": 17480,
+   "packed": 17513
+  },
+  {
+   "path": "source/web/fonts/saira6.woff2",
+   "sha256": "47d09573929c8e20049aa22875ee37f5457aef16b2ddef9c22bf402827e79945",
+   "size": 17276,
+   "packed": 17309
+  },
+  {
+   "path": "source/web/fonts/silkscreen.woff2",
+   "sha256": "b87af7de23630e290890af06d4cbff7f225eae8eaaf01778cc99c4852df6f922",
+   "size": 8000,
+   "packed": 8028
+  },
+  {
+   "path": "source/web/fonts/techmono.woff2",
+   "sha256": "c28b2e03075e25450229ec184b1c1c807bb8de87518c08aebef368ebe1b14cb8",
+   "size": 13156,
+   "packed": 13184
+  },
+  {
+   "path": "source/web/fonts/unbounded.woff2",
+   "sha256": "e3fe0cc50275c674217c7c3ae45101356324389c243560af73a86b016cc93aec",
+   "size": 49880,
+   "packed": 49804
+  },
+  {
+   "path": "source/web/friends.js",
+   "sha256": "4333b4c3f3a1b329d2a01b66cd7b00a2b120c3cc91942675872fc24b9af9c409",
+   "size": 32672,
+   "packed": 10759
+  },
+  {
+   "path": "source/web/icon.svg",
+   "sha256": "eb243f6c79d0cd82a5eafbf3fae62b3416754c7a47478c0da018154e2987992d",
+   "size": 865,
+   "packed": 417
+  },
+  {
+   "path": "source/web/icons/128.png",
+   "sha256": "b6712a914cbd30dc800e1a1c9385a993fb1ed6cea229abc56421d8c01e07afd9",
+   "size": 8149,
+   "packed": 8177
+  },
+  {
+   "path": "source/web/icons/16.png",
+   "sha256": "be7ca50567c4d77acee98411aa7d16874a50fbf0430b670004b790c1909110f6",
+   "size": 721,
+   "packed": 749
+  },
+  {
+   "path": "source/web/icons/24.png",
+   "sha256": "493faa6241b6b70b93039881290248c6815dacbcf2e2499d56828b34167da0ce",
+   "size": 1147,
+   "packed": 1175
+  },
+  {
+   "path": "source/web/icons/256.png",
+   "sha256": "58eb54c8368f42795dd92e551dc4bc8bb3e513ea0845d26b83537c6f4c2bcbcd",
+   "size": 19091,
+   "packed": 18916
+  },
+  {
+   "path": "source/web/icons/32.png",
+   "sha256": "203ea94760bf3540f296b69add8f4d3ef0e042621cb3dc35c91e7fabe1bb277d",
+   "size": 1665,
+   "packed": 1693
+  },
+  {
+   "path": "source/web/icons/48.png",
+   "sha256": "5c1436e08bafe3e822b154e8ac3e0b059de4c78d75769399fd314b62f12c4ca5",
+   "size": 2655,
+   "packed": 2683
+  },
+  {
+   "path": "source/web/icons/64.png",
+   "sha256": "aeb2fabb8569787849ac2190cb9af4cd4f3fab6352f0326bcf197749d2fa1f2f",
+   "size": 3650,
+   "packed": 3678
+  },
+  {
+   "path": "source/web/index.html",
+   "sha256": "82c5aa3865bca75b52ad3a2e809c76b5bfd113c071829b7ff94c38b2b3a8a0dd",
+   "size": 2276,
+   "packed": 793
+  },
+  {
+   "path": "source/web/lib/keys.min.js",
+   "sha256": "c08ad63ea5290504b67b63d8aa7e999554e8d0b50c30a1709ff2e9ba91c7d2fd",
+   "size": 60009,
+   "packed": 22528
+  },
+  {
+   "path": "source/web/lib/peerjs-LICENSE.txt",
+   "sha256": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397",
+   "size": 1108,
+   "packed": 686
+  },
+  {
+   "path": "source/web/lib/peerjs.min.js",
+   "sha256": "7604d8c31bec4f134b0d15c2d80b1d095ea18af005354f439f14291fcd7b4168",
+   "size": 86948,
+   "packed": 22781
+  },
+  {
+   "path": "source/web/looks.js",
+   "sha256": "b37015694b0c38f88b73b8a953b09e09d3998536d342bc930580bbcd792c41b9",
+   "size": 14641,
+   "packed": 5165
+  },
+  {
+   "path": "source/web/native.js",
+   "sha256": "c92627a161fb38bcf9be0ca0e86d202ff878dc2c36b65ace95d8c14ea5064ffe",
+   "size": 27548,
+   "packed": 10435
+  },
+  {
+   "path": "source/web/net.js",
+   "sha256": "b9178d99b7acf411a8e0e4986799f9412795e86cbf2552b1038735bc28cda018",
+   "size": 18876,
+   "packed": 6910
+  },
+  {
+   "path": "source/web/news.js",
+   "sha256": "2c4ada407eb3290c102ac7eed47d05edbd2d63639e708d26891c77fd63af5919",
+   "size": 11902,
+   "packed": 4407
+  },
+  {
+   "path": "source/web/online.js",
+   "sha256": "a858edc18a9d808297620e45380481d582c150ef085b12fd595558b9dbdc6155",
+   "size": 26542,
+   "packed": 8581
+  },
+  {
+   "path": "source/web/player.html",
+   "sha256": "0c57318b359905ba263c110a14af572a8d3293c9ef28698ed26ca2895bc8f6bd",
+   "size": 1184,
+   "packed": 635
+  },
+  {
+   "path": "source/web/player.js",
+   "sha256": "b06da1d7c480a8e6c4a804f80461b32ef8a9764517726b599c3ff62e732ac0df",
+   "size": 18283,
+   "packed": 6999
+  },
+  {
+   "path": "source/web/players.js",
+   "sha256": "d6d23e086dc0636e91ee2471975e4ae03fd08447f6c791003c6bae6d4c1b9468",
+   "size": 19837,
+   "packed": 6699
+  },
+  {
+   "path": "source/web/progress.js",
+   "sha256": "accc8e60c852ba5876efc5c259a69644c7c9db289340b8a84b2e6318665b3459",
+   "size": 11248,
+   "packed": 4211
+  },
+  {
+   "path": "source/web/scene.js",
+   "sha256": "1ee10293236ac689c717f3552c15dcc91b39e9c4357a205626c94096cd98395f",
+   "size": 33520,
+   "packed": 11746
+  },
+  {
+   "path": "source/web/setup.css",
+   "sha256": "0380a8fa3dfb5e1c4d096e9294711ed8b5bf65bb257ccfaa4118d826ea76957e",
+   "size": 2163,
+   "packed": 968
+  },
+  {
+   "path": "source/web/setup.html",
+   "sha256": "ba30dd01f09bcac79404b090ba6068724eb069814370cf45276f77d6d3428c0b",
+   "size": 351,
+   "packed": 248
+  },
+  {
+   "path": "source/web/setup.js",
+   "sha256": "9a80842032f2fb34d367985512dc1da49d04412b5ea86ba96752a73111cec0e6",
+   "size": 5557,
+   "packed": 2358
+  },
+  {
+   "path": "source/web/skins.css",
+   "sha256": "77330f703a1e1a851be166f42a335d7747f74dede612292b8713fca6060a1ae9",
+   "size": 55815,
+   "packed": 11901
+  },
+  {
+   "path": "source/web/sound.js",
+   "sha256": "6df8d04a72ec796c179585ed64d7280a81d0ddfd6a038e36ed73cfd5f03607da",
+   "size": 2070,
+   "packed": 933
+  },
+  {
+   "path": "source/web/split.js",
+   "sha256": "40f64592ec67e0dc1e633db3fb73b17f18d6faed84e80796745db5f032bde0c3",
+   "size": 6838,
+   "packed": 2621
+  },
+  {
+   "path": "source/window.go",
+   "sha256": "d13d0fdcb3983cc0754bac6933e1919e84c97261267ad94a81c734c1d82c2021",
+   "size": 1543,
+   "packed": 876
+  },
+  {
+   "path": "README.txt",
+   "sha256": "c08a106e1462a8d822fdf3578daa6d9cd8a8b4423e87dcd65a7cc3210fc730f1",
+   "size": 8518,
+   "packed": 3597
+  },
+  {
+   "path": "Joydrome.exe",
+   "sha256": "53f9ac74a63873b1ec61841c1a8db7c0a86612f2d1e9add1fde3d83825ac5bbd",
+   "size": 28144128,
+   "packed": 22050800
+  }
+ ]
+}
