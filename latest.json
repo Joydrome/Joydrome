@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.1",
+ "version": "5.8.2.2",
  "notes": "",
  "files": [
   {
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "c5d4207d83df62f8e3fa6b713f7addb776bb39f56ea5090303f94ecb39c4d9a6",
+   "sha256": "5b22a28c0234eb79723221e6ea6638d99b824de090ba74223d23dcfce4fcb60f",
    "size": 29454,
    "packed": 9045
   },
@@ -1540,15 +1540,15 @@
   },
   {
    "path": "source/web/account.js",
-   "sha256": "cdc8c362f1bcd88f25e3a5581c3a77b3ae03094b195fc092e5e4ec9497cfbd69",
-   "size": 17055,
-   "packed": 6244
+   "sha256": "fd1de602a0af7fc2fd9db3a4a885e5a496143e695599f0f45cdebfa62e8b9712",
+   "size": 17141,
+   "packed": 6285
   },
   {
    "path": "source/web/accounts.js",
-   "sha256": "f971ea9088ed649f076cb8344fcbc4e7716574451bbe7d0b72cd0ab829739fc6",
-   "size": 12888,
-   "packed": 4281
+   "sha256": "1e17d88f9dc604b913ee9fa715a1d1c48b5b5cdecaa8f4ba4d1d4254a0ebe124",
+   "size": 12934,
+   "packed": 4308
   },
   {
    "path": "source/web/app.css",
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "dc225d2c9c419cf0dc9c96ab2216fff342451d873bce481f678954c5583f2aac",
-   "size": 111390,
-   "packed": 37697
+   "sha256": "eeb379a656d36d77497cc1ce436f0c066cb5d667a7a114ba0b4a561a6aaf7da4",
+   "size": 113151,
+   "packed": 38313
   },
   {
    "path": "source/web/chat.js",
@@ -1576,9 +1576,9 @@
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "b1290ec14de491d12c64e03e79dbb49c7b0301458a27da18b75f86f0a82b87e9",
-   "size": 12452,
-   "packed": 4620
+   "sha256": "22c6e36369052668fdb2c68d95b72243f989618f71b08ebf885a2143377c23e8",
+   "size": 12778,
+   "packed": 4724
   },
   {
    "path": "source/web/crew.js",
@@ -1924,9 +1924,9 @@
   },
   {
    "path": "source/web/moments.js",
-   "sha256": "08fa5b042e936c3a98a797e519613bd61b78db20680b7de971596563b7cca29e",
-   "size": 16516,
-   "packed": 6188
+   "sha256": "a767c39ed4640c4ac05d211c50451121eaf37e1990d4f7bcd115f8affffd1da7",
+   "size": 16562,
+   "packed": 6214
   },
   {
    "path": "source/web/music.js",
@@ -1960,9 +1960,9 @@
   },
   {
    "path": "source/web/online.js",
-   "sha256": "59e620a6000553e18703d5bb251e09e3b25e554d5afd4c683ceeb0291e3fc3d8",
-   "size": 26677,
-   "packed": 8618
+   "sha256": "161cd4dbc2104b5a930c1bbcb4a752eebdac33524cfd131534c3f52e459548eb",
+   "size": 26754,
+   "packed": 8656
   },
   {
    "path": "source/web/pad.html",
@@ -1996,9 +1996,9 @@
   },
   {
    "path": "source/web/players.js",
-   "sha256": "e0709498ab38d4c7a7a0ace449aaa687b75eebef46a4beed8ee6f743ba263450",
-   "size": 20023,
-   "packed": 6752
+   "sha256": "f85cbdbbefdffc704c37f128d2e38fbd75cd1c76f8311fc09529ed7f3aacebad",
+   "size": 20080,
+   "packed": 6781
   },
   {
    "path": "source/web/progress.js",
@@ -2044,9 +2044,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "3f7c52acf8564452070e1494910fa219f7ad8e54e3dbbdd39a6f3f88fd48f943",
-   "size": 67892,
-   "packed": 14475
+   "sha256": "feea7ba72e82d6ffc578062dc5654704754b8d69009dbf7fc3240cc53dc51b47",
+   "size": 68571,
+   "packed": 14618
   },
   {
    "path": "source/web/sound.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "6416d544c817415b5ec3a0f06c83db53d3aa3115c8f3a193f292c2c457667cb3",
-   "size": 28628992,
-   "packed": 22203924
+   "sha256": "8eb7b88ed9e7017c1ede2e9d0c0a1d3fcc840fc4c773a934abccc7cee0cfe35b",
+   "size": 28632064,
+   "packed": 22204659
   }
  ]
 }
