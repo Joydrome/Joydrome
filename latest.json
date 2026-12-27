@@ -1,12 +1,12 @@
 {
- "version": "5.8.2.13",
- "notes": "",
+ "version": "5.9.0",
+ "notes": "- Nintendo 3DS. Both screens, touch, sharper pictures and save states. Plays .3ds, .cci, .cxi, .cia and .3dsx files, as long as they are decrypted.\n- PS Vita. Joydrome gets the console's software from Sony by itself. Plays VPK files, game folders and packages with their license. The engine is still experimental, so some games do not run yet.\n- Touch with the mouse, or with the right stick and R3. On the Vita, hold R2 while you do it, and L2 for the pad on the back.\n- Both have a menu style, music and sounds of their own.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
-   "sha256": "1c5f143c9f88e3ac6ad2859b3be55eb830255d4602307f968a59b04896ee2719",
-   "size": 378880,
-   "packed": 192804
+   "sha256": "140b17388efcef28bcc94d07c1504473e3e20277fd834e1ec7137460fbc74f23",
+   "size": 379392,
+   "packed": 192897
   },
   {
    "path": "engine/fceumm_libretro.dll",
@@ -604,9 +604,9 @@
   },
   {
    "path": "source/browse.go",
-   "sha256": "718645e21e01f8e33a9bbe9173552b7f6433723581e42eea05415be8a3ff94e2",
-   "size": 10057,
-   "packed": 3626
+   "sha256": "fd475f8c33df798fc1fc25c02caa69b5e8bfd3f0f0743a3d24ab365c7f6b676f",
+   "size": 10647,
+   "packed": 3802
   },
   {
    "path": "source/build.bat",
@@ -622,9 +622,9 @@
   },
   {
    "path": "source/carts.go",
-   "sha256": "421d30590ee5e550400a570c1fd6e824e1070b778a135040ece9b1cf7ec7b18a",
-   "size": 5811,
-   "packed": 2436
+   "sha256": "6e83fd3b603e3bddb0b671b4724e2981b66e12d532b2ea9f9935b51cdffd0a43",
+   "size": 5982,
+   "packed": 2476
   },
   {
    "path": "source/clips.go",
@@ -634,15 +634,15 @@
   },
   {
    "path": "source/disc.go",
-   "sha256": "272a314f580924c48b1a41deb2ecd09a95e9de32423745b8dd26920f790968de",
-   "size": 10736,
-   "packed": 3598
+   "sha256": "aa11f5e746942441151fe269572d804e184ed200f9f554ff21c1ef3103f7e3cf",
+   "size": 11607,
+   "packed": 3860
   },
   {
    "path": "source/engine/corehost.c",
-   "sha256": "e9e4c5e3dd27aa55c2b6bf1cb6f23a3abd8e8d83b1d0e46566f702c1d098adb3",
-   "size": 42849,
-   "packed": 14043
+   "sha256": "c215e653910d46645f27ec965299253e7a04bb283caacbe7608223a0103c5f29",
+   "size": 43139,
+   "packed": 14156
   },
   {
    "path": "source/engine/gambatte-joydrome.patch",
@@ -754,9 +754,9 @@
   },
   {
    "path": "source/engine/licenses/versions.txt",
-   "sha256": "9c4a1c62baeecb03149e00ad7ad978c2b3ac6d2ee79227a104a9be7a35fdec36",
-   "size": 1069,
-   "packed": 649
+   "sha256": "f4cbebc7fba8b373fd0cee4a446c90160b89e681ad9818f86b9f61cd3bc95c16",
+   "size": 1085,
+   "packed": 663
   },
   {
    "path": "source/engine/ppsspp-joydrome.patch",
@@ -1366,9 +1366,9 @@
   },
   {
    "path": "source/engine.go",
-   "sha256": "6cfbefbd7cb80e46fecfe20bb80002b6e602f1a8e1ad2d25952ceab7bcd09530",
-   "size": 5344,
-   "packed": 2111
+   "sha256": "3c16ba0529bec807fb4cd498c8192fe715e5ce70b448ba7312f002c76b52cac5",
+   "size": 5634,
+   "packed": 2186
   },
   {
    "path": "source/extras.go",
@@ -1384,9 +1384,9 @@
   },
   {
    "path": "source/find.go",
-   "sha256": "52ee28bbef585f4e165083be67af61ae41f365353cf9e4ad30306383e0fd0c27",
-   "size": 14261,
-   "packed": 5136
+   "sha256": "90526ad6e4f729dd835b3f3eb1c7b265c1cdd02ceaa2afd1fad8d7631d77f6d2",
+   "size": 14369,
+   "packed": 5168
   },
   {
    "path": "source/formats.go",
@@ -1401,6 +1401,12 @@
    "packed": 49
   },
   {
+   "path": "source/handhelds.go",
+   "sha256": "b78928e1d8ac54d07f5401cb92a9f14f562e14fb54532e51142b9fc60f50aec4",
+   "size": 14183,
+   "packed": 5370
+  },
+  {
    "path": "source/icon.go",
    "sha256": "5b5c1e7b492c4b4c901c0dcd3593c77c71287b73a48d93e1a7a8da0e651d412c",
    "size": 3800,
@@ -1408,27 +1414,27 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "2d1f348b574cd8c3ac15669e1e58180bc0a6734533b92aee6e980d8e591deef9",
+   "sha256": "c7366743d87fd6a18327dfa279804a75681c0aa9a6bffb8e0881091c8fb9d1d8",
    "size": 39149,
-   "packed": 37673
+   "packed": 37672
   },
   {
    "path": "source/import.go",
-   "sha256": "8d4c32b4cd55ef35ecef422b011457cfb4b7cd0e8ae0092cac001c31527032fc",
-   "size": 5213,
-   "packed": 2164
+   "sha256": "a2afb3f7172f305a22596bf1208a4ae35e5434b49874f67d9d41c9af86553d8a",
+   "size": 5264,
+   "packed": 2181
   },
   {
    "path": "source/install.go",
-   "sha256": "0a0c173e3cefdc06e3b5c83bf4ccff27d020cdbf3e308542ce3cc29301314ba5",
-   "size": 5161,
-   "packed": 2152
+   "sha256": "74eb165d5b8b614034505761dbd98ac5177435f76bfbe5fd775184ab1b469b88",
+   "size": 5374,
+   "packed": 2223
   },
   {
    "path": "source/library.go",
-   "sha256": "cb12ee8fb6c8ff7179109c20715c1955ec07b57b18f6c4706c5fc0d276c9c7db",
-   "size": 10993,
-   "packed": 4127
+   "sha256": "6c11220870ff13453913e84ed7a7dbd3f9b299e4510af4796dc7f97b735e33bd",
+   "size": 11704,
+   "packed": 4310
   },
   {
    "path": "source/link.go",
@@ -1444,33 +1450,33 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "d9a26814b6d787184f3c55971cc8296f6110506a555a0cee47f645ab8cf46457",
-   "size": 29638,
-   "packed": 9088
+   "sha256": "afa489c7a95ffedbeff334742175cac4256576490095e543c77012e94d57c932",
+   "size": 29635,
+   "packed": 9085
   },
   {
    "path": "source/native.go",
-   "sha256": "2cfe328fd337a56f380897c424025c9f844f52f454977354a78b59ef5f00f3a0",
-   "size": 16638,
-   "packed": 6100
+   "sha256": "57d501d9bb45672aab6817daf2dc75e852405db19dfa6e8be800a7db2ba1491a",
+   "size": 17333,
+   "packed": 6327
   },
   {
    "path": "source/openfile.go",
-   "sha256": "a82de2319814b8af94d8939aef8807dee76f037b5c9e20d0f9d0ff28efc4c04d",
-   "size": 3423,
-   "packed": 1616
+   "sha256": "f45a391b7dcdaff56958b3233ac955e4a737305cb5ff6b168caecd7b3cec9e00",
+   "size": 3472,
+   "packed": 1634
   },
   {
    "path": "source/os_other.go",
-   "sha256": "0d3297cfcbe9750e243a74a637e3756ceff540a3604174c2881933f450f90c3d",
-   "size": 2044,
-   "packed": 889
+   "sha256": "79cf32e07b8d3a6f8078216823fd5c76887256d2d386ef370ce8cfe270700494",
+   "size": 2132,
+   "packed": 917
   },
   {
    "path": "source/os_windows.go",
-   "sha256": "d03f5be34989ea9a50dfa37a7439d48c4b95e7c1341c62d84b694ef26a50f37b",
-   "size": 4789,
-   "packed": 2125
+   "sha256": "0d5c8c86579f04d1f026469779237fff38ad180923c3dd8ba5975354ef931204",
+   "size": 4845,
+   "packed": 2149
   },
   {
    "path": "source/pack.go",
@@ -1528,9 +1534,9 @@
   },
   {
    "path": "source/systems.go",
-   "sha256": "cb7a0383765e1bd365fd86cd383ee785a4c5527257c009708f6f7cb60abd40af",
-   "size": 18190,
-   "packed": 6334
+   "sha256": "2b59b910d3875c8c616e5c03d52c3bcf53851209a3b58e9c4e651daafa5e8cb0",
+   "size": 19204,
+   "packed": 6542
   },
   {
    "path": "source/update.go",
@@ -1552,15 +1558,15 @@
   },
   {
    "path": "source/web/app.css",
-   "sha256": "afd08c4f05c13eab0386b3f6810d748e606bc16de3e3beb2c8445f2d1a01ba02",
-   "size": 16967,
-   "packed": 4454
+   "sha256": "bfba01a7deed7fc655af009342d2cede9890d5bf35aebb47f5975bc97169d2ae",
+   "size": 17051,
+   "packed": 4467
   },
   {
    "path": "source/web/app.js",
-   "sha256": "c08938c6e813cef389242297ea038c963d4e106bf943e469036b3edb771ff101",
-   "size": 119845,
-   "packed": 40641
+   "sha256": "4d127c4abef574b97a0f523bc7b97aef5dd7067e8698d2ae10bb565c15196b4c",
+   "size": 123124,
+   "packed": 41640
   },
   {
    "path": "source/web/chat.js",
@@ -1918,9 +1924,9 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "bff9f4d8747c1780c3900846f9d4ed86cfbd87f279bc5c1e826e6adc576a63e8",
-   "size": 14958,
-   "packed": 5263
+   "sha256": "b7c50e0d2d50f600e8ea733fc2b02d2dd55cd0e0a10b3cf18dfe461ccd2e9004",
+   "size": 15095,
+   "packed": 5309
   },
   {
    "path": "source/web/moments.js",
@@ -1930,15 +1936,15 @@
   },
   {
    "path": "source/web/music.js",
-   "sha256": "527caa525fcbcd3d978962ade6cdcd86a2d347a33e9dd12603d89f61cca777c2",
-   "size": 9340,
-   "packed": 3687
+   "sha256": "c4f391278a83b94de5b570176e1b245f126b635dbd3f69f8c4582ce30562d237",
+   "size": 9511,
+   "packed": 3733
   },
   {
    "path": "source/web/native.js",
-   "sha256": "4a6fdd6e16dc623f929ba729a6a6198996e88a00cbbc871dc859d4f45287511f",
-   "size": 30884,
-   "packed": 11544
+   "sha256": "7311d3b6cc9a6c2bb0fe804b37b206b2bcde1aeebe977f9e492cdd1fa1b39979",
+   "size": 32137,
+   "packed": 12026
   },
   {
    "path": "source/web/net.js",
@@ -1948,9 +1954,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "e9af4382734faa2e6b2938c9ea251a1ab3cd87324d3b7d190c3bc91362a3c7d8",
-   "size": 19431,
-   "packed": 7040
+   "sha256": "754c52cc40d7f23263e3c6959928a8176078d69d393f668e73cb18dd5001e2fe",
+   "size": 20097,
+   "packed": 7293
   },
   {
    "path": "source/web/notes.js",
@@ -2008,15 +2014,15 @@
   },
   {
    "path": "source/web/quality.js",
-   "sha256": "a47db00d2d7406d412e6bcdc8d786aa6d81e447a22b5726ec4708ed3393ca306",
-   "size": 16155,
-   "packed": 6447
+   "sha256": "bfef896002c33631222608e0336bbdfefc33fc684f230afea8e277b7ff01db15",
+   "size": 16650,
+   "packed": 6531
   },
   {
    "path": "source/web/scene.js",
-   "sha256": "5d3a091d4b870835e7f85f9297ef714ce28663aec093459af388a23b4395093b",
-   "size": 33547,
-   "packed": 11755
+   "sha256": "156ccf6ab0c74a9caa0902e329d5f9c853f717715be74f080f9a802d07800c1a",
+   "size": 33643,
+   "packed": 11783
   },
   {
    "path": "source/web/setup.css",
@@ -2044,9 +2050,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "779d8e27b7a5073b001a21c08905fc9c8f9e44d62b6ff87f8e58a52b5eb9b24b",
-   "size": 68803,
-   "packed": 14689
+   "sha256": "f5f4cda712e845706fdbe4f28d546517aa26a253358dbe95db315f8ce8ded564",
+   "size": 70700,
+   "packed": 15021
   },
   {
    "path": "source/web/sound.js",
@@ -2056,9 +2062,9 @@
   },
   {
    "path": "source/web/split.js",
-   "sha256": "40f64592ec67e0dc1e633db3fb73b17f18d6faed84e80796745db5f032bde0c3",
-   "size": 6838,
-   "packed": 2621
+   "sha256": "d69c7896deb57fea7f654bb663b1b3d7612db2d4eb853d2eff22473909e27dae",
+   "size": 7103,
+   "packed": 2689
   },
   {
    "path": "source/window.go",
@@ -2068,15 +2074,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "4b613beae6d49a1a25c78872a9e608aabb15247df0c3103a20242f467b9ea3e1",
-   "size": 9947,
-   "packed": 4152
+   "sha256": "c0664a4e3be36041f8dc7676f4c4ad5451c50da8b0dde299afd4734e99195c51",
+   "size": 10453,
+   "packed": 4281
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "fbadffb6b828c3dfdbf59118d544fc74e939331c17cf27eef1183e326ae25056",
-   "size": 28656640,
-   "packed": 22216752
+   "sha256": "878509322167dc8741a96d40e564e54d1e1710aee4e9c17bab93bb766dbc2c64",
+   "size": 28720640,
+   "packed": 22239463
   }
  ]
 }
