@@ -1,12 +1,12 @@
 {
- "version": "5.10.0",
- "notes": "- Joydrome Originals: a place for games made for Joydrome, left of the PlayStation. They are built in, and new ones arrive with updates.\n- The first one is PALEWICK, a survival game that really runs on a PlayStation. Search farms, towns and a dead city, fight or hide from the infected and bandits, and follow the light.\n- Ten survivors to choose and dress, 24 skills, things to make, camps with traders and jobs, wild animals, four bosses, a story with two endings and an endless mode.\n- Up to four players on one screen. It splits when you part, and friends can join at any time with Start.\n",
+ "version": "5.11.0",
+ "notes": "- Play PALEWICK with people on other computers. Quick match, a room with a code, or invite friends while you play. Everyone gets the whole screen.\n- Real photographs of every console, and new covers.\n- Long conversations in PALEWICK come in pages and never cover the choices below them.\n- If you continue a saved game alone, the others can come back in with Start.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
-   "sha256": "140b17388efcef28bcc94d07c1504473e3e20277fd834e1ec7137460fbc74f23",
+   "sha256": "c4d43c18ef59da51017f7284ce6667d610f6ddd5e653206d75254a895d7d4061",
    "size": 379392,
-   "packed": 192897
+   "packed": 193065
   },
   {
    "path": "engine/fceumm_libretro.dll",
@@ -640,9 +640,9 @@
   },
   {
    "path": "source/engine/corehost.c",
-   "sha256": "c215e653910d46645f27ec965299253e7a04bb283caacbe7608223a0103c5f29",
-   "size": 43139,
-   "packed": 14156
+   "sha256": "eac4d92b785c761799bdd55a5e57832007c9ebcdece56f28351c1a8317a74a25",
+   "size": 44108,
+   "packed": 14463
   },
   {
    "path": "source/engine/gambatte-joydrome.patch",
@@ -655,6 +655,12 @@
    "sha256": "a86ec650f65b49cb23ecbab97191d97be2be6d30f66a29d440cc2b89b54ac981",
    "size": 474353,
    "packed": 123180
+  },
+  {
+   "path": "source/engine/licenses/console-photos.txt",
+   "sha256": "2132058535bf88ec6e73b026db484c936ac2ffffe58387fc142734dd95b66c48",
+   "size": 1093,
+   "packed": 635
   },
   {
    "path": "source/engine/licenses/fceumm.txt",
@@ -1414,7 +1420,7 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "bb6040a1d27958d6921f78ace7206c9cc3532ff695ccaf8bfb71438d096771d8",
+   "sha256": "e0229fb7591f9603cbbea0246f351e0bf60e78911e6f690bac10d718313a2937",
    "size": 39157,
    "packed": 37680
   },
@@ -1450,7 +1456,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "ca9de6ea710f36758e64213d5f43cbfb0501263ce05756cf05eefbae92294a06",
+   "sha256": "4057a64846c417d39a2e3ff6915325ca1bf01b71baf068c8c0f63f59be41cfb8",
    "size": 29733,
    "packed": 9111
   },
@@ -1467,22 +1473,28 @@
    "packed": 1634
   },
   {
-   "path": "source/originals/games/palewick/about.json",
-   "sha256": "3faaaeacb73707c18a5b7b4060a63f32f2ba01b341fa34c3504866e734f35b48",
-   "size": 1145,
-   "packed": 664
+   "path": "source/originals/LICENSE.txt",
+   "sha256": "953cba7f2861115a0b0648e1cf82554a0c1cdedf9748c7bcac4daad48586a4b7",
+   "size": 1327,
+   "packed": 772
   },
   {
-   "path": "source/originals/games/palewick/cover.png",
-   "sha256": "c5f706fad56e6fd5474354e66dc1a4e037595fd1be27f4cfcf3d1094f145694f",
-   "size": 7599,
-   "packed": 7115
+   "path": "source/originals/games/palewick/about.json",
+   "sha256": "8d6c3f1c55f5b7da30ade5a3c17d3229eda2d768523701f43e883cdbb193d3dd",
+   "size": 1837,
+   "packed": 893
+  },
+  {
+   "path": "source/originals/games/palewick/cover.jpg",
+   "sha256": "3cb8225c5a597dd05b7d0bdbb2d7cc7c1b910e4ea45a8d3ffcff65a0a981f0b5",
+   "size": 144593,
+   "packed": 144343
   },
   {
    "path": "source/originals/games/palewick/game.exe",
-   "sha256": "670e7881e6de584aed0c5bf232944151f3cda84a99040378fd2cc027f9decec0",
-   "size": 401408,
-   "packed": 212313
+   "sha256": "1efd9de41e28ffb070501dc428e336ddc17a874c2e3d0612964fd32ed20ffea2",
+   "size": 411648,
+   "packed": 213699
   },
   {
    "path": "source/originals/palewick/art.py",
@@ -1504,9 +1516,9 @@
   },
   {
    "path": "source/originals/palewick/build.sh",
-   "sha256": "0fc0ed1c43397ad113abb9d4270e660f5163dd1f73f35813477372e5935d9ee8",
-   "size": 1241,
-   "packed": 781
+   "sha256": "31c6fb86ab65dcad7f6fe8c5dec1b71fef02f1083984bd5fcdfa6c53568574df",
+   "size": 1260,
+   "packed": 796
   },
   {
    "path": "source/originals/palewick/data.c",
@@ -1534,9 +1546,9 @@
   },
   {
    "path": "source/originals/palewick/game.h",
-   "sha256": "81abb20ba7b62cfb4acf2938f1eb6e8627ecf936398be6f3c5ec58e3ab45ecd5",
-   "size": 9993,
-   "packed": 3848
+   "sha256": "b9f91f7b3bc468a8a6d20bef33bec16f400352684cb1d0b73913c4b5950a6844",
+   "size": 10010,
+   "packed": 3857
   },
   {
    "path": "source/originals/palewick/gfx.c",
@@ -1552,9 +1564,9 @@
   },
   {
    "path": "source/originals/palewick/main.c",
-   "sha256": "8d218b6e2437d19ee2b9aeef9767b2502237cc7de1318e761418ad174f5c8316",
-   "size": 35786,
-   "packed": 12478
+   "sha256": "b263c6d22896ee402295877eed94f82d66edb1768f29fcd5b7177ced06c26e94",
+   "size": 38573,
+   "packed": 13489
   },
   {
    "path": "source/originals/palewick/perks.h",
@@ -1564,15 +1576,15 @@
   },
   {
    "path": "source/originals/palewick/plat.h",
-   "sha256": "62c7606cf07f5f7dd0cd00a1ea6d4f2c23bc6cf5baaa3d2c23cac0896f5aa1f2",
-   "size": 1475,
-   "packed": 783
+   "sha256": "a6286da0d31652d5d3d234d9b76f82da6ae8b9faa9db93885fb3d7a6157a3299",
+   "size": 1915,
+   "packed": 995
   },
   {
    "path": "source/originals/palewick/plat_pc.c",
-   "sha256": "4aefb277abe0e8ffd003f22411d736bef3358181ca236fa982f8ffe1c46bcf15",
-   "size": 6133,
-   "packed": 2215
+   "sha256": "fade80ebbe3abde9802ca9b3bcceeda203e9636ea49bd723ba716d76040767d4",
+   "size": 6156,
+   "packed": 2237
   },
   {
    "path": "source/originals/palewick/plat_ps1.c",
@@ -1588,9 +1600,9 @@
   },
   {
    "path": "source/originals/palewick/save.c",
-   "sha256": "80cedd4c699466371f4934c1bc0db290084c4866927ac81e1b510e9f5f61add3",
-   "size": 7265,
-   "packed": 2824
+   "sha256": "92d2878d10a8c20a22f455390d511e903af82785ebba850ec235b89ee9a674d8",
+   "size": 7457,
+   "packed": 2860
   },
   {
    "path": "source/originals/palewick/sound.py",
@@ -1618,9 +1630,9 @@
   },
   {
    "path": "source/originals/palewick/ui.c",
-   "sha256": "0b57dd3b2c900492ac18f21d067f1e322d649c7c064ea7bc2cd2b25b42fbebec",
-   "size": 25675,
-   "packed": 9102
+   "sha256": "f47e128496418f806f0dcaa102f677eb28902b87c33ca295aa041a3f45bf189a",
+   "size": 27578,
+   "packed": 9703
   },
   {
    "path": "source/originals/palewick/world.c",
@@ -1630,9 +1642,9 @@
   },
   {
    "path": "source/originals.go",
-   "sha256": "46763d3163764f0f41a3163566cdfd7e7b63f69da6db5614c673426d53f276f1",
-   "size": 1994,
-   "packed": 906
+   "sha256": "63063791b4445fd0fc8df6eeb9b5b5a5edd02bf5ad1f67dccecd831eb00955ec",
+   "size": 2311,
+   "packed": 1012
   },
   {
    "path": "source/os_other.go",
@@ -1726,15 +1738,15 @@
   },
   {
    "path": "source/web/app.css",
-   "sha256": "336ce3a0b242d12cff744424b8c04c51a97d83c3e93d735f8ff0342923507b54",
-   "size": 17443,
-   "packed": 4578
+   "sha256": "e84c379f1e8e02e1f59c76eb72447c225efdef3b86653cbe623441acfab81c56",
+   "size": 17598,
+   "packed": 4614
   },
   {
    "path": "source/web/app.js",
-   "sha256": "64fcbc8b4a5944dd6c03ecc2fd3244fb6d409c52b6ff879ae5fccdc0875b74bb",
-   "size": 125381,
-   "packed": 42333
+   "sha256": "753de56d6e7e7a60b113dbcea9a32a7c67b4113e343c62cb5f3f5b3d9ea137c5",
+   "size": 122173,
+   "packed": 41189
   },
   {
    "path": "source/web/chat.js",
@@ -1747,6 +1759,120 @@
    "sha256": "2c26863db87a0c6c00266d7fb9a1074890b893d6462015971bc5886fb9f64890",
    "size": 18844,
    "packed": 7007
+  },
+  {
+   "path": "source/web/consoles/a26.webp",
+   "sha256": "61283c95ebc14a0aa10384cf9cef27d26a1593694ced259ead51725cb2f82790",
+   "size": 44206,
+   "packed": 44170
+  },
+  {
+   "path": "source/web/consoles/a78.webp",
+   "sha256": "ad2335f9084c5e3936d13dc957752d8fc28568e5be860fd9b40b61fa34008267",
+   "size": 34304,
+   "packed": 34227
+  },
+  {
+   "path": "source/web/consoles/gb.webp",
+   "sha256": "179be7ec1cdede8a5a92a4c74db6fb5f6bd10ed10a809642921d907280f6c266",
+   "size": 20838,
+   "packed": 20871
+  },
+  {
+   "path": "source/web/consoles/gba.webp",
+   "sha256": "433e0d30e6915efa13e7ff8c80564e86ca8519db65c7b7265a95834c04900e73",
+   "size": 36564,
+   "packed": 36602
+  },
+  {
+   "path": "source/web/consoles/gbc.webp",
+   "sha256": "972f18628b3cd7ae52526c2d654968b2512037023196ce30f5c733683d4b58e2",
+   "size": 22724,
+   "packed": 22757
+  },
+  {
+   "path": "source/web/consoles/gen.webp",
+   "sha256": "5558552eb379b2a6a175d02dd21cf6796a5b6a4968cfc235fa188a96564cdb51",
+   "size": 36250,
+   "packed": 36217
+  },
+  {
+   "path": "source/web/consoles/gg.webp",
+   "sha256": "c00d4fdae57f849dcaeb6c5950e375d52303bf6525100e2957643767b18f9be8",
+   "size": 42932,
+   "packed": 42970
+  },
+  {
+   "path": "source/web/consoles/n3ds.webp",
+   "sha256": "28ccbcdc02e2e7c6d0f948b44721485f385032550d3de9a756c0b531492d1324",
+   "size": 40190,
+   "packed": 40228
+  },
+  {
+   "path": "source/web/consoles/nds.webp",
+   "sha256": "fb1fd34aa2718dc5770d8ff3a3b92c3e81398e8ef4cf80360d69536a0cae6dcc",
+   "size": 37586,
+   "packed": 37624
+  },
+  {
+   "path": "source/web/consoles/nes.webp",
+   "sha256": "9b88e4965eff845a1b73eb1acc9e2c31bf1a2aaa90952c138c5d2667a05fdd82",
+   "size": 31996,
+   "packed": 31966
+  },
+  {
+   "path": "source/web/consoles/ps1.webp",
+   "sha256": "d331ef1461ed0f5fd81d04c5d202ec23613d799d6fd88dadb7ad3bb7afc79260",
+   "size": 29754,
+   "packed": 29682
+  },
+  {
+   "path": "source/web/consoles/ps2.webp",
+   "sha256": "7d5216af248f3766574e09d03d5612548cb1a786f640220f7de685175c642b0a",
+   "size": 19398,
+   "packed": 19431
+  },
+  {
+   "path": "source/web/consoles/ps3.webp",
+   "sha256": "6ed2417ec61799df45abd069278e917e1abd1033da1d16322eb45b292f7a00be",
+   "size": 28964,
+   "packed": 28983
+  },
+  {
+   "path": "source/web/consoles/psp.webp",
+   "sha256": "a89e0a1bbc28d867506271d5cb1b31e5e686c2588c6555053632b90d35ba155e",
+   "size": 33634,
+   "packed": 33646
+  },
+  {
+   "path": "source/web/consoles/sms.webp",
+   "sha256": "e4206d1460bbcd84f411d6134ae8fe4c64a4ac707674e3c0335a8c8c9a5bb8dd",
+   "size": 52728,
+   "packed": 52751
+  },
+  {
+   "path": "source/web/consoles/snes.webp",
+   "sha256": "dd4df75cf250d90c2158fd8659ced78aaa4131690d2ee9e5dbb272f82854adac",
+   "size": 30124,
+   "packed": 30123
+  },
+  {
+   "path": "source/web/consoles/vita.webp",
+   "sha256": "290b94fce51ade71b686ac6b67bda36ecc0a786d9f024cf98875376201795d77",
+   "size": 29880,
+   "packed": 29913
+  },
+  {
+   "path": "source/web/consoles/x360.webp",
+   "sha256": "b6f69d7424d4256642c1fa3f129671972befb2e123152b9cf247164ec6dc3599",
+   "size": 16884,
+   "packed": 16917
+  },
+  {
+   "path": "source/web/consoles/xbox.webp",
+   "sha256": "f5173e5700cc49231d08370317a966c0f78853bf03c31c2eb3413f56481a77d0",
+   "size": 36434,
+   "packed": 36462
   },
   {
    "path": "source/web/controls.js",
@@ -1912,9 +2038,9 @@
   },
   {
    "path": "source/web/files.js",
-   "sha256": "64dfb5d8bcbee8e9866f16340200e25fef31507349a2a2f98a6fa1d64b25b035",
-   "size": 13762,
-   "packed": 5315
+   "sha256": "a5e77bb400162709dfecd89651cfc319f19de44acbdac15969f61088098ecf51",
+   "size": 13746,
+   "packed": 5304
   },
   {
    "path": "source/web/fonts/figtree.woff2",
@@ -1996,9 +2122,9 @@
   },
   {
    "path": "source/web/friends.js",
-   "sha256": "23991262147b85cf60c7a3550831655ac872a1d248f634a41d87d632494c5ec6",
-   "size": 36642,
-   "packed": 11942
+   "sha256": "6d444fa9da05ef1a8c019c0d1b51fb73ff065b37995977f3cddecfccb71be300",
+   "size": 37665,
+   "packed": 12267
   },
   {
    "path": "source/web/icon.svg",
@@ -2050,9 +2176,9 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "9f7339484fe31e74e90c35ba53516599b08296c2bf60b4a707a1e9b6645eb655",
-   "size": 3148,
-   "packed": 935
+   "sha256": "b8d4518de4e10bf1078b38f51164a4633557fad9c3b1fb36a9cf64500e0550d3",
+   "size": 3184,
+   "packed": 941
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2092,15 +2218,15 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "56972f99f5f2bb02397805658dc9c0d908e5b95c1b4cf33ff5f8051ebf84c20b",
-   "size": 15321,
-   "packed": 5386
+   "sha256": "0a618d9c5ea18e17e32b5c4e2c1a002da19a5ad5587863fe7789a69dbc8ea8cb",
+   "size": 15291,
+   "packed": 5367
   },
   {
    "path": "source/web/moments.js",
-   "sha256": "a767c39ed4640c4ac05d211c50451121eaf37e1990d4f7bcd115f8affffd1da7",
-   "size": 16562,
-   "packed": 6214
+   "sha256": "1a1f4389e4a6693902e68eb0b04eded1e49e41acc8ccf01c677a682b4927cf79",
+   "size": 16572,
+   "packed": 6216
   },
   {
    "path": "source/web/music.js",
@@ -2110,9 +2236,9 @@
   },
   {
    "path": "source/web/native.js",
-   "sha256": "3558124a3af40cedef39f7d70f8e7546d34a0edc1252e8a4689afbeb93e09823",
-   "size": 32201,
-   "packed": 12066
+   "sha256": "1db7ba228f9a4704ec531eab129f607210461815ee499af054bb9989ad99e19c",
+   "size": 32826,
+   "packed": 12263
   },
   {
    "path": "source/web/net.js",
@@ -2122,9 +2248,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "64aa2f35787f23242bd2f6ccecc6aa928e0cbff2de17665d9064122b59f93b27",
-   "size": 20823,
-   "packed": 7555
+   "sha256": "3d3bae6ddb7067da45970372015c1f938166f3f8d4e03c4eefe3e00275cde620",
+   "size": 21341,
+   "packed": 7705
   },
   {
    "path": "source/web/notes.js",
@@ -2170,9 +2296,9 @@
   },
   {
    "path": "source/web/players.js",
-   "sha256": "f85cbdbbefdffc704c37f128d2e38fbd75cd1c76f8311fc09529ed7f3aacebad",
-   "size": 20080,
-   "packed": 6781
+   "sha256": "4bc1edc66a2fdfd82be18e28c66cd0d8751d1338c63430f35fadd0b65001702c",
+   "size": 20090,
+   "packed": 6789
   },
   {
    "path": "source/web/progress.js",
@@ -2218,9 +2344,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "f5f4cda712e845706fdbe4f28d546517aa26a253358dbe95db315f8ce8ded564",
-   "size": 70700,
-   "packed": 15021
+   "sha256": "d801d95be7d31419a1bb71e7655c5cdbdd76074fa93ea5a9abfa68d43c58f93e",
+   "size": 71786,
+   "packed": 15291
   },
   {
    "path": "source/web/sound.js",
@@ -2235,6 +2361,12 @@
    "packed": 2689
   },
   {
+   "path": "source/web/together.js",
+   "sha256": "aa57bb61e013dbe1a8b72bd671dc9d87893c2a045af0571b6cd7e7dd027dfc79",
+   "size": 24436,
+   "packed": 8349
+  },
+  {
    "path": "source/window.go",
    "sha256": "f39f244844f2c14841b3ba1e4c8f960ff4d5a4d0ec1dca78ccdbe7e1e36894ea",
    "size": 2654,
@@ -2242,15 +2374,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "22fb92320e488ac08089899c32dfec63508e81003a2b9d5eb68fa70e0f41c2d4",
-   "size": 10775,
-   "packed": 4426
+   "sha256": "c509a72a2db8cfb8ae6da5cc1b3c561a4ed16a5a9bd43e89dda57c7a743f3bed",
+   "size": 11197,
+   "packed": 4595
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "7ece286036067e12bc00998a02723ba2727a1f8ddccd580368acc693c0a4c090",
-   "size": 29140992,
-   "packed": 22467274
+   "sha256": "10115ab20ecf34c0d538eafc4aacefa7052f3408b5bb1d60a83512509117df87",
+   "size": 29941248,
+   "packed": 23251811
   }
  ]
 }
