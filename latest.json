@@ -1,6 +1,6 @@
 {
- "version": "5.12.0",
- "notes": "- ASHEN MERIDIAN, a new Joydrome Original. A sci-fi shooter about a world lit by twelve mirrors, and what woke up when they went dark.\n- Eight story missions, three strikes, the endless Long Night and three kinds of matches against other players, online, on one screen for up to four, or both at once.\n- Three classes, 12 kinds of guns with rolled traits, six armour sets to mix and colour, talents, levels, orders, eight large enemies and a walking machine.\n- Play online now asks what you want to find in games that offer more than one kind.\n",
+ "version": "5.12.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1456,9 +1456,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "59ee78f179833057962b798ba5a95ac7a3da2e4a68ddbe324f34e90e99e3895b",
-   "size": 29796,
-   "packed": 9130
+   "sha256": "fdc8d86f3a8e97fb811f048cb19f6ba1c0b6e8046e908e859a3972e5e31396d5",
+   "size": 29798,
+   "packed": 9131
   },
   {
    "path": "source/native.go",
@@ -1474,15 +1474,15 @@
   },
   {
    "path": "source/originals/LICENSE.txt",
-   "sha256": "b484d94a8c7ebbce97d4a52fd8d9477380c743a087e6e06652ac0d5a36c53c5b",
-   "size": 2746,
-   "packed": 1482
+   "sha256": "84831252822ca79d388f432422580fb9ae55cb927a8592011ea656c5ab277621",
+   "size": 2763,
+   "packed": 1486
   },
   {
    "path": "source/originals/ashen/build.sh",
-   "sha256": "c562a8c99f13c6881c6a712c493d0178fa762e119185a9073e5af4f38d783454",
-   "size": 522,
-   "packed": 389
+   "sha256": "f9228598d73c078db54333c8da84bcef78ee3b5c859e3943ed73aba9d2a8c06b",
+   "size": 532,
+   "packed": 399
   },
   {
    "path": "source/originals/ashen/fonts/saira-300.woff2",
@@ -1510,9 +1510,9 @@
   },
   {
    "path": "source/originals/ashen/index.html",
-   "sha256": "2eb07d97313247e1a55679e2da6ac6287aa8bc7ae35e795a871e7d6021876ded",
-   "size": 514,
-   "packed": 327
+   "sha256": "fd259d1e4197e8c6b3ae07a6f6701ae1d755f174aada272becc91ca6e4712af9",
+   "size": 534,
+   "packed": 338
   },
   {
    "path": "source/originals/ashen/src/actors.js",
@@ -1864,9 +1864,9 @@
   },
   {
    "path": "source/originals/games/ashen/about.json",
-   "sha256": "9e342b23300f1b207fd67df4cc92fd15b169a1a0a78ca71999b2f5201f83f4f1",
-   "size": 2539,
-   "packed": 1210
+   "sha256": "12b1f25b4cf7e8bcea3fa47c079b077e569f63ff7d22afb1d885c2ad9f80b80e",
+   "size": 2546,
+   "packed": 1217
   },
   {
    "path": "source/originals/games/ashen/cover.jpg",
@@ -1876,9 +1876,9 @@
   },
   {
    "path": "source/originals/games/ashen/game.jgame",
-   "sha256": "afb90823bde96d50452d56ee9ef449d1fcb4b559da4aba7ae3206fd99303bb35",
-   "size": 81,
-   "packed": 98
+   "sha256": "4dc24106a8c05313bf9e51f3998da799e3d5e89991974e11ac714b9450c0053f",
+   "size": 91,
+   "packed": 110
   },
   {
    "path": "source/originals/games/ashen/play/fonts/saira-300.woff2",
@@ -1906,15 +1906,15 @@
   },
   {
    "path": "source/originals/games/ashen/play/game.js",
-   "sha256": "99084410146c68c2dd4f74038db239947dd0b1f0b8a6bc6d6cf873c5788a6d3f",
-   "size": 1032171,
-   "packed": 308624
+   "sha256": "34919a411d8be7d48f9105d6a531da49219b50b5ca491f7c58b3c960cc71d1af",
+   "size": 1032181,
+   "packed": 308641
   },
   {
    "path": "source/originals/games/ashen/play/index.html",
-   "sha256": "2eb07d97313247e1a55679e2da6ac6287aa8bc7ae35e795a871e7d6021876ded",
-   "size": 514,
-   "packed": 327
+   "sha256": "fd259d1e4197e8c6b3ae07a6f6701ae1d755f174aada272becc91ca6e4712af9",
+   "size": 534,
+   "packed": 338
   },
   {
    "path": "source/originals/games/ashen/play/style.css",
@@ -2146,9 +2146,9 @@
   },
   {
    "path": "source/originals/games/palewick/about.json",
-   "sha256": "8d6c3f1c55f5b7da30ade5a3c17d3229eda2d768523701f43e883cdbb193d3dd",
-   "size": 1837,
-   "packed": 893
+   "sha256": "9b1494fade7ca170ac6395d6e878a7c5a6b4ff5207f73eebe0a6c67168742097",
+   "size": 1844,
+   "packed": 897
   },
   {
    "path": "source/originals/games/palewick/cover.jpg",
@@ -2158,9 +2158,9 @@
   },
   {
    "path": "source/originals/games/palewick/game.exe",
-   "sha256": "1efd9de41e28ffb070501dc428e336ddc17a874c2e3d0612964fd32ed20ffea2",
+   "sha256": "a83fa4587dd4ba5609a6eb7e61204c5d283d80e4a59a87411f6363b43e28dbe7",
    "size": 411648,
-   "packed": 213699
+   "packed": 213687
   },
   {
    "path": "source/originals/palewick/art.py",
@@ -2182,9 +2182,9 @@
   },
   {
    "path": "source/originals/palewick/build.sh",
-   "sha256": "31c6fb86ab65dcad7f6fe8c5dec1b71fef02f1083984bd5fcdfa6c53568574df",
-   "size": 1260,
-   "packed": 796
+   "sha256": "f6137a64d50f4c4e797cbc436aa577abdc7fef5c4e8bf872dc7dfad3500163d5",
+   "size": 1270,
+   "packed": 802
   },
   {
    "path": "source/originals/palewick/data.c",
@@ -2230,9 +2230,9 @@
   },
   {
    "path": "source/originals/palewick/main.c",
-   "sha256": "b263c6d22896ee402295877eed94f82d66edb1768f29fcd5b7177ced06c26e94",
-   "size": 38573,
-   "packed": 13489
+   "sha256": "b68e3b1bb7e60b6bc402b6cb669f1a64e9aa2411360c411e0a50fd40a5c40e34",
+   "size": 38583,
+   "packed": 13498
   },
   {
    "path": "source/originals/palewick/perks.h",
@@ -3040,15 +3040,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "b748f5b453e4569bcbbda8f362310053b16f3f2520eefe2f4515adf50b765c00",
-   "size": 11744,
-   "packed": 4828
+   "sha256": "515343578b990a889eac13a1a974f29f9cc9f92bb7073e816480a3e9069bed24",
+   "size": 11741,
+   "packed": 4834
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "bc767f163d8ebd74ea306a16c67bb23097a18cf388a4f6494eeb9c27608ee8dd",
+   "sha256": "7aff3ea91840960f650fa2618f149dde8e5defcf3747c554c8e62ea6729ac2bc",
    "size": 37411840,
-   "packed": 29061325
+   "packed": 29061479
   }
  ]
 }
