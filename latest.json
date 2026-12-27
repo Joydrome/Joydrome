@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.6",
+ "version": "5.8.2.7",
  "notes": "",
  "files": [
   {
@@ -1378,9 +1378,9 @@
   },
   {
    "path": "source/feed.go",
-   "sha256": "a0a43a152460f70aff80cef922831e656ed2f754cc321c633c13dcb348434e2d",
-   "size": 5673,
-   "packed": 2253
+   "sha256": "d00d9dd8d7918a1ab12eeeb229faa8c8642a384264bdc84453059e08e94e4fb3",
+   "size": 5918,
+   "packed": 2348
   },
   {
    "path": "source/find.go",
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "dae56351a8bf3ae9f1e70a820bcb1e7021e0cc933044594da826ffa046c7a4fa",
+   "sha256": "cad6f71607687ab863084005200b99b67f4c34465853d4d1efc6b2c504e5393b",
    "size": 29454,
    "packed": 9045
   },
@@ -1534,9 +1534,9 @@
   },
   {
    "path": "source/update.go",
-   "sha256": "b3f59ee666a76b7025357ebdba14619700b5978c53f445fdea6ba3e3c71e9fa0",
-   "size": 9789,
-   "packed": 3504
+   "sha256": "048ff4be2e2de661abfc48a0779cd4df005227d8bd3a6e0d187dfbcd6941972e",
+   "size": 10121,
+   "packed": 3666
   },
   {
    "path": "source/web/account.js",
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "60ec51088a8369d9f8f310ab845ea765453ff49f70b4ad70ee13111dbd85bb43",
-   "size": 114103,
-   "packed": 38650
+   "sha256": "05fca46844a05772087ddc90f57c1e67262db422aa30fd846b0f34d3cf15a606",
+   "size": 114117,
+   "packed": 38654
   },
   {
    "path": "source/web/chat.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "675cf005e7edabcf828229a16edece272daff34818d7bc1013bcbea59a8c07ea",
-   "size": 16475,
-   "packed": 5967
+   "sha256": "67e86c5dbd30304e9067c0ceadfdd0ad7ba4457e43022d730810f3e09c42b3e7",
+   "size": 16882,
+   "packed": 6106
   },
   {
    "path": "source/web/notes.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "48e4b01cb68cf682169f31c3616db213f7322ffeee20cdf344672d24ad8a0cc0",
-   "size": 28637184,
-   "packed": 22206384
+   "sha256": "7d1e8d5f5b8663606748b6d68f03456de4495b103eba2323244e022893fb84b7",
+   "size": 28642816,
+   "packed": 22206355
   }
  ]
 }
