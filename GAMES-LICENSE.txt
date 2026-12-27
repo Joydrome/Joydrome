@@ -1,18 +1,18 @@
 JOYDROME ORIGINALS - LICENCE
 
-Copyright (c) 2026 Joydrome (https://github.com/Joydrome). All rights reserved.
+Copyright (c) 2026 Alier Vega-Morales (https://github.com/Joydrome). All rights reserved.
 
 This covers every game made for Joydrome, found under source/originals and
 built into the program: PALEWICK and ASHEN MERIDIAN. Their names, stories, characters,
-levels, artwork, covers, music, sounds and program code belong to the owner of
-the Joydrome account on GitHub.
+levels, artwork, covers, music, sounds and program code belong to
+Alier Vega-Morales, the owner of Joydrome.
 
 You may
  - play these games, alone or with others, for free
  - share Joydrome, with the games inside it, as it is
  - show them in videos, streams and reviews
 
-Without written permission from the owner you may not
+Without written permission from Alier Vega-Morales you may not
  - sell them, or charge for access to them
  - publish them, or parts of them, on their own or in another program
  - publish changed versions

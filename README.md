@@ -36,7 +36,7 @@ Always the newest version. After that, Joydrome updates itself.
 ## Good to know
 
 - Apart from its Originals, Joydrome comes with no games. Use copies of games you own.
-- The Joydrome Originals are © 2026 Joydrome, all rights reserved. [What that allows](GAMES-LICENSE.txt).
+- The Joydrome Originals are © 2026 Alier Vega-Morales, all rights reserved. [What that allows](GAMES-LICENSE.txt).
 - PS2 and Xbox need system files from your own console. For PS3 and PS Vita, Joydrome gets the system software from Sony. 3DS games have to be decrypted copies from your own 3DS.
 - PS3, PS Vita, Xbox and Xbox 360 are still experimental. They need a graphics card with Vulkan, and some games will not run.
 
