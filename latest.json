@@ -1,6 +1,6 @@
 {
- "version": "5.8.2",
- "notes": "- Last played counts from when you stopped playing, and the time keeps up by itself.\n- Only the controller you are really using is announced and counted.\n- The first screen shows just the last game you played.\n",
+ "version": "5.8.2.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1444,9 +1444,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "25378aaf0d45265965ed89ace5927fa43339d97385d91b92141dce86bd3591a2",
-   "size": 29452,
-   "packed": 9043
+   "sha256": "c5d4207d83df62f8e3fa6b713f7addb776bb39f56ea5090303f94ecb39c4d9a6",
+   "size": 29454,
+   "packed": 9045
   },
   {
    "path": "source/native.go",
@@ -1474,9 +1474,9 @@
   },
   {
    "path": "source/pack.go",
-   "sha256": "f6399d44aea479d183044e2fd99f09efbaa2cdfc98522e51e501cc12704ea60e",
-   "size": 6893,
-   "packed": 2690
+   "sha256": "baf622652ef70ad327a7d0975a9b855609eef91be016ff73de21093ed038fe32",
+   "size": 7101,
+   "packed": 2772
   },
   {
    "path": "source/phone.go",
@@ -1498,9 +1498,9 @@
   },
   {
    "path": "source/setup.go",
-   "sha256": "4137ad2be5f65c9e9c6996ca712821fbfc4e445eff71ed2c74c463b3e41e47a4",
-   "size": 15797,
-   "packed": 5460
+   "sha256": "06fae2e63f45247ae95ad2af9e4bbdc958f88bdb217ef68a8521270cd8359360",
+   "size": 15825,
+   "packed": 5468
   },
   {
    "path": "source/share.go",
@@ -1534,9 +1534,9 @@
   },
   {
    "path": "source/update.go",
-   "sha256": "855a08d6b6ec8ef072d450ac4ac1e17ed060d7d7915f494e4561894bf1b08259",
-   "size": 9775,
-   "packed": 3497
+   "sha256": "b3f59ee666a76b7025357ebdba14619700b5978c53f445fdea6ba3e3c71e9fa0",
+   "size": 9789,
+   "packed": 3504
   },
   {
    "path": "source/web/account.js",
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "06c188126e24fa5d5e367dee2e08beafd9a3a4a9e2422207695fa03ea6b8690b",
-   "size": 111374,
-   "packed": 37690
+   "sha256": "dc225d2c9c419cf0dc9c96ab2216fff342451d873bce481f678954c5583f2aac",
+   "size": 111390,
+   "packed": 37697
   },
   {
    "path": "source/web/chat.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "16ddadc19c1d4ec0d2d752c39f3b81ebf8e6708b53619b8a4be8fb3400df429e",
-   "size": 16054,
-   "packed": 5829
+   "sha256": "675cf005e7edabcf828229a16edece272daff34818d7bc1013bcbea59a8c07ea",
+   "size": 16475,
+   "packed": 5967
   },
   {
    "path": "source/web/notes.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "67169212e048c541d3f7237a1db68fee82eea5ec664e5d4a810c611edde09599",
-   "size": 28627968,
-   "packed": 22203360
+   "sha256": "6416d544c817415b5ec3a0f06c83db53d3aa3115c8f3a193f292c2c457667cb3",
+   "size": 28628992,
+   "packed": 22203924
   }
  ]
 }
