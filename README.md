@@ -17,10 +17,13 @@ Always the newest version. After that, Joydrome updates itself.
 ## What it does
 
 - **Everything in one place.** PS1, PS2, PS3, PSP, PS Vita, NES, SNES, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS, Master System, Game Gear, Genesis, Xbox, Xbox 360, Atari 2600 and 7800.
+- **Joydrome Originals.** Games made for Joydrome, built in. The first is PALEWICK, a survival game for one to four players that runs on a real PlayStation engine.
 - **Made for a controller.** Every menu works without a mouse. Your phone can be a controller too.
 - **Play together.** Split screen, online with friends, challenges, and voice parties for up to eight.
 - **Pick up where you left off.** Quick Resume, save states, and rewind on older consoles.
 - **Yours to style.** Wallpapers, colors, effects, and a menu look for every console.
+
+![Three scenes from PALEWICK: the woods, a farm and the snow](images/palewick.png)
 
 ## Install
 
