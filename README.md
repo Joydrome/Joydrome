@@ -23,7 +23,7 @@ Always the newest version. After that, Joydrome updates itself.
 - **Pick up where you left off.** Quick Resume, save states, and rewind on older consoles.
 - **Yours to style.** Wallpapers, colors, effects, and a menu look for every console.
 
-![Three scenes from PALEWICK: the woods, a farm and the snow](images/palewick.png)
+![Three scenes from PALEWICK: the camp, the snow and the dead city](images/palewick.png)
 
 ## Install
 
