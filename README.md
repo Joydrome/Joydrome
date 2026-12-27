@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Joydrome/Joydrome** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/Joydrome/Joydrome/main/images/logo.png" width="112" alt="Joydrome logo">
 
-Here are some ideas to get you started:
+# Joydrome
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**One window for PlayStation, Nintendo, Sega, Xbox and Atari games.**
+
+<a href="https://github.com/Joydrome/Joydrome/raw/setup/Joydrome-Setup.exe"><img src="https://raw.githubusercontent.com/Joydrome/Joydrome/main/images/download.svg" width="320" alt="Download for Windows"></a>
+
+Always the newest version. After that, Joydrome updates itself.
+
+<img src="https://raw.githubusercontent.com/Joydrome/Joydrome/main/images/home.jpg" width="820" alt="Joydrome's first screen, a ring of consoles in front of a neon sunset">
+
+</div>
+
+## What it does
+
+- **Everything in one place.** PS1, PS2, PS3, PSP, NES, SNES, Game Boy, Game Boy Color, Game Boy Advance, DS, Master System, Game Gear, Genesis, Xbox, Xbox 360, Atari 2600 and 7800.
+- **Made for a controller.** Every menu works without a mouse. Your phone can be a controller too.
+- **Play together.** Split screen, online with friends, challenges, and voice parties for up to eight.
+- **Pick up where you left off.** Quick Resume, save states, and rewind on older consoles.
+- **Yours to style.** Wallpapers, colors, effects, and a menu look for every console.
+
+## Install
+
+1. Press the download button and open `Joydrome-Setup.exe`.
+2. Windows may warn that it does not know the publisher, because the program is not signed. Choose **More info**, then **Run anyway**.
+3. Open Joydrome, pick a console and add your games.
+
+## Good to know
+
+- Joydrome comes with no games. Use copies of games you own.
+- PS2 and Xbox need system files from your own console. For PS3, Joydrome gets the system software from Sony.
+- PS3, Xbox and Xbox 360 are still experimental. They need a graphics card with Vulkan, and some games will not run.
+
+Joydrome is a fan project. It is not made or approved by Sony, Microsoft, Nintendo, Sega or Atari.
