@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.10",
+ "version": "5.8.2.11",
  "notes": "",
  "files": [
   {
@@ -1444,9 +1444,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "fae52ff86bb73b1c4b45139a51bce3353e97f1a655858b1cf1a0871506ff0c82",
-   "size": 29455,
-   "packed": 9046
+   "sha256": "3ed18f40d67053374d0515319031b919267b902119b60a8f4cbb8b03bd99ee8b",
+   "size": 29638,
+   "packed": 9088
   },
   {
    "path": "source/native.go",
@@ -1462,15 +1462,15 @@
   },
   {
    "path": "source/os_other.go",
-   "sha256": "956f992ef18c65e951a0eb6ce2b90aa33c2f5c1f92f0ab668944608f7de8356f",
-   "size": 2022,
-   "packed": 878
+   "sha256": "0d3297cfcbe9750e243a74a637e3756ceff540a3604174c2881933f450f90c3d",
+   "size": 2044,
+   "packed": 889
   },
   {
    "path": "source/os_windows.go",
-   "sha256": "7ce35bd240a5225fd53e84b384c56a5ce668f4c6b4268a0d21b19bd9b584b0b7",
-   "size": 4197,
-   "packed": 1867
+   "sha256": "d03f5be34989ea9a50dfa37a7439d48c4b95e7c1341c62d84b694ef26a50f37b",
+   "size": 4789,
+   "packed": 2125
   },
   {
    "path": "source/pack.go",
@@ -1534,9 +1534,9 @@
   },
   {
    "path": "source/update.go",
-   "sha256": "2612d795fb2eb5fbcd5d5f406c90a4e08e8c5e41d9b66d88842a973be7112d26",
-   "size": 10311,
-   "packed": 3721
+   "sha256": "5c98c2dc50da3dfb0d7596b6b1f63a36561b4a9dae0e5b0d67cfbb4f24142216",
+   "size": 10392,
+   "packed": 3762
   },
   {
    "path": "source/web/account.js",
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "e30ba39e61991ffaf4cfcbe243b2601c4fe83c5f089f5a3ef1c9b1d500a16019",
-   "size": 114490,
-   "packed": 38783
+   "sha256": "ff73e0c80a80c74f99097c9190b934d776196e4e5372b8fc5be516d75f73927f",
+   "size": 117006,
+   "packed": 39583
   },
   {
    "path": "source/web/chat.js",
@@ -1876,9 +1876,9 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "d2a45efef3d17fb1ff682dada644ea03a0d14201d12d2753cc70e5a32bd241d7",
-   "size": 3099,
-   "packed": 921
+   "sha256": "9f7339484fe31e74e90c35ba53516599b08296c2bf60b4a707a1e9b6645eb655",
+   "size": 3148,
+   "packed": 935
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "c43fb4a99c71ba02c27a5ca67e50c45fafadadd0a5f0b6353ad2d57181821838",
-   "size": 19324,
-   "packed": 6991
+   "sha256": "e9af4382734faa2e6b2938c9ea251a1ab3cd87324d3b7d190c3bc91362a3c7d8",
+   "size": 19431,
+   "packed": 7040
   },
   {
    "path": "source/web/notes.js",
@@ -1990,9 +1990,9 @@
   },
   {
    "path": "source/web/player.js",
-   "sha256": "b06da1d7c480a8e6c4a804f80461b32ef8a9764517726b599c3ff62e732ac0df",
-   "size": 18283,
-   "packed": 6999
+   "sha256": "f835cea19d35b35aa7b10b8f8bc88de1c38ad1c66f050a8156c0e7c7e74291f1",
+   "size": 18271,
+   "packed": 6996
   },
   {
    "path": "source/web/players.js",
@@ -2044,9 +2044,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "788d26d9240a3c0c528cd7ebe674265850340b25f15146de983ba1f76e428952",
-   "size": 68688,
-   "packed": 14655
+   "sha256": "779d8e27b7a5073b001a21c08905fc9c8f9e44d62b6ff87f8e58a52b5eb9b24b",
+   "size": 68803,
+   "packed": 14689
   },
   {
    "path": "source/web/sound.js",
@@ -2062,9 +2062,9 @@
   },
   {
    "path": "source/window.go",
-   "sha256": "d13d0fdcb3983cc0754bac6933e1919e84c97261267ad94a81c734c1d82c2021",
-   "size": 1543,
-   "packed": 876
+   "sha256": "f39f244844f2c14841b3ba1e4c8f960ff4d5a4d0ec1dca78ccdbe7e1e36894ea",
+   "size": 2654,
+   "packed": 1329
   },
   {
    "path": "README.txt",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "4f56a02773dd42df6e5657ef7812ae5dd931f7183402bfda0e2cfd728e886778",
-   "size": 28645888,
-   "packed": 22211253
+   "sha256": "f4214518ce17eac0ec52efb67979f67676e1dc3cdc7da5a2a837af4eb9a9d00c",
+   "size": 28653056,
+   "packed": 22214530
   }
  ]
 }
