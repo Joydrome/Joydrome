@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.5",
+ "version": "5.8.2.6",
  "notes": "",
  "files": [
   {
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "ee329736409d04c8d91441b5b4ae390048e7c16dc43771374bc7e77130880819",
+   "sha256": "dae56351a8bf3ae9f1e70a820bcb1e7021e0cc933044594da826ffa046c7a4fa",
    "size": 29454,
    "packed": 9045
   },
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "4abd9e7b13da0500260659de644a5ff9a6f59ba3629e135d7307a2c5c75ea98b",
-   "size": 113248,
-   "packed": 38357
+   "sha256": "60ec51088a8369d9f8f310ab845ea765453ff49f70b4ad70ee13111dbd85bb43",
+   "size": 114103,
+   "packed": 38650
   },
   {
    "path": "source/web/chat.js",
@@ -1588,9 +1588,9 @@
   },
   {
    "path": "source/web/dares.js",
-   "sha256": "916cf261b4eeb816f0adb551e04d5af754ac921f70cedc27a30de18b730211b4",
-   "size": 16511,
-   "packed": 5684
+   "sha256": "6a2c6e0330cdd5f5bb3fc932a39737f52b8a921c11fc130be46362f0f548fbf5",
+   "size": 16530,
+   "packed": 5694
   },
   {
    "path": "source/web/ejs/LICENSE.txt",
@@ -1978,9 +1978,9 @@
   },
   {
    "path": "source/web/phone.js",
-   "sha256": "249a4fa6aeab3ddfbdddcb59900a187bd99b28c714f8cd277b38ca7291f64517",
-   "size": 4969,
-   "packed": 2340
+   "sha256": "68a5099ed8ad36609744b06b0e1dafc90b6a4fcfdd4f9713e82c7ff2fc005cb2",
+   "size": 5095,
+   "packed": 2377
   },
   {
    "path": "source/web/player.html",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "e4d26a4418604b3be345568a32ccd1576376db1f3f256dbac7d7881db6058c25",
-   "size": 28636160,
-   "packed": 22206332
+   "sha256": "48e4b01cb68cf682169f31c3616db213f7322ffeee20cdf344672d24ad8a0cc0",
+   "size": 28637184,
+   "packed": 22206384
   }
  ]
 }
