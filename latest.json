@@ -1,6 +1,6 @@
 {
- "version": "5.11.0",
- "notes": "- Play PALEWICK with people on other computers. Quick match, a room with a code, or invite friends while you play. Everyone gets the whole screen.\n- Real photographs of every console, and new covers.\n- Long conversations in PALEWICK come in pages and never cover the choices below them.\n- If you continue a saved game alone, the others can come back in with Start.\n",
+ "version": "5.12.0",
+ "notes": "- ASHEN MERIDIAN, a new Joydrome Original. A sci-fi shooter about a world lit by twelve mirrors, and what woke up when they went dark.\n- Eight story missions, three strikes, the endless Long Night and three kinds of matches against other players, online, on one screen for up to four, or both at once.\n- Three classes, 12 kinds of guns with rolled traits, six armour sets to mix and colour, talents, levels, orders, eight large enemies and a walking machine.\n- Play online now asks what you want to find in games that offer more than one kind.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1372,9 +1372,9 @@
   },
   {
    "path": "source/engine.go",
-   "sha256": "3c16ba0529bec807fb4cd498c8192fe715e5ce70b448ba7312f002c76b52cac5",
-   "size": 5634,
-   "packed": 2186
+   "sha256": "1311ec4d7f184e10531bb38d98ae23ad4355cd1fb16b879315ae6a54dd254bae",
+   "size": 5677,
+   "packed": 2201
   },
   {
    "path": "source/extras.go",
@@ -1420,7 +1420,7 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "e0229fb7591f9603cbbea0246f351e0bf60e78911e6f690bac10d718313a2937",
+   "sha256": "07e4ff9cee41564cf89cf1387f634786b18f354e77685d5c8553ed039d12e942",
    "size": 39157,
    "packed": 37680
   },
@@ -1438,9 +1438,9 @@
   },
   {
    "path": "source/library.go",
-   "sha256": "a17aeac7210bcea5ea5252fdc8c10e35fe8117238d4403edb313691e7251208a",
-   "size": 12012,
-   "packed": 4416
+   "sha256": "1ffa6e2802ed67fdf2a8be5cb8cf9541a028f4f45351eb9194e34253cc65f485",
+   "size": 12071,
+   "packed": 4433
   },
   {
    "path": "source/link.go",
@@ -1456,9 +1456,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "4057a64846c417d39a2e3ff6915325ca1bf01b71baf068c8c0f63f59be41cfb8",
-   "size": 29733,
-   "packed": 9111
+   "sha256": "59ee78f179833057962b798ba5a95ac7a3da2e4a68ddbe324f34e90e99e3895b",
+   "size": 29796,
+   "packed": 9130
   },
   {
    "path": "source/native.go",
@@ -1474,9 +1474,675 @@
   },
   {
    "path": "source/originals/LICENSE.txt",
-   "sha256": "953cba7f2861115a0b0648e1cf82554a0c1cdedf9748c7bcac4daad48586a4b7",
-   "size": 1327,
-   "packed": 772
+   "sha256": "b484d94a8c7ebbce97d4a52fd8d9477380c743a087e6e06652ac0d5a36c53c5b",
+   "size": 2746,
+   "packed": 1482
+  },
+  {
+   "path": "source/originals/ashen/build.sh",
+   "sha256": "c562a8c99f13c6881c6a712c493d0178fa762e119185a9073e5af4f38d783454",
+   "size": 522,
+   "packed": 389
+  },
+  {
+   "path": "source/originals/ashen/fonts/saira-300.woff2",
+   "sha256": "7fa01860e3023926c4a1d6ff37afeb401e24d91763c7898f2f650d7393aaf4cf",
+   "size": 14332,
+   "packed": 14360
+  },
+  {
+   "path": "source/originals/ashen/fonts/saira-500.woff2",
+   "sha256": "b0ecc22044dde3a0e8b0979487f4d8dbd7367cdd1dc172277401b1a9ad7b8532",
+   "size": 14588,
+   "packed": 14616
+  },
+  {
+   "path": "source/originals/ashen/fonts/saira-600.woff2",
+   "sha256": "46d5e23665df2d749b780bb62b6082feb6c9595f822c61fcc6d473478972b9e8",
+   "size": 14460,
+   "packed": 14488
+  },
+  {
+   "path": "source/originals/ashen/fonts/sairax-600.woff2",
+   "sha256": "6bfed2b2ec048aa389013d3ddfd97ff5c1efeafc5ce7a0d394f373981ea40ff2",
+   "size": 18236,
+   "packed": 18269
+  },
+  {
+   "path": "source/originals/ashen/index.html",
+   "sha256": "2eb07d97313247e1a55679e2da6ac6287aa8bc7ae35e795a871e7d6021876ded",
+   "size": 514,
+   "packed": 327
+  },
+  {
+   "path": "source/originals/ashen/src/actors.js",
+   "sha256": "af2982bbcae49da273c0de67a6873cefb16aab4a73f3033c51927a44a66bcf45",
+   "size": 42867,
+   "packed": 13806
+  },
+  {
+   "path": "source/originals/ashen/src/engine.js",
+   "sha256": "400aa175c4902ae97559f488aba21ccb87a3fec9dd78431f6a2a8882f3caa698",
+   "size": 34367,
+   "packed": 12515
+  },
+  {
+   "path": "source/originals/ashen/src/foes.js",
+   "sha256": "16de7214673dbdfcc6734b2a8989af8425f6eb952e734e995c42a0da7d647f09",
+   "size": 25306,
+   "packed": 8380
+  },
+  {
+   "path": "source/originals/ashen/src/g.js",
+   "sha256": "95a094d6207f67b907122f0bbc3be74077c69ec9ee3e86c586cf48f89a3ee8f7",
+   "size": 459,
+   "packed": 271
+  },
+  {
+   "path": "source/originals/ashen/src/game.js",
+   "sha256": "7dc44c869ec732e48e421dc8529fba5c9f3fac1914d3e4f34606a69f79c48fe2",
+   "size": 58336,
+   "packed": 19533
+  },
+  {
+   "path": "source/originals/ashen/src/gear.js",
+   "sha256": "4c8068e1f2d4a8d5c4e91992287c366207ba709cb994155cb2d88f4123dd7f15",
+   "size": 9348,
+   "packed": 3924
+  },
+  {
+   "path": "source/originals/ashen/src/guns.js",
+   "sha256": "58019b39818a76341a58d4d497af0ac62254e7b63468f5307506a8cb3f8df42d",
+   "size": 22864,
+   "packed": 7769
+  },
+  {
+   "path": "source/originals/ashen/src/hud.js",
+   "sha256": "dd0a9f144408699be17fd350d0271d5292f331f80ac1769a3af4c49b9182f8fe",
+   "size": 17860,
+   "packed": 6478
+  },
+  {
+   "path": "source/originals/ashen/src/kit.js",
+   "sha256": "d21122a0c5664564e982aee8b5034269cb189b3c9ee4f525e6b5b578e826473a",
+   "size": 6162,
+   "packed": 2366
+  },
+  {
+   "path": "source/originals/ashen/src/main.js",
+   "sha256": "4aad16a0f84708fcd2afa3f3cf0ce9cff69bf2fceba0b921151ca2768b2e7179",
+   "size": 35619,
+   "packed": 13185
+  },
+  {
+   "path": "source/originals/ashen/src/maps.js",
+   "sha256": "152cd97411f7227f9332ae21ed9ef357880bc95009cab54d491ffba7bd10c665",
+   "size": 33090,
+   "packed": 10563
+  },
+  {
+   "path": "source/originals/ashen/src/mapview.js",
+   "sha256": "36765b0be2e846fdbec2a4474d30954d60e0bbd9f12ed815796c23f5676bfc2a",
+   "size": 1314,
+   "packed": 765
+  },
+  {
+   "path": "source/originals/ashen/src/people.js",
+   "sha256": "fa2068b9ed157e702c4650e3b91a6b3afd3bf987fffdfa02ccce56ae2ba485be",
+   "size": 36955,
+   "packed": 11140
+  },
+  {
+   "path": "source/originals/ashen/src/rigs.js",
+   "sha256": "e4817345a94dc5fe96a3c6619a448304c7160a0efcb32bcf953fc6252fafecff",
+   "size": 6283,
+   "packed": 2249
+  },
+  {
+   "path": "source/originals/ashen/src/sound.js",
+   "sha256": "0016597a64b9f54a797abbba5519124c8fd16cac288cf0cecdee0bfb02c06946",
+   "size": 13380,
+   "packed": 4442
+  },
+  {
+   "path": "source/originals/ashen/src/story.js",
+   "sha256": "87f0ccd6b358f716506f93933f5af1258f876588daf08955172b98b02aeb236c",
+   "size": 31437,
+   "packed": 10493
+  },
+  {
+   "path": "source/originals/ashen/src/style.css",
+   "sha256": "409c9f00211657db74d086e93ec2f2299196138535adfc4939464913b3e3d8a6",
+   "size": 8667,
+   "packed": 2664
+  },
+  {
+   "path": "source/originals/ashen/src/ui.js",
+   "sha256": "5ce5af2aa1739b4ca2e7bad82c839ff56e7c0bbe3e7e932f96fd68ef702e56cf",
+   "size": 24292,
+   "packed": 8348
+  },
+  {
+   "path": "source/originals/ashen/src/view.js",
+   "sha256": "3c174439c2cbac0358f25a5aec6512d9441794569b5d26a6bea5a2a0586b0e12",
+   "size": 3346,
+   "packed": 1502
+  },
+  {
+   "path": "source/originals/ashen/src/world.js",
+   "sha256": "cf243406884595019f82f9c0712f294d97bdab5e4377dd161063420ddc9d160d",
+   "size": 15255,
+   "packed": 5782
+  },
+  {
+   "path": "source/originals/ashen/tex/ash_c.jpg",
+   "sha256": "0ea8ea15c5409d4ce5f8bac0838ad99d75c8655b8a1dba590dea4c8043f626e9",
+   "size": 93175,
+   "packed": 90963
+  },
+  {
+   "path": "source/originals/ashen/tex/ash_n.webp",
+   "sha256": "02b338c9e967dfdc5a5bea2f743fb41e90335eba1a4d994c0e43d25d0c172f81",
+   "size": 589268,
+   "packed": 589471
+  },
+  {
+   "path": "source/originals/ashen/tex/ash_o.jpg",
+   "sha256": "0df56add1421eb695be172a6915d8da6f740c942239951108d7816517aea4abf",
+   "size": 82388,
+   "packed": 81329
+  },
+  {
+   "path": "source/originals/ashen/tex/cloth_c.jpg",
+   "sha256": "49ad0e90c597e626070a4d83ada0a7d71034595134a48f2a4e4670bc4fb4b5e1",
+   "size": 252206,
+   "packed": 72666
+  },
+  {
+   "path": "source/originals/ashen/tex/cloth_n.webp",
+   "sha256": "029e081e53aaa732693edec36f63dd1a164b419aa02f8cdd4eafa573352a2169",
+   "size": 376378,
+   "packed": 296307
+  },
+  {
+   "path": "source/originals/ashen/tex/cloth_o.jpg",
+   "sha256": "4344d2c5099aa270f7cf136c20c9197881dc632c9ef4ca1ba851024eea3075eb",
+   "size": 363849,
+   "packed": 40524
+  },
+  {
+   "path": "source/originals/ashen/tex/concrete_c.jpg",
+   "sha256": "5ef8a9df6b9f8f4feaef78369653a435f1b06ef20dca301ef36f7fe7a8aa325a",
+   "size": 71363,
+   "packed": 70072
+  },
+  {
+   "path": "source/originals/ashen/tex/concrete_n.webp",
+   "sha256": "1480bd6a2461932c1887905f46ff59dc80e0b9692d93400339d9ba4615776145",
+   "size": 99852,
+   "packed": 99910
+  },
+  {
+   "path": "source/originals/ashen/tex/concrete_o.jpg",
+   "sha256": "0cc4551611feb1cce95c2a56656155572e8ea7f1b4da624016f5ee16ba4a8318",
+   "size": 68302,
+   "packed": 64554
+  },
+  {
+   "path": "source/originals/ashen/tex/dark_c.jpg",
+   "sha256": "9c21e9494688c1fe3f1fabfc2daac31e9ba177100cb351bd3306e135afba3579",
+   "size": 86610,
+   "packed": 85979
+  },
+  {
+   "path": "source/originals/ashen/tex/dark_n.webp",
+   "sha256": "f4078e174b652cd9604a9355a1a0f17bf72ff0e8f81282e0780fb8bf09e67567",
+   "size": 29262,
+   "packed": 29295
+  },
+  {
+   "path": "source/originals/ashen/tex/dark_o.jpg",
+   "sha256": "5729e185a491ce3e2eeccb68413d6ef6aa86947e5afee14b61b13e239002e07d",
+   "size": 80918,
+   "packed": 76238
+  },
+  {
+   "path": "source/originals/ashen/tex/grate_c.jpg",
+   "sha256": "606b89546ea7e5d5c410d0415cccc3d01d48b8ab6658189ba6be2fadc2f4949d",
+   "size": 147632,
+   "packed": 64638
+  },
+  {
+   "path": "source/originals/ashen/tex/grate_n.webp",
+   "sha256": "0521dec8c9c099e02df475ac472118370f74bff36afbde48bccf025437cf516d",
+   "size": 218942,
+   "packed": 109048
+  },
+  {
+   "path": "source/originals/ashen/tex/grate_o.jpg",
+   "sha256": "3fa991fadc2133ea3257ba2450a23debfbb26f246a3ffe9b89455934f0a672ce",
+   "size": 264747,
+   "packed": 144931
+  },
+  {
+   "path": "source/originals/ashen/tex/hull_c.jpg",
+   "sha256": "6412737b8353814522b0c48cf3b2d5fa07f2949ad28edcde29871a489d243e8b",
+   "size": 84883,
+   "packed": 84441
+  },
+  {
+   "path": "source/originals/ashen/tex/hull_n.webp",
+   "sha256": "d070efb061f118f7359ab0bd3cb8c3ac77740907f932fb4bae4deb1051bb3dd7",
+   "size": 29290,
+   "packed": 29285
+  },
+  {
+   "path": "source/originals/ashen/tex/hull_o.jpg",
+   "sha256": "0b5eda0c2a30f45dcbb1cabb44641fed927eb033b29ada1ab35dd32ca3977af6",
+   "size": 77722,
+   "packed": 71665
+  },
+  {
+   "path": "source/originals/ashen/tex/ice_c.jpg",
+   "sha256": "d89e89d7bfcd36614337796db314f101de683c4692f4f6a7357313955c5a5ddd",
+   "size": 121017,
+   "packed": 120908
+  },
+  {
+   "path": "source/originals/ashen/tex/ice_n.webp",
+   "sha256": "eae3f8fbb5e0304b13111cd54fe60c690530639f061ee899f73cc83b416d0ec3",
+   "size": 196690,
+   "packed": 196778
+  },
+  {
+   "path": "source/originals/ashen/tex/ice_o.jpg",
+   "sha256": "f104ef2f8bde2bd42a8145044ff1dfd0043ec623d0d0bef73671ac5aedf8d85f",
+   "size": 101374,
+   "packed": 100441
+  },
+  {
+   "path": "source/originals/ashen/tex/lith_c.jpg",
+   "sha256": "d946bca9c96f412d60d2be5162991f5f114ddacc7d1c568d2aaed0d110e9e19f",
+   "size": 65472,
+   "packed": 63400
+  },
+  {
+   "path": "source/originals/ashen/tex/lith_n.webp",
+   "sha256": "93c25952fc094c2c3127ef2276320053f3d45c90a656a1b326e08ad7e046a37b",
+   "size": 100340,
+   "packed": 100398
+  },
+  {
+   "path": "source/originals/ashen/tex/lith_o.jpg",
+   "sha256": "e8252772c0700ce5ce2df144deee3209c83f457212d950c108c8cc6a2ceabd85",
+   "size": 69964,
+   "packed": 69228
+  },
+  {
+   "path": "source/originals/ashen/tex/rock_c.jpg",
+   "sha256": "91f0a0e0165413dc51526246c44dfc4eab4a09943546972e5e7be59fbdd371bf",
+   "size": 153589,
+   "packed": 153294
+  },
+  {
+   "path": "source/originals/ashen/tex/rock_n.webp",
+   "sha256": "d954447bd9e20aff988ac118d2cfa97c1a3316efa5ee3175f71f1615e6c5da1a",
+   "size": 667798,
+   "packed": 668026
+  },
+  {
+   "path": "source/originals/ashen/tex/rock_o.jpg",
+   "sha256": "942cc25ef23892d9567366800cce78f4551c444b1208da1b8106b0fea7fe119a",
+   "size": 275508,
+   "packed": 275460
+  },
+  {
+   "path": "source/originals/ashen/tex/rust_c.jpg",
+   "sha256": "3229c709526067881f1f5f323e26dff2826017cb543bd4b7069413b361890348",
+   "size": 108596,
+   "packed": 108432
+  },
+  {
+   "path": "source/originals/ashen/tex/rust_n.webp",
+   "sha256": "abd1e474fff20d5680a86b00387d73878bc5df9f075b92880e6a97dca635d1af",
+   "size": 32784,
+   "packed": 32758
+  },
+  {
+   "path": "source/originals/ashen/tex/rust_o.jpg",
+   "sha256": "053efc2ce51f561464097afdcb301f818a87a6c55aea2da0f1642662855061f2",
+   "size": 98494,
+   "packed": 91977
+  },
+  {
+   "path": "source/originals/ashen/tex/snow_c.jpg",
+   "sha256": "bfb5d91ea85c2ac2c915011246ebbd4811d5d9bcc8b4b51a4d4da32abbee25b4",
+   "size": 130166,
+   "packed": 128618
+  },
+  {
+   "path": "source/originals/ashen/tex/snow_n.webp",
+   "sha256": "db56d19d32d27f0c7ed800b9e9cab92ac7a129b1d4991560bb5dd8056cb023ba",
+   "size": 440026,
+   "packed": 440184
+  },
+  {
+   "path": "source/originals/ashen/tex/snow_o.jpg",
+   "sha256": "1ac722fcd70893786088f38dad940413d39996bb8d2f96c22b6c1ddf094c71cf",
+   "size": 133801,
+   "packed": 132509
+  },
+  {
+   "path": "source/originals/ashen/tex/wear.jpg",
+   "sha256": "8a8a4a8ee299607081b59a66baa645de4ec2fff5f5e818ae291a715955452dee",
+   "size": 205031,
+   "packed": 204963
+  },
+  {
+   "path": "source/originals/ashen/tex/white_c.jpg",
+   "sha256": "c721cdf42d744af6de5eaafc27355b3f6ff6dfa31591156ee70cea40cc7fa9d1",
+   "size": 114335,
+   "packed": 113691
+  },
+  {
+   "path": "source/originals/ashen/tex/white_n.webp",
+   "sha256": "bee7404eb4540fd6959352ab53fcf3ad9f6f8c5795680eff80e37359077fb68b",
+   "size": 28970,
+   "packed": 28970
+  },
+  {
+   "path": "source/originals/ashen/tex/white_o.jpg",
+   "sha256": "0fbd019b14d147d0d85de74512242f3783562237699188d66ff45df30420b455",
+   "size": 82430,
+   "packed": 76449
+  },
+  {
+   "path": "source/originals/ashen/textures.py",
+   "sha256": "1c4736bdeed20e33bf6758071733e4fff3017409921130df0e4fbeb2e051f963",
+   "size": 8436,
+   "packed": 3887
+  },
+  {
+   "path": "source/originals/games/ashen/about.json",
+   "sha256": "9e342b23300f1b207fd67df4cc92fd15b169a1a0a78ca71999b2f5201f83f4f1",
+   "size": 2539,
+   "packed": 1210
+  },
+  {
+   "path": "source/originals/games/ashen/cover.jpg",
+   "sha256": "10d0a6bdf983305e78aa4b1af4566c85dddd52c1e8be45df1c73d58c018c0517",
+   "size": 207603,
+   "packed": 207000
+  },
+  {
+   "path": "source/originals/games/ashen/game.jgame",
+   "sha256": "afb90823bde96d50452d56ee9ef449d1fcb4b559da4aba7ae3206fd99303bb35",
+   "size": 81,
+   "packed": 98
+  },
+  {
+   "path": "source/originals/games/ashen/play/fonts/saira-300.woff2",
+   "sha256": "7fa01860e3023926c4a1d6ff37afeb401e24d91763c7898f2f650d7393aaf4cf",
+   "size": 14332,
+   "packed": 14360
+  },
+  {
+   "path": "source/originals/games/ashen/play/fonts/saira-500.woff2",
+   "sha256": "b0ecc22044dde3a0e8b0979487f4d8dbd7367cdd1dc172277401b1a9ad7b8532",
+   "size": 14588,
+   "packed": 14616
+  },
+  {
+   "path": "source/originals/games/ashen/play/fonts/saira-600.woff2",
+   "sha256": "46d5e23665df2d749b780bb62b6082feb6c9595f822c61fcc6d473478972b9e8",
+   "size": 14460,
+   "packed": 14488
+  },
+  {
+   "path": "source/originals/games/ashen/play/fonts/sairax-600.woff2",
+   "sha256": "6bfed2b2ec048aa389013d3ddfd97ff5c1efeafc5ce7a0d394f373981ea40ff2",
+   "size": 18236,
+   "packed": 18269
+  },
+  {
+   "path": "source/originals/games/ashen/play/game.js",
+   "sha256": "99084410146c68c2dd4f74038db239947dd0b1f0b8a6bc6d6cf873c5788a6d3f",
+   "size": 1032171,
+   "packed": 308624
+  },
+  {
+   "path": "source/originals/games/ashen/play/index.html",
+   "sha256": "2eb07d97313247e1a55679e2da6ac6287aa8bc7ae35e795a871e7d6021876ded",
+   "size": 514,
+   "packed": 327
+  },
+  {
+   "path": "source/originals/games/ashen/play/style.css",
+   "sha256": "409c9f00211657db74d086e93ec2f2299196138535adfc4939464913b3e3d8a6",
+   "size": 8667,
+   "packed": 2664
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ash_c.jpg",
+   "sha256": "0ea8ea15c5409d4ce5f8bac0838ad99d75c8655b8a1dba590dea4c8043f626e9",
+   "size": 93175,
+   "packed": 90963
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ash_n.webp",
+   "sha256": "02b338c9e967dfdc5a5bea2f743fb41e90335eba1a4d994c0e43d25d0c172f81",
+   "size": 589268,
+   "packed": 589471
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ash_o.jpg",
+   "sha256": "0df56add1421eb695be172a6915d8da6f740c942239951108d7816517aea4abf",
+   "size": 82388,
+   "packed": 81329
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/cloth_c.jpg",
+   "sha256": "49ad0e90c597e626070a4d83ada0a7d71034595134a48f2a4e4670bc4fb4b5e1",
+   "size": 252206,
+   "packed": 72666
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/cloth_n.webp",
+   "sha256": "029e081e53aaa732693edec36f63dd1a164b419aa02f8cdd4eafa573352a2169",
+   "size": 376378,
+   "packed": 296307
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/cloth_o.jpg",
+   "sha256": "4344d2c5099aa270f7cf136c20c9197881dc632c9ef4ca1ba851024eea3075eb",
+   "size": 363849,
+   "packed": 40524
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/concrete_c.jpg",
+   "sha256": "5ef8a9df6b9f8f4feaef78369653a435f1b06ef20dca301ef36f7fe7a8aa325a",
+   "size": 71363,
+   "packed": 70072
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/concrete_n.webp",
+   "sha256": "1480bd6a2461932c1887905f46ff59dc80e0b9692d93400339d9ba4615776145",
+   "size": 99852,
+   "packed": 99910
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/concrete_o.jpg",
+   "sha256": "0cc4551611feb1cce95c2a56656155572e8ea7f1b4da624016f5ee16ba4a8318",
+   "size": 68302,
+   "packed": 64554
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/dark_c.jpg",
+   "sha256": "9c21e9494688c1fe3f1fabfc2daac31e9ba177100cb351bd3306e135afba3579",
+   "size": 86610,
+   "packed": 85979
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/dark_n.webp",
+   "sha256": "f4078e174b652cd9604a9355a1a0f17bf72ff0e8f81282e0780fb8bf09e67567",
+   "size": 29262,
+   "packed": 29295
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/dark_o.jpg",
+   "sha256": "5729e185a491ce3e2eeccb68413d6ef6aa86947e5afee14b61b13e239002e07d",
+   "size": 80918,
+   "packed": 76238
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/grate_c.jpg",
+   "sha256": "606b89546ea7e5d5c410d0415cccc3d01d48b8ab6658189ba6be2fadc2f4949d",
+   "size": 147632,
+   "packed": 64638
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/grate_n.webp",
+   "sha256": "0521dec8c9c099e02df475ac472118370f74bff36afbde48bccf025437cf516d",
+   "size": 218942,
+   "packed": 109048
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/grate_o.jpg",
+   "sha256": "3fa991fadc2133ea3257ba2450a23debfbb26f246a3ffe9b89455934f0a672ce",
+   "size": 264747,
+   "packed": 144931
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/hull_c.jpg",
+   "sha256": "6412737b8353814522b0c48cf3b2d5fa07f2949ad28edcde29871a489d243e8b",
+   "size": 84883,
+   "packed": 84441
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/hull_n.webp",
+   "sha256": "d070efb061f118f7359ab0bd3cb8c3ac77740907f932fb4bae4deb1051bb3dd7",
+   "size": 29290,
+   "packed": 29285
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/hull_o.jpg",
+   "sha256": "0b5eda0c2a30f45dcbb1cabb44641fed927eb033b29ada1ab35dd32ca3977af6",
+   "size": 77722,
+   "packed": 71665
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ice_c.jpg",
+   "sha256": "d89e89d7bfcd36614337796db314f101de683c4692f4f6a7357313955c5a5ddd",
+   "size": 121017,
+   "packed": 120908
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ice_n.webp",
+   "sha256": "eae3f8fbb5e0304b13111cd54fe60c690530639f061ee899f73cc83b416d0ec3",
+   "size": 196690,
+   "packed": 196778
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/ice_o.jpg",
+   "sha256": "f104ef2f8bde2bd42a8145044ff1dfd0043ec623d0d0bef73671ac5aedf8d85f",
+   "size": 101374,
+   "packed": 100441
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/lith_c.jpg",
+   "sha256": "d946bca9c96f412d60d2be5162991f5f114ddacc7d1c568d2aaed0d110e9e19f",
+   "size": 65472,
+   "packed": 63400
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/lith_n.webp",
+   "sha256": "93c25952fc094c2c3127ef2276320053f3d45c90a656a1b326e08ad7e046a37b",
+   "size": 100340,
+   "packed": 100398
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/lith_o.jpg",
+   "sha256": "e8252772c0700ce5ce2df144deee3209c83f457212d950c108c8cc6a2ceabd85",
+   "size": 69964,
+   "packed": 69228
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rock_c.jpg",
+   "sha256": "91f0a0e0165413dc51526246c44dfc4eab4a09943546972e5e7be59fbdd371bf",
+   "size": 153589,
+   "packed": 153294
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rock_n.webp",
+   "sha256": "d954447bd9e20aff988ac118d2cfa97c1a3316efa5ee3175f71f1615e6c5da1a",
+   "size": 667798,
+   "packed": 668026
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rock_o.jpg",
+   "sha256": "942cc25ef23892d9567366800cce78f4551c444b1208da1b8106b0fea7fe119a",
+   "size": 275508,
+   "packed": 275460
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rust_c.jpg",
+   "sha256": "3229c709526067881f1f5f323e26dff2826017cb543bd4b7069413b361890348",
+   "size": 108596,
+   "packed": 108432
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rust_n.webp",
+   "sha256": "abd1e474fff20d5680a86b00387d73878bc5df9f075b92880e6a97dca635d1af",
+   "size": 32784,
+   "packed": 32758
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/rust_o.jpg",
+   "sha256": "053efc2ce51f561464097afdcb301f818a87a6c55aea2da0f1642662855061f2",
+   "size": 98494,
+   "packed": 91977
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/snow_c.jpg",
+   "sha256": "bfb5d91ea85c2ac2c915011246ebbd4811d5d9bcc8b4b51a4d4da32abbee25b4",
+   "size": 130166,
+   "packed": 128618
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/snow_n.webp",
+   "sha256": "db56d19d32d27f0c7ed800b9e9cab92ac7a129b1d4991560bb5dd8056cb023ba",
+   "size": 440026,
+   "packed": 440184
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/snow_o.jpg",
+   "sha256": "1ac722fcd70893786088f38dad940413d39996bb8d2f96c22b6c1ddf094c71cf",
+   "size": 133801,
+   "packed": 132509
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/wear.jpg",
+   "sha256": "8a8a4a8ee299607081b59a66baa645de4ec2fff5f5e818ae291a715955452dee",
+   "size": 205031,
+   "packed": 204963
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/white_c.jpg",
+   "sha256": "c721cdf42d744af6de5eaafc27355b3f6ff6dfa31591156ee70cea40cc7fa9d1",
+   "size": 114335,
+   "packed": 113691
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/white_n.webp",
+   "sha256": "bee7404eb4540fd6959352ab53fcf3ad9f6f8c5795680eff80e37359077fb68b",
+   "size": 28970,
+   "packed": 28970
+  },
+  {
+   "path": "source/originals/games/ashen/play/tex/white_o.jpg",
+   "sha256": "0fbd019b14d147d0d85de74512242f3783562237699188d66ff45df30420b455",
+   "size": 82430,
+   "packed": 76449
   },
   {
    "path": "source/originals/games/palewick/about.json",
@@ -1642,9 +2308,9 @@
   },
   {
    "path": "source/originals.go",
-   "sha256": "63063791b4445fd0fc8df6eeb9b5b5a5edd02bf5ad1f67dccecd831eb00955ec",
-   "size": 2311,
-   "packed": 1012
+   "sha256": "2682f5208f36eeee696d7cf7191f3a6b2d3414fddb0518216cca12867fe4590f",
+   "size": 3147,
+   "packed": 1381
   },
   {
    "path": "source/os_other.go",
@@ -1744,9 +2410,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "753de56d6e7e7a60b113dbcea9a32a7c67b4113e343c62cb5f3f5b3d9ea137c5",
-   "size": 122173,
-   "packed": 41189
+   "sha256": "b4a4d04c1f06c42ff5cf01c994874fd44de730067a52c229a550de9864c8d5cc",
+   "size": 122563,
+   "packed": 41317
   },
   {
    "path": "source/web/chat.js",
@@ -2218,9 +2884,9 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "0a618d9c5ea18e17e32b5c4e2c1a002da19a5ad5587863fe7789a69dbc8ea8cb",
-   "size": 15291,
-   "packed": 5367
+   "sha256": "a17d0c4e3777dc114aaecd3730a6220243d53bc8d51debedfa3754b5862dba89",
+   "size": 15474,
+   "packed": 5424
   },
   {
    "path": "source/web/moments.js",
@@ -2248,9 +2914,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "3d3bae6ddb7067da45970372015c1f938166f3f8d4e03c4eefe3e00275cde620",
-   "size": 21341,
-   "packed": 7705
+   "sha256": "746aeb3abfa3132b0f71bce79323816dbedb18435a5a5107dc4102d9e1396a82",
+   "size": 22027,
+   "packed": 7958
   },
   {
    "path": "source/web/notes.js",
@@ -2296,9 +2962,9 @@
   },
   {
    "path": "source/web/players.js",
-   "sha256": "4bc1edc66a2fdfd82be18e28c66cd0d8751d1338c63430f35fadd0b65001702c",
-   "size": 20090,
-   "packed": 6789
+   "sha256": "0ed6fdd4573596baabeb5a0e98df271e3c07e700007cee54784ac22eafcbe401",
+   "size": 20144,
+   "packed": 6815
   },
   {
    "path": "source/web/progress.js",
@@ -2362,9 +3028,9 @@
   },
   {
    "path": "source/web/together.js",
-   "sha256": "aa57bb61e013dbe1a8b72bd671dc9d87893c2a045af0571b6cd7e7dd027dfc79",
-   "size": 24436,
-   "packed": 8349
+   "sha256": "63d88c953a756666fa20c599cb666867c75b8efacb4e9915a8cf605d7a8f9b22",
+   "size": 27134,
+   "packed": 9385
   },
   {
    "path": "source/window.go",
@@ -2374,15 +3040,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "c509a72a2db8cfb8ae6da5cc1b3c561a4ed16a5a9bd43e89dda57c7a743f3bed",
-   "size": 11197,
-   "packed": 4595
+   "sha256": "b748f5b453e4569bcbbda8f362310053b16f3f2520eefe2f4515adf50b765c00",
+   "size": 11744,
+   "packed": 4828
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "10115ab20ecf34c0d538eafc4aacefa7052f3408b5bb1d60a83512509117df87",
-   "size": 29941248,
-   "packed": 23251811
+   "sha256": "bc767f163d8ebd74ea306a16c67bb23097a18cf388a4f6494eeb9c27608ee8dd",
+   "size": 37411840,
+   "packed": 29061325
   }
  ]
 }
