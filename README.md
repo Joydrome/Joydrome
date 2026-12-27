@@ -16,7 +16,7 @@ Always the newest version. After that, Joydrome updates itself.
 
 ## What it does
 
-- **Everything in one place.** PS1, PS2, PS3, PSP, NES, SNES, Game Boy, Game Boy Color, Game Boy Advance, DS, Master System, Game Gear, Genesis, Xbox, Xbox 360, Atari 2600 and 7800.
+- **Everything in one place.** PS1, PS2, PS3, PSP, PS Vita, NES, SNES, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS, Master System, Game Gear, Genesis, Xbox, Xbox 360, Atari 2600 and 7800.
 - **Made for a controller.** Every menu works without a mouse. Your phone can be a controller too.
 - **Play together.** Split screen, online with friends, challenges, and voice parties for up to eight.
 - **Pick up where you left off.** Quick Resume, save states, and rewind on older consoles.
@@ -31,7 +31,7 @@ Always the newest version. After that, Joydrome updates itself.
 ## Good to know
 
 - Joydrome comes with no games. Use copies of games you own.
-- PS2 and Xbox need system files from your own console. For PS3, Joydrome gets the system software from Sony.
-- PS3, Xbox and Xbox 360 are still experimental. They need a graphics card with Vulkan, and some games will not run.
+- PS2 and Xbox need system files from your own console. For PS3 and PS Vita, Joydrome gets the system software from Sony. 3DS games have to be decrypted copies from your own 3DS.
+- PS3, PS Vita, Xbox and Xbox 360 are still experimental. They need a graphics card with Vulkan, and some games will not run.
 
 Joydrome is a fan project. It is not made or approved by Sony, Microsoft, Nintendo, Sega or Atari.
