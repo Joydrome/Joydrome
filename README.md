@@ -17,11 +17,13 @@ Always the newest version. After that, Joydrome updates itself.
 ## What it does
 
 - **Everything in one place.** PS1, PS2, PS3, PSP, PS Vita, NES, SNES, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS, Master System, Game Gear, Genesis, Xbox, Xbox 360, Atari 2600 and 7800.
-- **Joydrome Originals.** Games made for Joydrome, built in. The first is PALEWICK, a survival game for one to four players that runs on a real PlayStation engine.
+- **Joydrome Originals.** Games made for Joydrome, built in. PALEWICK is a survival game that runs on a real PlayStation engine. ASHEN MERIDIAN is a sci-fi shooter with story missions, strikes and matches. Both play online, and with up to four people on one screen.
 - **Made for a controller.** Every menu works without a mouse. Your phone can be a controller too.
 - **Play together.** Split screen, online with friends, challenges, and voice parties for up to eight.
 - **Pick up where you left off.** Quick Resume, save states, and rewind on older consoles.
 - **Yours to style.** Wallpapers, colors, effects, and a menu look for every console.
+
+![Four scenes from ASHEN MERIDIAN: the city at dusk, the frozen ship, the climb and a match](images/ashen.jpg)
 
 ![Three scenes from PALEWICK: the camp, the snow and the dead city](images/palewick.png)
 
@@ -33,7 +35,8 @@ Always the newest version. After that, Joydrome updates itself.
 
 ## Good to know
 
-- Joydrome comes with no games. Use copies of games you own.
+- Apart from its Originals, Joydrome comes with no games. Use copies of games you own.
+- The Joydrome Originals are © 2026 Joydrome, all rights reserved. [What that allows](GAMES-LICENSE.txt).
 - PS2 and Xbox need system files from your own console. For PS3 and PS Vita, Joydrome gets the system software from Sony. 3DS games have to be decrypted copies from your own 3DS.
 - PS3, PS Vita, Xbox and Xbox 360 are still experimental. They need a graphics card with Vulkan, and some games will not run.
 
