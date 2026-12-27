@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.11",
+ "version": "5.8.2.12",
  "notes": "",
  "files": [
   {
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "3ed18f40d67053374d0515319031b919267b902119b60a8f4cbb8b03bd99ee8b",
+   "sha256": "b31540e161242ed3618a926d3d799732bfa5c53707b7c3962fd359e85629ccd8",
    "size": 29638,
    "packed": 9088
   },
@@ -1558,9 +1558,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "ff73e0c80a80c74f99097c9190b934d776196e4e5372b8fc5be516d75f73927f",
-   "size": 117006,
-   "packed": 39583
+   "sha256": "a6a6d0e515e0d447d2dec4d693b2183c955d5c2e547d044e30f10ebb36fe2de4",
+   "size": 117416,
+   "packed": 39723
   },
   {
    "path": "source/web/chat.js",
@@ -1576,9 +1576,9 @@
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "87d3d070ce8acd370f47a7db0e76fd36039234c1ac041178fce5686ad5f6e26f",
-   "size": 13067,
-   "packed": 4886
+   "sha256": "b571f7cf57d17f155701daea216e7abc438f12b7051d2d163c748b55dfb3a3ec",
+   "size": 13782,
+   "packed": 5161
   },
   {
    "path": "source/web/crew.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "f4214518ce17eac0ec52efb67979f67676e1dc3cdc7da5a2a837af4eb9a9d00c",
-   "size": 28653056,
-   "packed": 22214530
+   "sha256": "6f3bccc2ae3c6fa5cabd32b7fd7cc7d3f178b594afec317478645bacb86fcd27",
+   "size": 28654080,
+   "packed": 22215529
   }
  ]
 }
