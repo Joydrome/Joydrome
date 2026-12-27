@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.9",
+ "version": "5.8.2.10",
  "notes": "",
  "files": [
   {
@@ -1444,9 +1444,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "1c4d95130ca7c057251aac4d89581a4e59fb42374acc64753982c7a378fa8b61",
-   "size": 29454,
-   "packed": 9045
+   "sha256": "fae52ff86bb73b1c4b45139a51bce3353e97f1a655858b1cf1a0871506ff0c82",
+   "size": 29455,
+   "packed": 9046
   },
   {
    "path": "source/native.go",
@@ -1534,9 +1534,9 @@
   },
   {
    "path": "source/update.go",
-   "sha256": "048ff4be2e2de661abfc48a0779cd4df005227d8bd3a6e0d187dfbcd6941972e",
-   "size": 10121,
-   "packed": 3666
+   "sha256": "2612d795fb2eb5fbcd5d5f406c90a4e08e8c5e41d9b66d88842a973be7112d26",
+   "size": 10311,
+   "packed": 3721
   },
   {
    "path": "source/web/account.js",
@@ -1948,9 +1948,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "cc1ecd53302361db4b62ac76fcb62a3a39499500eea3b3df79c3ea76b6c6bd0e",
-   "size": 17168,
-   "packed": 6190
+   "sha256": "c43fb4a99c71ba02c27a5ca67e50c45fafadadd0a5f0b6353ad2d57181821838",
+   "size": 19324,
+   "packed": 6991
   },
   {
    "path": "source/web/notes.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "671554cc325de2bf8276392c3d92430fdae439fffc890f125b5b6b2fa04c258a",
-   "size": 28643840,
-   "packed": 22206934
+   "sha256": "4f56a02773dd42df6e5657ef7812ae5dd931f7183402bfda0e2cfd728e886778",
+   "size": 28645888,
+   "packed": 22211253
   }
  ]
 }
