@@ -1,5 +1,5 @@
 {
- "version": "5.8.2.2",
+ "version": "5.8.2.3",
  "notes": "",
  "files": [
   {
@@ -1444,7 +1444,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "5b22a28c0234eb79723221e6ea6638d99b824de090ba74223d23dcfce4fcb60f",
+   "sha256": "a73d5db7d13cfe36f51f8cb904d49373ff9397e08c5581ea9c5cf0790daedb2b",
    "size": 29454,
    "packed": 9045
   },
@@ -1558,15 +1558,15 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "eeb379a656d36d77497cc1ce436f0c066cb5d667a7a114ba0b4a561a6aaf7da4",
-   "size": 113151,
-   "packed": 38313
+   "sha256": "323e35c5b04d72373c9cf39ba49a1f9eeb9f39a58ea07cd0167297a0dcc6fdb2",
+   "size": 113484,
+   "packed": 38456
   },
   {
    "path": "source/web/chat.js",
-   "sha256": "e5ae5e6448d7489a272c84c798ff01f7c4b508a429a9c3d4e441000f94e2c093",
-   "size": 11806,
-   "packed": 4122
+   "sha256": "14651bb3cadedba730cf1fc2710a8c13477fb0272c9c50baeee05e8067ed21f8",
+   "size": 11941,
+   "packed": 4149
   },
   {
    "path": "source/web/clips.js",
@@ -1582,9 +1582,9 @@
   },
   {
    "path": "source/web/crew.js",
-   "sha256": "e3bc3eb7b5857e49cf12ed1fb6ab27aeee01b8655d11678662b80b1d2eeecfab",
-   "size": 23446,
-   "packed": 7767
+   "sha256": "1eddbd2377c34ddbbb136e6a0bd05d666424d4b5be3727b4348d5d4e13599bf6",
+   "size": 24100,
+   "packed": 7895
   },
   {
    "path": "source/web/dares.js",
@@ -1822,9 +1822,9 @@
   },
   {
    "path": "source/web/friends.js",
-   "sha256": "5ab41458a5bc8a121b323a002ebb5bcb54921d10f93a1cba1de34a71ec214de5",
-   "size": 36299,
-   "packed": 11851
+   "sha256": "46e9101dfa5df65b06c0c680c853c0f4755b0a9bfbe92a79199e18c61398ba99",
+   "size": 36621,
+   "packed": 11935
   },
   {
    "path": "source/web/icon.svg",
@@ -2044,9 +2044,9 @@
   },
   {
    "path": "source/web/skins.css",
-   "sha256": "feea7ba72e82d6ffc578062dc5654704754b8d69009dbf7fc3240cc53dc51b47",
-   "size": 68571,
-   "packed": 14618
+   "sha256": "788d26d9240a3c0c528cd7ebe674265850340b25f15146de983ba1f76e428952",
+   "size": 68688,
+   "packed": 14655
   },
   {
    "path": "source/web/sound.js",
@@ -2074,9 +2074,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "8eb7b88ed9e7017c1ede2e9d0c0a1d3fcc840fc4c773a934abccc7cee0cfe35b",
-   "size": 28632064,
-   "packed": 22204659
+   "sha256": "c50ecb1dd8246617d60cce1113392bab297ef8937136bdb3e5ca0cf96599dc4b",
+   "size": 28633600,
+   "packed": 22204855
   }
  ]
 }
