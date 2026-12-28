@@ -1,0 +1,16 @@
+name: Is anything running
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/probe.yml"]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: uname -a
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 5
+    steps:
+      - run: xcodebuild -version
