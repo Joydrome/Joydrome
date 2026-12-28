@@ -1,6 +1,6 @@
 {
- "version": "5.13.0",
- "notes": "- Joydrome on iPhone, iPad, Android and Mac. Open joydrome.github.io/Joydrome there and put it on the Home Screen or in the Dock. PS1, PSP, DS, Nintendo, Sega, Atari and both Originals play there, also without a connection.\n- Buttons on the screen for every console, and for ASHEN MERIDIAN. They leave when a controller is connected and come back when it goes.\n- Phones, tablets, Macs and Windows computers play ASHEN MERIDIAN and PALEWICK online together.\n- ASHEN MERIDIAN: real hands and arms that hold every gun properly, for you and for everybody who sees you. Choose the skin in Look.\n",
+ "version": "5.13.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1456,9 +1456,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "c9b7fd2e6b77cb7adfdf3ca493560079096109f7d118b01820c1dd56868be30a",
-   "size": 30323,
-   "packed": 9260
+   "sha256": "25a53a86799c05dc766453fa0ded4dc8798f38778e0c4b69f72fe75c97b867fe",
+   "size": 30325,
+   "packed": 9262
   },
   {
    "path": "source/native.go",
@@ -1564,9 +1564,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "e7447c73ccc21dd7c0d1317855d8b165794b667da5bd7c703883ef1d8ca56b91",
-   "size": 36923,
-   "packed": 13622
+   "sha256": "46e805f97d91ef604f22fb9331c429f6ad97402552773d6d56dfedb54a232b37",
+   "size": 37047,
+   "packed": 13633
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1936,9 +1936,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "25b78b09e52515b49afa31218e140ac7db2b244a77d808f31bfa35c85fd29163",
-   "size": 128296,
-   "packed": 43157
+   "sha256": "fe5ff30decc92f57b547371966635a6676d32ecb5ec595704cd8fb94f585c499",
+   "size": 128344,
+   "packed": 43175
   },
   {
    "path": "source/web/chat.js",
@@ -2470,9 +2470,9 @@
   },
   {
    "path": "source/web/player.js",
-   "sha256": "a461d4e5ef13dcfa711dbdd729d847abdf505034f7f4f7ce426b4a97d98bea91",
-   "size": 25114,
-   "packed": 9513
+   "sha256": "2505a68172631bbdbc2e7825bb1447e3baa4339ad4d7edcf2d14f2ed64f920a3",
+   "size": 25152,
+   "packed": 9512
   },
   {
    "path": "source/web/players.js",
@@ -2632,9 +2632,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "3b056902b2bb088acfb5086a34db32fa41699a3151e9a7bc5a1f505542c6182f",
+   "sha256": "7b9b0a212729ad7ceab922ccd8d643f923eedf6c4b5aec3fecc533b900d255ca",
    "size": 41064448,
-   "packed": 31815305
+   "packed": 31815441
   }
  ]
 }
