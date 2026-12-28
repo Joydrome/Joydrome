@@ -16,8 +16,10 @@ for i in api('GET', f'/v1/apps/{APP}/appInfos')['data']:
     if a: d = a['data']; print('age answers', json.dumps(d['attributes'])); ch = {k: x for k, x in S['age'].items() if k in d['attributes'] and d['attributes'][k] != x}; ch and patch('ageRatingDeclarations', d['id'], ch, 'age answers ' + json.dumps(ch))
 have = api('GET', f'/v1/apps/{APP}/appAvailabilityV2') if False else requests.get(f'{B}/v1/apps/{APP}/appAvailabilityV2', headers={'Authorization': 'Bearer ' + T}).status_code
 print('availability there already:', have)
-if have != 200:
-    r = api('POST', '/v2/appAvailabilities', {'data': {'type': 'appAvailabilities', 'attributes': {'availableInNewTerritories': False}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}, 'territoryAvailabilities': {'data': [{'type': 'territoryAvailabilities', 'id': '${t%d}' % n} for n, _ in enumerate(S['territories'])]}}}, 'included': [{'type': 'territoryAvailabilities', 'id': '${t%d}' % n, 'attributes': {'available': True}, 'relationships': {'territory': {'data': {'type': 'territories', 'id': t}}}} for n, t in enumerate(S['territories'])]}); print('ok ' if r else 'NO ', 'available in', S['territories'])
+if have != 200: # Apple wants every country named, with yes or no
+    L = [t['id'] for t in api('GET', '/v1/territories?limit=200')['data']]
+    r = api('POST', '/v2/appAvailabilities', {'data': {'type': 'appAvailabilities', 'attributes': {'availableInNewTerritories': False}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}, 'territoryAvailabilities': {'data': [{'type': 'territoryAvailabilities', 'id': '${%s}' % t} for t in L]}}}, 'included': [{'type': 'territoryAvailabilities', 'id': '${%s}' % t, 'attributes': {'available': t in S['territories']}, 'relationships': {'territory': {'data': {'type': 'territories', 'id': t}}}} for t in L]}); print('ok ' if r else 'NO ', len(L), 'countries, available in', S['territories'])
+    if r: q = api('GET', f"/v2/appAvailabilities/{r['data']['id']}/territoryAvailabilities?limit=200&include=territory"); print('now on:', [t['relationships']['territory']['data']['id'] for t in q['data'] if t['attributes']['available']])
 loc = api('GET', f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data'][0]
 sets = {s['attributes']['screenshotDisplayType']: s['id'] for s in api('GET', f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets")['data']}
 for kind, typ in (('iphone', 'APP_IPHONE_67'), ('ipad', 'APP_IPAD_PRO_3GEN_129')):
