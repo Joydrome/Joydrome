@@ -9,55 +9,55 @@ jobs:
     secrets: inherit
   a2:
     needs: a1
-    if: always() && needs.a1.result == 'failure'
+    if: always() && needs.a1.result != 'success' && needs.a1.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a3:
     needs: a2
-    if: always() && needs.a2.result == 'failure'
+    if: always() && needs.a2.result != 'success' && needs.a2.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15-intel, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a4:
     needs: a3
-    if: always() && needs.a3.result == 'failure'
+    if: always() && needs.a3.result != 'success' && needs.a3.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a5:
     needs: a4
-    if: always() && needs.a4.result == 'failure'
+    if: always() && needs.a4.result != 'success' && needs.a4.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a6:
     needs: a5
-    if: always() && needs.a5.result == 'failure'
+    if: always() && needs.a5.result != 'success' && needs.a5.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15-intel, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a7:
     needs: a6
-    if: always() && needs.a6.result == 'failure'
+    if: always() && needs.a6.result != 'success' && needs.a6.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a8:
     needs: a7
-    if: always() && needs.a7.result == 'failure'
+    if: always() && needs.a7.result != 'success' && needs.a7.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a9:
     needs: a8
-    if: always() && needs.a8.result == 'failure'
+    if: always() && needs.a8.result != 'success' && needs.a8.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
   a10:
     needs: a9
-    if: always() && needs.a9.result == 'failure'
+    if: always() && needs.a9.result != 'success' && needs.a9.result != 'skipped'
     uses: ./.github/workflows/build.yml
     with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
     secrets: inherit
