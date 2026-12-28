@@ -1,0 +1,30 @@
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2);font-weight:300 900}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ink:#f1ece2;--dim:#b7b1a6;--bg:#0e0f13;--lamp:#ffb45e;--t:env(safe-area-inset-top);--r:env(safe-area-inset-right);--b:env(safe-area-inset-bottom);--l:env(safe-area-inset-left)}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:500 16px/1.4 Figtree,system-ui,sans-serif;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+button{all:unset;box-sizing:border-box;min-height:44px;padding:0 18px;border-radius:10px;background:rgba(241,236,226,.14);color:var(--ink);font-weight:600;text-align:center;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+button.go{background:var(--lamp);color:#1a1208}button:active{transform:scale(.97)}button[disabled]{opacity:.45;pointer-events:none}
+.pad button:focus,button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#home{position:absolute;inset:0;display:flex;flex-direction:column}
+#home[hidden]{display:none}#home header{display:flex;align-items:center;gap:10px;padding:calc(8px + var(--t)) calc(16px + var(--r)) 8px calc(16px + var(--l))}
+#home header img{width:30px;height:30px;border-radius:7px}#home h1{flex:1 0 auto;margin:0;font-size:19px;font-weight:700;letter-spacing:-.01em}
+#home header button{min-height:44px;padding:0 14px;background:none;color:var(--dim);min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:inline-block;line-height:44px}
+#home #about{flex:none}#doors{flex:1;min-height:0;display:flex;gap:3px;overflow:auto;scrollbar-width:none}
+.door{position:relative;flex:1 0 0;min-width:min(300px,86vw);min-height:0;overflow:hidden;display:flex;align-items:flex-end}
+.door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.door::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(8,8,11,.86) 78%)}
+.door>div{position:relative;z-index:1;width:100%;padding:0 20px calc(16px + var(--b))}.door:first-child>div{padding-left:calc(20px + var(--l))}.door:last-child>div{padding-right:calc(20px + var(--r))}
+.door p{margin:0 0 10px;font-size:16px;text-wrap:balance}.door .row{display:flex;gap:8px}.door .row button{padding:0 15px}.door .go{flex:1;max-width:220px}
+@media (orientation:portrait){#doors{flex-direction:column}.door{min-width:0;min-height:300px}}
+#game{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}#game[hidden]{display:none}
+.sheet{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:rgba(6,6,9,.72);padding:calc(10px + var(--t)) calc(12px + var(--r)) calc(10px + var(--b)) calc(12px + var(--l))}
+.sheet>div{width:min(460px,100%);max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch;background:#1a1b21;border-radius:16px;padding:20px}
+.sheet h2{margin:0 0 6px;font-size:22px;line-height:1.2;letter-spacing:-.01em}.sheet h3{margin:20px 0 6px;font-size:16px}.sheet p{margin:0 0 12px;color:var(--dim)}
+.list{display:grid;gap:8px;margin-top:12px}.list button{width:100%;padding:8px 16px;flex-direction:column;align-items:flex-start;text-align:left}.list small{font-weight:500;font-size:14px;opacity:.78}
+.entry{display:flex;gap:8px}.entry input{all:unset;box-sizing:border-box;flex:1;min-width:0;height:46px;padding:0 14px;border-radius:10px;background:#0e0f13;color:var(--ink);user-select:text;-webkit-user-select:text;font-size:17px}.entry input::placeholder{color:#8d887e}
+.code{font-size:34px;font-weight:700;letter-spacing:.12em;color:var(--ink)!important}
+dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:12px 0}dt{font-weight:700}dd{margin:0;color:var(--dim)}.legal{white-space:pre-wrap;font-size:13px;user-select:text;-webkit-user-select:text}
+#toast{position:fixed;z-index:40;left:50%;bottom:calc(20px + var(--b));transform:translateX(-50%);max-width:min(520px,88vw);padding:10px 16px;border-radius:10px;background:#f1ece2;color:#17171b;font-weight:600;opacity:0;transition:opacity .15s;pointer-events:none;text-align:center}#toast.on{opacity:1}
+body.playing #toast{bottom:auto;top:calc(14px + var(--t))}
+#edges{position:fixed;visibility:hidden;padding:var(--t) var(--r) var(--b) var(--l)}
+@media (prefers-reduced-motion:no-preference){.sheet{animation:in .12s}@keyframes in{from{opacity:0}}}

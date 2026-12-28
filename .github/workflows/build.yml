@@ -4,11 +4,15 @@ on:
     inputs:
       mac: { type: string, required: true }
       upload: { type: boolean, default: false }
+    outputs:
+      got: { description: A Mac came, value: "${{ jobs.build.outputs.got }}" }
 jobs:
   build:
     runs-on: ${{ inputs.mac }}
     timeout-minutes: 60
+    outputs: { got: "${{ steps.came.outputs.got }}" }
     steps:
+      - { id: came, run: echo got=yes >> "$GITHUB_OUTPUT" }
       - uses: actions/checkout@v4
       - run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" || true
       - run: brew install xcodegen && xcodegen && xcodebuild -version
@@ -23,19 +27,18 @@ jobs:
           printf '<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>368ZFPL547</string></dict></plist>' > out/export.plist
           xcodebuild -exportArchive -archivePath out/Joydrome.xcarchive -exportOptionsPlist out/export.plist -exportPath out/sent $A | tail -20; rm -rf "$RUNNER_TEMP/k"
       - name: Open it on an iPhone and an iPad, and look
-        if: "!inputs.upload"
+        if: "!cancelled()"
         run: |
           mkdir -p seen; xcrun simctl list devices available > seen/devices.txt
           for kind in "iPhone .*Pro Max" "iPad Pro"; do
             id=$(grep -E "$kind" seen/devices.txt | tail -1 | grep -oE '[0-9A-F-]{36}'); n=$(echo "$kind" | cut -c1-4); [ -n "$id" ] || continue
             xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b; xcrun simctl install "$id" out/Build/Products/Debug-iphonesimulator/Joydrome.app
-            for play in none psx web; do
-              s=$play; [ $play = psx ] && s=ps1
-              SIMCTL_CHILD_PLAY=$([ $play = none ] || echo $s) xcrun simctl launch --terminate-running-process "$id" com.vegamorales.joydrome; sleep 75
+            for play in none palewick ashen; do
+              SIMCTL_CHILD_PLAY=$([ $play = none ] || echo $play) xcrun simctl launch --terminate-running-process "$id" com.vegamorales.joydrome; sleep 60
               xcrun simctl io "$id" screenshot "seen/$n-$play.png"; done
             xcrun simctl spawn "$id" log show --last 6m --predicate 'eventMessage CONTAINS "JOYPROBE"' --style compact > "seen/$n.txt" || true; xcrun simctl shutdown "$id"
           done
       - name: Keep the pictures
-        if: "!cancelled() && !inputs.upload"
+        if: "!cancelled()"
         run: |
           cd seen; git init -q; git checkout -q -b ios-seen; git config user.name joydrome; git config user.email joydrome@users.noreply.github.com; git add -A; git commit -qm "What the iPhone app looked like"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-seen

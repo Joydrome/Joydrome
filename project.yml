@@ -4,7 +4,12 @@ targets:
   Joydrome:
     type: application
     platform: iOS
-    sources: [App]
+    sources:
+      - path: App
+        excludes: [www]
+      - path: App/www
+        type: folder
+        buildPhase: resources
     info:
       path: Info.plist
       properties:
@@ -16,11 +21,9 @@ targets:
         UIRequiresFullScreen: true
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
-        WKAppBoundDomains: [joydrome.github.io]
+        GCSupportsControllerUserInteraction: true
+        GCSupportedGameControllers: [{ProfileName: ExtendedGamepad}]
         ITSAppUsesNonExemptEncryption: false
-        NSMicrophoneUsageDescription: Joydrome uses the microphone when you talk to friends in a voice party.
-        NSCameraUsageDescription: Joydrome uses the camera when you take a profile picture.
-        NSPhotoLibraryUsageDescription: Joydrome opens your photos when you choose a profile picture or a wallpaper.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.vegamorales.joydrome
