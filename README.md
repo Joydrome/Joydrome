@@ -10,7 +10,7 @@
 
 Always the newest version. After that, Joydrome updates itself.
 
-### [Open Joydrome on iPhone, iPad, Android or Mac](https://joydrome.github.io/Joydrome/)
+### [Get Joydrome for iPhone, iPad, Android or Mac](https://joydrome.github.io/Joydrome/)
 
 <img src="https://raw.githubusercontent.com/Joydrome/Joydrome/main/images/home.jpg" width="820" alt="Joydrome's first screen, a ring of consoles in front of a neon sunset">
 
@@ -41,11 +41,11 @@ Open **https://joydrome.github.io/Joydrome/** on the device, then give it its ow
 
 | Device | How |
 | --- | --- |
-| iPhone, iPad | In Safari, tap Share, then **Add to Home Screen** |
+| iPhone, iPad | In Safari, tap Share (behind the three dots on newer versions), then **Add to Home Screen**. Leave **Open as Web App** on |
 | Android | In Chrome, tap the three dots, then **Add to Home screen** |
 | Mac | In Safari, choose File > **Add to Dock**. Chrome and Edge show an install icon in the address bar |
 
-It plays PS1, PSP, DS, NES, SNES, Game Boy, GBA, Sega and Atari games and both Originals, also without a connection. Buttons appear on the screen and leave when a controller is connected. PS2, PS3, PS Vita, 3DS, Xbox and Xbox 360 need Windows. The games you add stay on your device.
+It plays PS1, PSP, DS, NES, SNES, Game Boy, GBA, Sega and Atari games and both Originals, also without a connection. Buttons appear on the screen and leave when a controller is connected. You can move and resize them for every console. PS2, PS3, PS Vita, 3DS, Xbox and Xbox 360 need Windows. The games you add stay on your device.
 
 ## Good to know
 
