@@ -4,7 +4,8 @@ permissions: { contents: write }
 jobs:
   try:
     if: "!contains(github.event.head_commit.message, '[upload]')"
-    runs-on: macos-15-intel
+    runs-on: ${{ matrix.mac }}
+    strategy: { fail-fast: false, matrix: { mac: [macos-15, macos-26] } }
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
