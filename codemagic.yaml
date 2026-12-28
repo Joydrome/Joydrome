@@ -1,0 +1,43 @@
+# The same build as .github/workflows/build.yml, for Codemagic. Needs the group "apple" with ASC_KEY, ASC_KEY_ID and ASC_ISSUER_ID.
+workflows:
+  iphone:
+    name: Joydrome for the App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      groups:
+      - apple
+    scripts:
+    - name: Make the project
+      script: |
+        set -e
+        brew install xcodegen
+        xcodegen
+        xcodebuild -version
+    - name: Build it for the simulator
+      script: |
+        set -o pipefail
+        xcodebuild -project Joydrome.xcodeproj -scheme Joydrome -configuration Debug -sdk iphonesimulator -derivedDataPath out CODE_SIGNING_ALLOWED=NO build | tail -30
+    - name: Send it to App Store Connect
+      script: |
+        set -o pipefail
+        [ -n "$ASC_KEY" ] || { echo "The App Store Connect key is not in the group apple's secrets yet"; exit 1; }
+        mkdir -p "$CM_BUILD_DIR/../k"; printf '%s' "$ASC_KEY" > "$CM_BUILD_DIR/../k/key.p8"; A="-allowProvisioningUpdates -authenticationKeyPath $CM_BUILD_DIR/../k/key.p8 -authenticationKeyID $ASC_KEY_ID -authenticationKeyIssuerID $ASC_ISSUER_ID"
+        xcodebuild -project Joydrome.xcodeproj -scheme Joydrome -configuration Release -destination "generic/platform=iOS" -archivePath out/Joydrome.xcarchive CURRENT_PROJECT_VERSION=$((1000 + BUILD_NUMBER)) DEVELOPMENT_TEAM=368ZFPL547 CODE_SIGN_STYLE=Automatic $A archive | tail -20
+        printf '<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>368ZFPL547</string></dict></plist>' > out/export.plist
+        xcodebuild -exportArchive -archivePath out/Joydrome.xcarchive -exportOptionsPlist out/export.plist -exportPath out/sent $A | tail -20; rm -rf "$CM_BUILD_DIR/../k"
+    - name: Open it on an iPhone and an iPad, and look
+      ignore_failure: true
+      script: |
+        mkdir -p seen; xcrun simctl list devices available > seen/devices.txt
+        for kind in "iPhone .*Pro Max" "iPad Pro"; do
+          id=$(grep -E "$kind" seen/devices.txt | tail -1 | grep -oE '[0-9A-F-]{36}'); n=$(echo "$kind" | cut -c1-4); [ -n "$id" ] || continue
+          xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b; xcrun simctl install "$id" out/Build/Products/Debug-iphonesimulator/Joydrome.app
+          for play in none palewick ashen; do
+            SIMCTL_CHILD_PLAY=$([ $play = none ] || echo $play) xcrun simctl launch --terminate-running-process "$id" com.vegamorales.joydrome; sleep 60
+            xcrun simctl io "$id" screenshot "seen/$n-$play.png"; done
+          xcrun simctl spawn "$id" log show --last 6m --predicate 'eventMessage CONTAINS "JOYPROBE"' --style compact > "seen/$n.txt" || true; xcrun simctl shutdown "$id"
+        done
+    artifacts:
+    - seen/*
