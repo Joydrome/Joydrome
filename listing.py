@@ -20,6 +20,7 @@ if have != 200: # Apple wants every country named, with yes or no
     L = [t['id'] for t in api('GET', '/v1/territories?limit=200')['data']]
     r = api('POST', '/v2/appAvailabilities', {'data': {'type': 'appAvailabilities', 'attributes': {'availableInNewTerritories': False}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}, 'territoryAvailabilities': {'data': [{'type': 'territoryAvailabilities', 'id': '${%s}' % t} for t in L]}}}, 'included': [{'type': 'territoryAvailabilities', 'id': '${%s}' % t, 'attributes': {'available': t in S['territories']}, 'relationships': {'territory': {'data': {'type': 'territories', 'id': t}}}} for t in L]}); print('ok ' if r else 'NO ', len(L), 'countries, available in', S['territories'])
     if r: q = api('GET', f"/v2/appAvailabilities/{r['data']['id']}/territoryAvailabilities?limit=200&include=territory"); print('now on:', [t['relationships']['territory']['data']['id'] for t in q['data'] if t['attributes']['available']])
+if 'rights' in S: patch('apps', APP, {'contentRightsDeclaration': S['rights']}, 'content rights ' + S['rights'])
 loc = api('GET', f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data'][0]
 sets = {s['attributes']['screenshotDisplayType']: s['id'] for s in api('GET', f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets")['data']}
 for kind, typ in (('iphone', 'APP_IPHONE_67'), ('ipad', 'APP_IPAD_PRO_3GEN_129')):

@@ -1,2 +1,15 @@
-{"version": "5.16", "subtitle": "Original games to play online", "privacy": "https://joydrome.github.io/Joydrome/app-privacy.html", "territories": ["USA"],
- "age": {"messagingAndChat": false, "userGeneratedContent": false, "unrestrictedWebAccess": false, "advertising": false}}
+{
+ "version": "5.16",
+ "subtitle": "Original games to play online",
+ "privacy": "https://joydrome.github.io/Joydrome/app-privacy.html",
+ "territories": [
+  "USA"
+ ],
+ "age": {
+  "messagingAndChat": false,
+  "userGeneratedContent": false,
+  "unrestrictedWebAccess": false,
+  "advertising": false
+ },
+ "rights": "USES_THIRD_PARTY_CONTENT"
+}
