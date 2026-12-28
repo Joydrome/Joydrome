@@ -1,0 +1,12 @@
+name: App Store listing
+on: { push: { branches: [ios-listing] } }
+permissions: { contents: read }
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pyjwt cryptography requests
+      - env: { KEY: "${{ secrets.ASC_KEY }}", KEY_ID: "${{ secrets.ASC_KEY_ID }}", ISSUER: "${{ secrets.ASC_ISSUER_ID }}" }
+        run: python3 listing.py
