@@ -10,7 +10,7 @@ const disk = {
 let GAMES = [], now = null, wasPad = false; const sheets = [];
 function toast(t) { const e = $("#toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("on"), 4200); }
 const chime = () => {}, guard = (f) => async (...a) => { try { return await f(...a); } catch (e) { toast(e.message); } };
-const edges = () => { const s = getComputedStyle($("#edges")); return ["Top", "Right", "Bottom", "Left"].map((k) => parseFloat(s["padding" + k]) || 0); };
+const edges = () => { const s = getComputedStyle($("#edges")), [t, r, b, l] = ["Top", "Right", "Bottom", "Left"].map((k) => parseFloat(s["padding" + k]) || 0), wide = innerWidth > innerHeight; return wide && t > 30 && l < 1 && r < 1 ? [0, t, Math.min(b, 21), t] : !wide && t < 1 && Math.max(l, r) > 30 ? [Math.max(l, r), 0, Math.max(b, 21), 0] : [t, r, b, l]; }; // also right after the phone was turned
 const rude = /f+u+c+k|sh[i1]t|n[i1]gg|c+u+n+t|b[i1]tch|wh[o0]re|f[a4]gg|r[e3]tard|p[o0]rn|n[a4]z[i1]|h[i1]tler|r[a4]pe|d[i1]ck|p[e3]n[i1]s|p[u]ssy|s[e3]x/i, okName = (n) => (rude.test(n.replace(/[^a-z0-9]/gi, "")) ? "Player" : n);
 
 /* ---------- sheets ---------- */
