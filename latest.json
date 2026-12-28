@@ -1,6 +1,6 @@
 {
- "version": "5.13.0.1",
- "notes": "",
+ "version": "5.14.0",
+ "notes": "- ASHEN MERIDIAN: a compass at the top shows where to go, your friends and enemies nearby.\n- ASHEN MERIDIAN: the marker stands on the exact spot and stays there while you look around.\n- Move, resize, hide and fade the buttons on the screen, for every console and for ASHEN MERIDIAN. Phones and tablets remember one layout for upright and one for sideways.\n- ASHEN MERIDIAN on phones and tablets: a sharper picture, fewer buttons, and nothing lies on top of anything else, on any screen size.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1420,9 +1420,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "d08f03edab5df564c24c4de2c26ade66d9eb55f48bb1779253f819761aef23fa",
+   "sha256": "6827aa21e983595ee0ac1980f5d2d4f71e5f34a0499dc5c5c39d40d74c034940",
    "size": 39157,
-   "packed": 37681
+   "packed": 37680
   },
   {
    "path": "source/import.go",
@@ -1456,9 +1456,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "25a53a86799c05dc766453fa0ded4dc8798f38778e0c4b69f72fe75c97b867fe",
-   "size": 30325,
-   "packed": 9262
+   "sha256": "ba484b5257fbbcfc71074997e1b1618a8597b6a2d584beaed6675dd8ff02d90c",
+   "size": 30323,
+   "packed": 9260
   },
   {
    "path": "source/native.go",
@@ -1480,9 +1480,9 @@
   },
   {
    "path": "source/originals/ashen/build.sh",
-   "sha256": "f9228598d73c078db54333c8da84bcef78ee3b5c859e3943ed73aba9d2a8c06b",
-   "size": 532,
-   "packed": 399
+   "sha256": "69c78762e6eb221a0ab0b9b956622ee42f603a8c41163641b2b1b7c64f3c491b",
+   "size": 608,
+   "packed": 442
   },
   {
    "path": "source/originals/ashen/hands.py",
@@ -1492,9 +1492,9 @@
   },
   {
    "path": "source/originals/ashen/index.html",
-   "sha256": "fd259d1e4197e8c6b3ae07a6f6701ae1d755f174aada272becc91ca6e4712af9",
-   "size": 534,
-   "packed": 338
+   "sha256": "79e9af4243159f462af07f993823c9ac08cd3f65534a502e1c0c3859735875aa",
+   "size": 639,
+   "packed": 386
   },
   {
    "path": "source/originals/ashen/src/actors.js",
@@ -1503,10 +1503,16 @@
    "packed": 13581
   },
   {
+   "path": "source/originals/ashen/src/arrange.gen.js",
+   "sha256": "288452318ff58253f338e52a711a5aed92c2775130b9652c6e15867568afe8c4",
+   "size": 7526,
+   "packed": 3034
+  },
+  {
    "path": "source/originals/ashen/src/engine.js",
-   "sha256": "400aa175c4902ae97559f488aba21ccb87a3fec9dd78431f6a2a8882f3caa698",
-   "size": 34367,
-   "packed": 12515
+   "sha256": "4bdf27e19715c589f2aba64b953b5f1c7bcf6adc438fc84f5f401c935edb4c40",
+   "size": 34368,
+   "packed": 12517
   },
   {
    "path": "source/originals/ashen/src/foes.js",
@@ -1522,9 +1528,9 @@
   },
   {
    "path": "source/originals/ashen/src/game.js",
-   "sha256": "7dc44c869ec732e48e421dc8529fba5c9f3fac1914d3e4f34606a69f79c48fe2",
-   "size": 58336,
-   "packed": 19533
+   "sha256": "72d7a322e811cece71efbbf3c5b9a220ed53335fcde24718ac92f8c31a59b17e",
+   "size": 58241,
+   "packed": 19519
   },
   {
    "path": "source/originals/ashen/src/gear.js",
@@ -1552,9 +1558,9 @@
   },
   {
    "path": "source/originals/ashen/src/hud.js",
-   "sha256": "57d772e1c7423f62d85697e9d97307ec9926f4b150baa5427780d2437615513d",
-   "size": 18545,
-   "packed": 6782
+   "sha256": "6be2c193a106b9763104a4dd02872c2e6a337ec1757c3ff6392add58d47c4e03",
+   "size": 25027,
+   "packed": 8800
   },
   {
    "path": "source/originals/ashen/src/kit.js",
@@ -1564,9 +1570,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "46e805f97d91ef604f22fb9331c429f6ad97402552773d6d56dfedb54a232b37",
-   "size": 37047,
-   "packed": 13633
+   "sha256": "36b1b2a1e1580738f039c5071db87a0bd773452a55e70ee9c514a6304d268171",
+   "size": 38790,
+   "packed": 14351
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1606,21 +1612,21 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "dcdb92962bfebb32bc94992919f0f955843d1d5e3949ef40475ddbca7a982748",
-   "size": 11007,
-   "packed": 3289
+   "sha256": "4560995048f7c466e409aa267ea0432f576db03c5f483111a335a9738357e3bc",
+   "size": 11744,
+   "packed": 3492
   },
   {
    "path": "source/originals/ashen/src/touch.js",
-   "sha256": "3275f487357d112ca3c1e69588c33a8dfeb746e6cddc9eea7527b6a8f08237c3",
-   "size": 8590,
-   "packed": 3429
+   "sha256": "d7d2504bb4d0753584150e54746febdf6f5c3c629b623f34913e3099fe5ea5ab",
+   "size": 12481,
+   "packed": 4938
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "11c2cbd161291894b53d197e29568aeb0bb41fcdf8feee52f5cf27fccd7ad021",
-   "size": 24685,
-   "packed": 8431
+   "sha256": "ee7ef5bfab8e3e19288446d69ce48423a8f3690e768e80de6475aa1704c1b29f",
+   "size": 25066,
+   "packed": 8533
   },
   {
    "path": "source/originals/ashen/src/view.js",
@@ -1936,9 +1942,15 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "fe5ff30decc92f57b547371966635a6676d32ecb5ec595704cd8fb94f585c499",
-   "size": 128344,
-   "packed": 43175
+   "sha256": "a38d4d899ad4790b1a0ad01af2e1a034a4034c786698738e1c5a0486bc5dbb1d",
+   "size": 128492,
+   "packed": 43229
+  },
+  {
+   "path": "source/web/arrange.js",
+   "sha256": "3792ea3facab49e31ac8fdfba5c19e245d6b70def9b1d0c090462033478ca67b",
+   "size": 7506,
+   "packed": 3022
   },
   {
    "path": "source/web/chat.js",
@@ -2290,21 +2302,21 @@
   },
   {
    "path": "source/web/friends.js",
-   "sha256": "6d444fa9da05ef1a8c019c0d1b51fb73ff065b37995977f3cddecfccb71be300",
-   "size": 37665,
-   "packed": 12267
+   "sha256": "05511341ae94fc82bbad4d65b31d4b08d9ff35b112a073adf6550ed8ce8e67b5",
+   "size": 37823,
+   "packed": 12310
   },
   {
    "path": "source/web/glass.css",
-   "sha256": "eb10f03afc162b8dfddd5c96a5b3ab7cd09fc5c6fc93dcfa8f0d3f170134baa3",
-   "size": 3807,
-   "packed": 1342
+   "sha256": "7e29d3bc36bf0bc994b079d6538481db2996c0cd0caeaa09f24a623615e5d16d",
+   "size": 4502,
+   "packed": 1572
   },
   {
    "path": "source/web/glass.js",
-   "sha256": "4723174c4d775350b0b4d36b0be7edc2c20d4fd458a2ffe64a84a77cc7294768",
-   "size": 18006,
-   "packed": 6939
+   "sha256": "9a56faf047ad4874f8d9a604dd97b6069e74584bd93b94261eb1c5e02b049e68",
+   "size": 22958,
+   "packed": 8629
   },
   {
    "path": "source/web/icon.svg",
@@ -2356,9 +2368,9 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "ed6c3e85efe253090295ce7e12383a62e241e73a135929b5d7e9a40936a4979f",
-   "size": 3258,
-   "packed": 950
+   "sha256": "b83b782a8b83bd1352840105586489e56d4be320c7794cfaaa3c329056503dab",
+   "size": 3293,
+   "packed": 955
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2428,9 +2440,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "ce447747ffd7ab6bce628f7709c16430dcfe7cd91d2b219611fadcf0647c3a42",
-   "size": 23819,
-   "packed": 8423
+   "sha256": "ea0815435b25b3b39a6b455b3113d641f298bae40fab3248491c7d3a5c1d4518",
+   "size": 24589,
+   "packed": 8644
   },
   {
    "path": "source/web/notes.js",
@@ -2554,15 +2566,15 @@
   },
   {
    "path": "source/webapp/boot.js",
-   "sha256": "ca1d9bff43747a9f6d117fe2b30f3ad92b3a67beb493a6a2c61f4d7d8181f997",
-   "size": 7618,
-   "packed": 3065
+   "sha256": "15e93a174b8fc10bed03f1aa9c0a78201c3ccfbd8a9912eb2a00c637a22b8b09",
+   "size": 7777,
+   "packed": 3138
   },
   {
    "path": "source/webapp/build.sh",
-   "sha256": "6f7882d2b464a97c0e8980e600cd36fcc9f14616c10180b00b5df203cc2c06f8",
-   "size": 4274,
-   "packed": 1978
+   "sha256": "8f1e403e157bf0c30c35759acbfc412dd497ed5a7b88a8fbfb1bcbf6a8a8e298",
+   "size": 4394,
+   "packed": 2019
   },
   {
    "path": "source/webapp/disk.js",
@@ -2626,15 +2638,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "160bf03635e79ce38d20b363efcc90879d1541dd89b9431445fbece95ab1bfc7",
+   "sha256": "cb796cee0213453168521436b5ae62a12611c382616579b91ea233090f7a8549",
    "size": 12461,
    "packed": 5110
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "7b9b0a212729ad7ceab922ccd8d643f923eedf6c4b5aec3fecc533b900d255ca",
-   "size": 41064448,
-   "packed": 31815441
+   "sha256": "6693d3c3b3d610448b597b10087e71938a68d8a2c8cd59264cda7761e85646b3",
+   "size": 41093120,
+   "packed": 31824764
   }
  ]
 }
