@@ -10,6 +10,8 @@
 
 Always the newest version. After that, Joydrome updates itself.
 
+### [Open Joydrome on iPhone, iPad, Android or Mac](https://joydrome.github.io/Joydrome/)
+
 <img src="https://raw.githubusercontent.com/Joydrome/Joydrome/main/images/home.jpg" width="820" alt="Joydrome's first screen, a ring of consoles in front of a neon sunset">
 
 </div>
@@ -27,11 +29,23 @@ Always the newest version. After that, Joydrome updates itself.
 
 ![Three scenes from PALEWICK: the camp, the snow and the dead city](images/palewick.png)
 
-## Install
+## Install on Windows
 
 1. Press the download button and open `Joydrome-Setup.exe`.
 2. Windows may warn that it does not know the publisher, because the program is not signed. Choose **More info**, then **Run anyway**.
 3. Open Joydrome, pick a console and add your games.
+
+## Phones, tablets and Macs
+
+Open **https://joydrome.github.io/Joydrome/** on the device, then give it its own icon:
+
+| Device | How |
+| --- | --- |
+| iPhone, iPad | In Safari, tap Share, then **Add to Home Screen** |
+| Android | In Chrome, tap the three dots, then **Add to Home screen** |
+| Mac | In Safari, choose File > **Add to Dock**. Chrome and Edge show an install icon in the address bar |
+
+It plays PS1, PSP, DS, NES, SNES, Game Boy, GBA, Sega and Atari games and both Originals, also without a connection. Buttons appear on the screen and leave when a controller is connected. PS2, PS3, PS Vita, 3DS, Xbox and Xbox 360 need Windows. The games you add stay on your device.
 
 ## Good to know
 
