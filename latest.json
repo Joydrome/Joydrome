@@ -1,6 +1,6 @@
 {
- "version": "5.15.0.1",
- "notes": "",
+ "version": "5.16.0",
+ "notes": "- ASHEN MERIDIAN: Gear shows you in the middle of everything you have on, with your inventory beside it. Put something on and you see it right away.\n- ASHEN MERIDIAN: titles and previews stay in place in every menu. Only the lists move, each on its own side.\n- ASHEN MERIDIAN: Josse and the Marshal stand next to what they sell, and nothing is bought until you press Buy.\n- ASHEN MERIDIAN: Look is sorted into pages, so shapes, colours, paint and the rest are one tap away.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1480,9 +1480,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "275fd5d8ba0d72a8b4671b64be2e0016b932316da55f130ef24a94ab70806d5f",
+   "sha256": "eb0d7e518b9bdb814adb0f603d89f9a228f88498b0672d338b27b850bc0e935c",
    "size": 39157,
-   "packed": 37680
+   "packed": 37679
   },
   {
    "path": "source/import.go",
@@ -1516,9 +1516,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "9bf8dfff0fe1f9745ea116d40444e57d5f108186c85a411afb799da89033f712",
-   "size": 30325,
-   "packed": 9262
+   "sha256": "5cd529c5e17aecec1bf6894cc08e3ab6fb10ff02b80d5c52ebf21008bdab2d38",
+   "size": 30323,
+   "packed": 9260
   },
   {
    "path": "source/native.go",
@@ -1642,9 +1642,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "acd1771cde967fc0fa7b8fcb4591f20e23c3e6aac54116289ef7384a3500b63d",
-   "size": 39708,
-   "packed": 14617
+   "sha256": "6c3e4979cb7fce724bda2733247d04a9efdccb66a362f4c1fca338e30c864f1a",
+   "size": 41441,
+   "packed": 15296
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1684,9 +1684,9 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "4fe1320e4eb7b09f1ec76fd462fa14a337d4156de8bee66a6929b0289f2b8620",
-   "size": 13258,
-   "packed": 3882
+   "sha256": "5c1af2e89076ae52321c64504f8db86755c12bde800c1ccc2326687811bed227",
+   "size": 21425,
+   "packed": 5795
   },
   {
    "path": "source/originals/ashen/src/touch.js",
@@ -1696,9 +1696,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "2e6a4056acf84039e1cff30311e381772c1caf26a80f9513192bcb23a898e5f8",
-   "size": 30120,
-   "packed": 10003
+   "sha256": "f1e1a139bf0079946732f24146d1a8c9aa3ac659de3c41c12d35cf28419e08fe",
+   "size": 36132,
+   "packed": 12116
   },
   {
    "path": "source/originals/ashen/src/view.js",
@@ -2398,9 +2398,9 @@
   },
   {
    "path": "source/web/glass.js",
-   "sha256": "5ad547353500d4441c9e8e7cfcd1dc931295656b0399b5127ebe4b3cc6e0077a",
-   "size": 27104,
-   "packed": 10045
+   "sha256": "70f71a08bec91b69acafc1405b8c42b930d2cf7f19af1c23ec9e47965baaaabf",
+   "size": 27414,
+   "packed": 10170
   },
   {
    "path": "source/web/icon.svg",
@@ -2524,9 +2524,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "34adf7f7e95755b7d1f796077490deb1c71c27e409844009da442584f09221a3",
-   "size": 25892,
-   "packed": 9067
+   "sha256": "cb76d2aa61519223c94a39c7e977d977c8a8400e2b207eced7854625c84fd1af",
+   "size": 26748,
+   "packed": 9299
   },
   {
    "path": "source/web/notes.js",
@@ -2746,15 +2746,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "166343cbf605c538c43f780ee9befabd450a4c65110d34c05724fa69d0ada9ae",
+   "sha256": "a74a9783cf2885cb92a3537c993e4f091298e1cb4f8edc9940114cb15ca736a4",
    "size": 12461,
    "packed": 5110
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "71cc1943a51aad25c8aaec8b5626268c641763e455f241c0c6447f6b6209bab0",
-   "size": 41149440,
-   "packed": 31849639
+   "sha256": "62db98b62597d447d6354d11f178c6b2bc15f0203ec4656a136a6108f9023593",
+   "size": 41163776,
+   "packed": 31854454
   }
  ]
 }
