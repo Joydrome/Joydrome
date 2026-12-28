@@ -38,3 +38,13 @@ time.sleep(45)
 for typ, i in sets.items():
     if i: print(typ, [(o['attributes']['fileName'], (o['attributes'].get('assetDeliveryState') or {}).get('state'), (o['attributes'].get('assetDeliveryState') or {}).get('errors')) for o in api('GET', f'/v1/appScreenshotSets/{i}/appScreenshots')['data']])
 print('builds', [(b['attributes']['version'], b['attributes']['processingState']) for b in api('GET', f'/v1/builds?filter[app]={APP}&limit=5')['data']]); print('problems:', bad)
+# Only when listing.json says so: chooses the build and sends the version to review.
+if S.get('submit'):
+    L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&sort=-uploadedDate&limit=10")['data'] if b['attributes']['processingState'] == 'VALID' and not b['attributes'].get('expired')]
+    if not L: raise SystemExit('no finished build for ' + S['version'])
+    r = api('PATCH', f"/v1/appStoreVersions/{v['id']}/relationships/build", {'data': {'type': 'builds', 'id': L[0]['id']}}); print('build', L[0]['attributes']['version'], 'NO' if r is None else 'chosen')
+    old = api('GET', f'/v1/reviewSubmissions?filter[app]={APP}&filter[platform]=IOS&filter[state]=READY_FOR_REVIEW,WAITING_FOR_REVIEW,IN_REVIEW')['data']; print('already:', [o['attributes']['state'] for o in old])
+    if any(o['attributes']['state'] != 'READY_FOR_REVIEW' for o in old): raise SystemExit('it is with Apple already')
+    q = old[0] if old else api('POST', '/v1/reviewSubmissions', {'data': {'type': 'reviewSubmissions', 'attributes': {'platform': 'IOS'}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}}}})['data']
+    if not api('GET', f"/v1/reviewSubmissions/{q['id']}/items")['data']: api('POST', '/v1/reviewSubmissionItems', {'data': {'type': 'reviewSubmissionItems', 'relationships': {'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': q['id']}}, 'appStoreVersion': {'data': {'type': 'appStoreVersions', 'id': v['id']}}}}}) or exit('Apple wants something else first; see above')
+    r = api('PATCH', f"/v1/reviewSubmissions/{q['id']}", {'data': {'type': 'reviewSubmissions', 'id': q['id'], 'attributes': {'submitted': True}}}); print('SENT TO REVIEW' if r else 'not sent', r and r['data']['attributes'])
