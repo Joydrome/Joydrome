@@ -1,6 +1,6 @@
 {
- "version": "5.14.0",
- "notes": "- ASHEN MERIDIAN: a compass at the top shows where to go, your friends and enemies nearby.\n- ASHEN MERIDIAN: the marker stands on the exact spot and stays there while you look around.\n- Move, resize, hide and fade the buttons on the screen, for every console and for ASHEN MERIDIAN. Phones and tablets remember one layout for upright and one for sideways.\n- ASHEN MERIDIAN on phones and tablets: a sharper picture, fewer buttons, and nothing lies on top of anything else, on any screen size.\n",
+ "version": "5.14.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1456,9 +1456,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "ba484b5257fbbcfc71074997e1b1618a8597b6a2d584beaed6675dd8ff02d90c",
-   "size": 30323,
-   "packed": 9260
+   "sha256": "33c270378939c682e978f0ee4097927a51f5241e9a31c3412a008e11f260aadd",
+   "size": 30325,
+   "packed": 9262
   },
   {
    "path": "source/native.go",
@@ -2314,9 +2314,9 @@
   },
   {
    "path": "source/web/glass.js",
-   "sha256": "9a56faf047ad4874f8d9a604dd97b6069e74584bd93b94261eb1c5e02b049e68",
-   "size": 22958,
-   "packed": 8629
+   "sha256": "8ce986a0e72ca654ddf2c3c618cd42343bf3db082beb52fcf6bc60100341e873",
+   "size": 23016,
+   "packed": 8653
   },
   {
    "path": "source/web/icon.svg",
@@ -2644,9 +2644,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "6693d3c3b3d610448b597b10087e71938a68d8a2c8cd59264cda7761e85646b3",
+   "sha256": "908a6d4be6264c382bcc83bc09d56acd16179ef4411cf393aef2578f4bc58589",
    "size": 41093120,
-   "packed": 31824764
+   "packed": 31824870
   }
  ]
 }
