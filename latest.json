@@ -1,6 +1,6 @@
 {
- "version": "5.12.0.1",
- "notes": "",
+ "version": "5.13.0",
+ "notes": "- Joydrome on iPhone, iPad, Android and Mac. Open joydrome.github.io/Joydrome there and put it on the Home Screen or in the Dock. PS1, PSP, DS, Nintendo, Sega, Atari and both Originals play there, also without a connection.\n- Buttons on the screen for every console, and for ASHEN MERIDIAN. They leave when a controller is connected and come back when it goes.\n- Phones, tablets, Macs and Windows computers play ASHEN MERIDIAN and PALEWICK online together.\n- ASHEN MERIDIAN: real hands and arms that hold every gun properly, for you and for everybody who sees you. Choose the skin in Look.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -604,15 +604,15 @@
   },
   {
    "path": "source/browse.go",
-   "sha256": "fd475f8c33df798fc1fc25c02caa69b5e8bfd3f0f0743a3d24ab365c7f6b676f",
-   "size": 10647,
-   "packed": 3802
+   "sha256": "d117fc7c0db0b148b3f55ac63cdc7e997d2e841fc4bc1688e396a2c73c7128aa",
+   "size": 10860,
+   "packed": 3878
   },
   {
    "path": "source/build.bat",
-   "sha256": "cf51e9b9d094fbcbdeac302baa1a02deb8e52dec08cbbf7e97e347970931e600",
-   "size": 262,
-   "packed": 212
+   "sha256": "a2a8724b17e80a4a82bcfdf856b3741f7f1b8de13d954d36d4aa957ca1598dc1",
+   "size": 332,
+   "packed": 246
   },
   {
    "path": "source/build.sh",
@@ -1420,9 +1420,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "07e4ff9cee41564cf89cf1387f634786b18f354e77685d5c8553ed039d12e942",
+   "sha256": "d08f03edab5df564c24c4de2c26ade66d9eb55f48bb1779253f819761aef23fa",
    "size": 39157,
-   "packed": 37680
+   "packed": 37681
   },
   {
    "path": "source/import.go",
@@ -1450,15 +1450,15 @@
   },
   {
    "path": "source/links.go",
-   "sha256": "cce22de19d19747d8db88137fb1fd79ab82210ad464a4ff7c5ea865e0998c647",
-   "size": 17711,
-   "packed": 6123
+   "sha256": "b597081febe94ccce4a4ad53542e52cfe0aab16952cba0d0ea5b0b81f9caceb2",
+   "size": 17847,
+   "packed": 6188
   },
   {
    "path": "source/main.go",
-   "sha256": "fdc8d86f3a8e97fb811f048cb19f6ba1c0b6e8046e908e859a3972e5e31396d5",
-   "size": 29798,
-   "packed": 9131
+   "sha256": "c9b7fd2e6b77cb7adfdf3ca493560079096109f7d118b01820c1dd56868be30a",
+   "size": 30323,
+   "packed": 9260
   },
   {
    "path": "source/native.go",
@@ -1485,28 +1485,10 @@
    "packed": 399
   },
   {
-   "path": "source/originals/ashen/fonts/saira-300.woff2",
-   "sha256": "7fa01860e3023926c4a1d6ff37afeb401e24d91763c7898f2f650d7393aaf4cf",
-   "size": 14332,
-   "packed": 14360
-  },
-  {
-   "path": "source/originals/ashen/fonts/saira-500.woff2",
-   "sha256": "b0ecc22044dde3a0e8b0979487f4d8dbd7367cdd1dc172277401b1a9ad7b8532",
-   "size": 14588,
-   "packed": 14616
-  },
-  {
-   "path": "source/originals/ashen/fonts/saira-600.woff2",
-   "sha256": "46d5e23665df2d749b780bb62b6082feb6c9595f822c61fcc6d473478972b9e8",
-   "size": 14460,
-   "packed": 14488
-  },
-  {
-   "path": "source/originals/ashen/fonts/sairax-600.woff2",
-   "sha256": "6bfed2b2ec048aa389013d3ddfd97ff5c1efeafc5ce7a0d394f373981ea40ff2",
-   "size": 18236,
-   "packed": 18269
+   "path": "source/originals/ashen/hands.py",
+   "sha256": "70a430ea44778178f7860543ed0ebb17fb1da80b30262b0c9cb8327bf3e57ff5",
+   "size": 13064,
+   "packed": 5574
   },
   {
    "path": "source/originals/ashen/index.html",
@@ -1516,9 +1498,9 @@
   },
   {
    "path": "source/originals/ashen/src/actors.js",
-   "sha256": "af2982bbcae49da273c0de67a6873cefb16aab4a73f3033c51927a44a66bcf45",
-   "size": 42867,
-   "packed": 13806
+   "sha256": "5dee9a0972851c6e3dbb0d07ffd266cee99e03acea2c9ebaba5930f943cd734f",
+   "size": 42249,
+   "packed": 13581
   },
   {
    "path": "source/originals/ashen/src/engine.js",
@@ -1528,9 +1510,9 @@
   },
   {
    "path": "source/originals/ashen/src/foes.js",
-   "sha256": "16de7214673dbdfcc6734b2a8989af8425f6eb952e734e995c42a0da7d647f09",
-   "size": 25306,
-   "packed": 8380
+   "sha256": "763e01eb39893f8fef46d6449f8152c9a7269b860e457b88c62fea3af2643b7c",
+   "size": 25439,
+   "packed": 8407
   },
   {
    "path": "source/originals/ashen/src/g.js",
@@ -1546,9 +1528,9 @@
   },
   {
    "path": "source/originals/ashen/src/gear.js",
-   "sha256": "4c8068e1f2d4a8d5c4e91992287c366207ba709cb994155cb2d88f4123dd7f15",
-   "size": 9348,
-   "packed": 3924
+   "sha256": "27db4e296b9d76afc2f281986981fcb0308fc36c8a213cd19104071405d9a653",
+   "size": 9376,
+   "packed": 3934
   },
   {
    "path": "source/originals/ashen/src/guns.js",
@@ -1557,10 +1539,22 @@
    "packed": 7769
   },
   {
+   "path": "source/originals/ashen/src/handinfo.js",
+   "sha256": "d0ae6c927a15b42611caa6b823b45dc70409617743090bd5534cf9637b173980",
+   "size": 1897,
+   "packed": 530
+  },
+  {
+   "path": "source/originals/ashen/src/hands.js",
+   "sha256": "5603890f39cb2503368458b77c6279daaca2a74e62e11ff5d0a66cfa3f020072",
+   "size": 2340,
+   "packed": 1065
+  },
+  {
    "path": "source/originals/ashen/src/hud.js",
-   "sha256": "dd0a9f144408699be17fd350d0271d5292f331f80ac1769a3af4c49b9182f8fe",
-   "size": 17860,
-   "packed": 6478
+   "sha256": "57d772e1c7423f62d85697e9d97307ec9926f4b150baa5427780d2437615513d",
+   "size": 18545,
+   "packed": 6782
   },
   {
    "path": "source/originals/ashen/src/kit.js",
@@ -1570,9 +1564,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "4aad16a0f84708fcd2afa3f3cf0ce9cff69bf2fceba0b921151ca2768b2e7179",
-   "size": 35619,
-   "packed": 13185
+   "sha256": "e7447c73ccc21dd7c0d1317855d8b165794b667da5bd7c703883ef1d8ca56b91",
+   "size": 36923,
+   "packed": 13622
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1588,9 +1582,9 @@
   },
   {
    "path": "source/originals/ashen/src/people.js",
-   "sha256": "fa2068b9ed157e702c4650e3b91a6b3afd3bf987fffdfa02ccce56ae2ba485be",
-   "size": 36955,
-   "packed": 11140
+   "sha256": "29940242666394584d5ee949ede6686f3cc34c8ef42e6fbacebedc7113eb228b",
+   "size": 38193,
+   "packed": 11492
   },
   {
    "path": "source/originals/ashen/src/rigs.js",
@@ -1612,15 +1606,21 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "409c9f00211657db74d086e93ec2f2299196138535adfc4939464913b3e3d8a6",
-   "size": 8667,
-   "packed": 2664
+   "sha256": "dcdb92962bfebb32bc94992919f0f955843d1d5e3949ef40475ddbca7a982748",
+   "size": 11007,
+   "packed": 3289
+  },
+  {
+   "path": "source/originals/ashen/src/touch.js",
+   "sha256": "3275f487357d112ca3c1e69588c33a8dfeb746e6cddc9eea7527b6a8f08237c3",
+   "size": 8590,
+   "packed": 3429
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "5ce5af2aa1739b4ca2e7bad82c839ff56e7c0bbe3e7e932f96fd68ef702e56cf",
-   "size": 24292,
-   "packed": 8348
+   "sha256": "11c2cbd161291894b53d197e29568aeb0bb41fcdf8feee52f5cf27fccd7ad021",
+   "size": 24685,
+   "packed": 8431
   },
   {
    "path": "source/originals/ashen/src/view.js",
@@ -1633,228 +1633,6 @@
    "sha256": "cf243406884595019f82f9c0712f294d97bdab5e4377dd161063420ddc9d160d",
    "size": 15255,
    "packed": 5782
-  },
-  {
-   "path": "source/originals/ashen/tex/ash_c.jpg",
-   "sha256": "0ea8ea15c5409d4ce5f8bac0838ad99d75c8655b8a1dba590dea4c8043f626e9",
-   "size": 93175,
-   "packed": 90963
-  },
-  {
-   "path": "source/originals/ashen/tex/ash_n.webp",
-   "sha256": "02b338c9e967dfdc5a5bea2f743fb41e90335eba1a4d994c0e43d25d0c172f81",
-   "size": 589268,
-   "packed": 589471
-  },
-  {
-   "path": "source/originals/ashen/tex/ash_o.jpg",
-   "sha256": "0df56add1421eb695be172a6915d8da6f740c942239951108d7816517aea4abf",
-   "size": 82388,
-   "packed": 81329
-  },
-  {
-   "path": "source/originals/ashen/tex/cloth_c.jpg",
-   "sha256": "49ad0e90c597e626070a4d83ada0a7d71034595134a48f2a4e4670bc4fb4b5e1",
-   "size": 252206,
-   "packed": 72666
-  },
-  {
-   "path": "source/originals/ashen/tex/cloth_n.webp",
-   "sha256": "029e081e53aaa732693edec36f63dd1a164b419aa02f8cdd4eafa573352a2169",
-   "size": 376378,
-   "packed": 296307
-  },
-  {
-   "path": "source/originals/ashen/tex/cloth_o.jpg",
-   "sha256": "4344d2c5099aa270f7cf136c20c9197881dc632c9ef4ca1ba851024eea3075eb",
-   "size": 363849,
-   "packed": 40524
-  },
-  {
-   "path": "source/originals/ashen/tex/concrete_c.jpg",
-   "sha256": "5ef8a9df6b9f8f4feaef78369653a435f1b06ef20dca301ef36f7fe7a8aa325a",
-   "size": 71363,
-   "packed": 70072
-  },
-  {
-   "path": "source/originals/ashen/tex/concrete_n.webp",
-   "sha256": "1480bd6a2461932c1887905f46ff59dc80e0b9692d93400339d9ba4615776145",
-   "size": 99852,
-   "packed": 99910
-  },
-  {
-   "path": "source/originals/ashen/tex/concrete_o.jpg",
-   "sha256": "0cc4551611feb1cce95c2a56656155572e8ea7f1b4da624016f5ee16ba4a8318",
-   "size": 68302,
-   "packed": 64554
-  },
-  {
-   "path": "source/originals/ashen/tex/dark_c.jpg",
-   "sha256": "9c21e9494688c1fe3f1fabfc2daac31e9ba177100cb351bd3306e135afba3579",
-   "size": 86610,
-   "packed": 85979
-  },
-  {
-   "path": "source/originals/ashen/tex/dark_n.webp",
-   "sha256": "f4078e174b652cd9604a9355a1a0f17bf72ff0e8f81282e0780fb8bf09e67567",
-   "size": 29262,
-   "packed": 29295
-  },
-  {
-   "path": "source/originals/ashen/tex/dark_o.jpg",
-   "sha256": "5729e185a491ce3e2eeccb68413d6ef6aa86947e5afee14b61b13e239002e07d",
-   "size": 80918,
-   "packed": 76238
-  },
-  {
-   "path": "source/originals/ashen/tex/grate_c.jpg",
-   "sha256": "606b89546ea7e5d5c410d0415cccc3d01d48b8ab6658189ba6be2fadc2f4949d",
-   "size": 147632,
-   "packed": 64638
-  },
-  {
-   "path": "source/originals/ashen/tex/grate_n.webp",
-   "sha256": "0521dec8c9c099e02df475ac472118370f74bff36afbde48bccf025437cf516d",
-   "size": 218942,
-   "packed": 109048
-  },
-  {
-   "path": "source/originals/ashen/tex/grate_o.jpg",
-   "sha256": "3fa991fadc2133ea3257ba2450a23debfbb26f246a3ffe9b89455934f0a672ce",
-   "size": 264747,
-   "packed": 144931
-  },
-  {
-   "path": "source/originals/ashen/tex/hull_c.jpg",
-   "sha256": "6412737b8353814522b0c48cf3b2d5fa07f2949ad28edcde29871a489d243e8b",
-   "size": 84883,
-   "packed": 84441
-  },
-  {
-   "path": "source/originals/ashen/tex/hull_n.webp",
-   "sha256": "d070efb061f118f7359ab0bd3cb8c3ac77740907f932fb4bae4deb1051bb3dd7",
-   "size": 29290,
-   "packed": 29285
-  },
-  {
-   "path": "source/originals/ashen/tex/hull_o.jpg",
-   "sha256": "0b5eda0c2a30f45dcbb1cabb44641fed927eb033b29ada1ab35dd32ca3977af6",
-   "size": 77722,
-   "packed": 71665
-  },
-  {
-   "path": "source/originals/ashen/tex/ice_c.jpg",
-   "sha256": "d89e89d7bfcd36614337796db314f101de683c4692f4f6a7357313955c5a5ddd",
-   "size": 121017,
-   "packed": 120908
-  },
-  {
-   "path": "source/originals/ashen/tex/ice_n.webp",
-   "sha256": "eae3f8fbb5e0304b13111cd54fe60c690530639f061ee899f73cc83b416d0ec3",
-   "size": 196690,
-   "packed": 196778
-  },
-  {
-   "path": "source/originals/ashen/tex/ice_o.jpg",
-   "sha256": "f104ef2f8bde2bd42a8145044ff1dfd0043ec623d0d0bef73671ac5aedf8d85f",
-   "size": 101374,
-   "packed": 100441
-  },
-  {
-   "path": "source/originals/ashen/tex/lith_c.jpg",
-   "sha256": "d946bca9c96f412d60d2be5162991f5f114ddacc7d1c568d2aaed0d110e9e19f",
-   "size": 65472,
-   "packed": 63400
-  },
-  {
-   "path": "source/originals/ashen/tex/lith_n.webp",
-   "sha256": "93c25952fc094c2c3127ef2276320053f3d45c90a656a1b326e08ad7e046a37b",
-   "size": 100340,
-   "packed": 100398
-  },
-  {
-   "path": "source/originals/ashen/tex/lith_o.jpg",
-   "sha256": "e8252772c0700ce5ce2df144deee3209c83f457212d950c108c8cc6a2ceabd85",
-   "size": 69964,
-   "packed": 69228
-  },
-  {
-   "path": "source/originals/ashen/tex/rock_c.jpg",
-   "sha256": "91f0a0e0165413dc51526246c44dfc4eab4a09943546972e5e7be59fbdd371bf",
-   "size": 153589,
-   "packed": 153294
-  },
-  {
-   "path": "source/originals/ashen/tex/rock_n.webp",
-   "sha256": "d954447bd9e20aff988ac118d2cfa97c1a3316efa5ee3175f71f1615e6c5da1a",
-   "size": 667798,
-   "packed": 668026
-  },
-  {
-   "path": "source/originals/ashen/tex/rock_o.jpg",
-   "sha256": "942cc25ef23892d9567366800cce78f4551c444b1208da1b8106b0fea7fe119a",
-   "size": 275508,
-   "packed": 275460
-  },
-  {
-   "path": "source/originals/ashen/tex/rust_c.jpg",
-   "sha256": "3229c709526067881f1f5f323e26dff2826017cb543bd4b7069413b361890348",
-   "size": 108596,
-   "packed": 108432
-  },
-  {
-   "path": "source/originals/ashen/tex/rust_n.webp",
-   "sha256": "abd1e474fff20d5680a86b00387d73878bc5df9f075b92880e6a97dca635d1af",
-   "size": 32784,
-   "packed": 32758
-  },
-  {
-   "path": "source/originals/ashen/tex/rust_o.jpg",
-   "sha256": "053efc2ce51f561464097afdcb301f818a87a6c55aea2da0f1642662855061f2",
-   "size": 98494,
-   "packed": 91977
-  },
-  {
-   "path": "source/originals/ashen/tex/snow_c.jpg",
-   "sha256": "bfb5d91ea85c2ac2c915011246ebbd4811d5d9bcc8b4b51a4d4da32abbee25b4",
-   "size": 130166,
-   "packed": 128618
-  },
-  {
-   "path": "source/originals/ashen/tex/snow_n.webp",
-   "sha256": "db56d19d32d27f0c7ed800b9e9cab92ac7a129b1d4991560bb5dd8056cb023ba",
-   "size": 440026,
-   "packed": 440184
-  },
-  {
-   "path": "source/originals/ashen/tex/snow_o.jpg",
-   "sha256": "1ac722fcd70893786088f38dad940413d39996bb8d2f96c22b6c1ddf094c71cf",
-   "size": 133801,
-   "packed": 132509
-  },
-  {
-   "path": "source/originals/ashen/tex/wear.jpg",
-   "sha256": "8a8a4a8ee299607081b59a66baa645de4ec2fff5f5e818ae291a715955452dee",
-   "size": 205031,
-   "packed": 204963
-  },
-  {
-   "path": "source/originals/ashen/tex/white_c.jpg",
-   "sha256": "c721cdf42d744af6de5eaafc27355b3f6ff6dfa31591156ee70cea40cc7fa9d1",
-   "size": 114335,
-   "packed": 113691
-  },
-  {
-   "path": "source/originals/ashen/tex/white_n.webp",
-   "sha256": "bee7404eb4540fd6959352ab53fcf3ad9f6f8c5795680eff80e37359077fb68b",
-   "size": 28970,
-   "packed": 28970
-  },
-  {
-   "path": "source/originals/ashen/tex/white_o.jpg",
-   "sha256": "0fbd019b14d147d0d85de74512242f3783562237699188d66ff45df30420b455",
-   "size": 82430,
-   "packed": 76449
   },
   {
    "path": "source/originals/ashen/textures.py",
@@ -1879,270 +1657,6 @@
    "sha256": "4dc24106a8c05313bf9e51f3998da799e3d5e89991974e11ac714b9450c0053f",
    "size": 91,
    "packed": 110
-  },
-  {
-   "path": "source/originals/games/ashen/play/fonts/saira-300.woff2",
-   "sha256": "7fa01860e3023926c4a1d6ff37afeb401e24d91763c7898f2f650d7393aaf4cf",
-   "size": 14332,
-   "packed": 14360
-  },
-  {
-   "path": "source/originals/games/ashen/play/fonts/saira-500.woff2",
-   "sha256": "b0ecc22044dde3a0e8b0979487f4d8dbd7367cdd1dc172277401b1a9ad7b8532",
-   "size": 14588,
-   "packed": 14616
-  },
-  {
-   "path": "source/originals/games/ashen/play/fonts/saira-600.woff2",
-   "sha256": "46d5e23665df2d749b780bb62b6082feb6c9595f822c61fcc6d473478972b9e8",
-   "size": 14460,
-   "packed": 14488
-  },
-  {
-   "path": "source/originals/games/ashen/play/fonts/sairax-600.woff2",
-   "sha256": "6bfed2b2ec048aa389013d3ddfd97ff5c1efeafc5ce7a0d394f373981ea40ff2",
-   "size": 18236,
-   "packed": 18269
-  },
-  {
-   "path": "source/originals/games/ashen/play/game.js",
-   "sha256": "34919a411d8be7d48f9105d6a531da49219b50b5ca491f7c58b3c960cc71d1af",
-   "size": 1032181,
-   "packed": 308641
-  },
-  {
-   "path": "source/originals/games/ashen/play/index.html",
-   "sha256": "fd259d1e4197e8c6b3ae07a6f6701ae1d755f174aada272becc91ca6e4712af9",
-   "size": 534,
-   "packed": 338
-  },
-  {
-   "path": "source/originals/games/ashen/play/style.css",
-   "sha256": "409c9f00211657db74d086e93ec2f2299196138535adfc4939464913b3e3d8a6",
-   "size": 8667,
-   "packed": 2664
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ash_c.jpg",
-   "sha256": "0ea8ea15c5409d4ce5f8bac0838ad99d75c8655b8a1dba590dea4c8043f626e9",
-   "size": 93175,
-   "packed": 90963
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ash_n.webp",
-   "sha256": "02b338c9e967dfdc5a5bea2f743fb41e90335eba1a4d994c0e43d25d0c172f81",
-   "size": 589268,
-   "packed": 589471
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ash_o.jpg",
-   "sha256": "0df56add1421eb695be172a6915d8da6f740c942239951108d7816517aea4abf",
-   "size": 82388,
-   "packed": 81329
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/cloth_c.jpg",
-   "sha256": "49ad0e90c597e626070a4d83ada0a7d71034595134a48f2a4e4670bc4fb4b5e1",
-   "size": 252206,
-   "packed": 72666
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/cloth_n.webp",
-   "sha256": "029e081e53aaa732693edec36f63dd1a164b419aa02f8cdd4eafa573352a2169",
-   "size": 376378,
-   "packed": 296307
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/cloth_o.jpg",
-   "sha256": "4344d2c5099aa270f7cf136c20c9197881dc632c9ef4ca1ba851024eea3075eb",
-   "size": 363849,
-   "packed": 40524
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/concrete_c.jpg",
-   "sha256": "5ef8a9df6b9f8f4feaef78369653a435f1b06ef20dca301ef36f7fe7a8aa325a",
-   "size": 71363,
-   "packed": 70072
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/concrete_n.webp",
-   "sha256": "1480bd6a2461932c1887905f46ff59dc80e0b9692d93400339d9ba4615776145",
-   "size": 99852,
-   "packed": 99910
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/concrete_o.jpg",
-   "sha256": "0cc4551611feb1cce95c2a56656155572e8ea7f1b4da624016f5ee16ba4a8318",
-   "size": 68302,
-   "packed": 64554
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/dark_c.jpg",
-   "sha256": "9c21e9494688c1fe3f1fabfc2daac31e9ba177100cb351bd3306e135afba3579",
-   "size": 86610,
-   "packed": 85979
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/dark_n.webp",
-   "sha256": "f4078e174b652cd9604a9355a1a0f17bf72ff0e8f81282e0780fb8bf09e67567",
-   "size": 29262,
-   "packed": 29295
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/dark_o.jpg",
-   "sha256": "5729e185a491ce3e2eeccb68413d6ef6aa86947e5afee14b61b13e239002e07d",
-   "size": 80918,
-   "packed": 76238
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/grate_c.jpg",
-   "sha256": "606b89546ea7e5d5c410d0415cccc3d01d48b8ab6658189ba6be2fadc2f4949d",
-   "size": 147632,
-   "packed": 64638
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/grate_n.webp",
-   "sha256": "0521dec8c9c099e02df475ac472118370f74bff36afbde48bccf025437cf516d",
-   "size": 218942,
-   "packed": 109048
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/grate_o.jpg",
-   "sha256": "3fa991fadc2133ea3257ba2450a23debfbb26f246a3ffe9b89455934f0a672ce",
-   "size": 264747,
-   "packed": 144931
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/hull_c.jpg",
-   "sha256": "6412737b8353814522b0c48cf3b2d5fa07f2949ad28edcde29871a489d243e8b",
-   "size": 84883,
-   "packed": 84441
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/hull_n.webp",
-   "sha256": "d070efb061f118f7359ab0bd3cb8c3ac77740907f932fb4bae4deb1051bb3dd7",
-   "size": 29290,
-   "packed": 29285
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/hull_o.jpg",
-   "sha256": "0b5eda0c2a30f45dcbb1cabb44641fed927eb033b29ada1ab35dd32ca3977af6",
-   "size": 77722,
-   "packed": 71665
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ice_c.jpg",
-   "sha256": "d89e89d7bfcd36614337796db314f101de683c4692f4f6a7357313955c5a5ddd",
-   "size": 121017,
-   "packed": 120908
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ice_n.webp",
-   "sha256": "eae3f8fbb5e0304b13111cd54fe60c690530639f061ee899f73cc83b416d0ec3",
-   "size": 196690,
-   "packed": 196778
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/ice_o.jpg",
-   "sha256": "f104ef2f8bde2bd42a8145044ff1dfd0043ec623d0d0bef73671ac5aedf8d85f",
-   "size": 101374,
-   "packed": 100441
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/lith_c.jpg",
-   "sha256": "d946bca9c96f412d60d2be5162991f5f114ddacc7d1c568d2aaed0d110e9e19f",
-   "size": 65472,
-   "packed": 63400
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/lith_n.webp",
-   "sha256": "93c25952fc094c2c3127ef2276320053f3d45c90a656a1b326e08ad7e046a37b",
-   "size": 100340,
-   "packed": 100398
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/lith_o.jpg",
-   "sha256": "e8252772c0700ce5ce2df144deee3209c83f457212d950c108c8cc6a2ceabd85",
-   "size": 69964,
-   "packed": 69228
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rock_c.jpg",
-   "sha256": "91f0a0e0165413dc51526246c44dfc4eab4a09943546972e5e7be59fbdd371bf",
-   "size": 153589,
-   "packed": 153294
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rock_n.webp",
-   "sha256": "d954447bd9e20aff988ac118d2cfa97c1a3316efa5ee3175f71f1615e6c5da1a",
-   "size": 667798,
-   "packed": 668026
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rock_o.jpg",
-   "sha256": "942cc25ef23892d9567366800cce78f4551c444b1208da1b8106b0fea7fe119a",
-   "size": 275508,
-   "packed": 275460
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rust_c.jpg",
-   "sha256": "3229c709526067881f1f5f323e26dff2826017cb543bd4b7069413b361890348",
-   "size": 108596,
-   "packed": 108432
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rust_n.webp",
-   "sha256": "abd1e474fff20d5680a86b00387d73878bc5df9f075b92880e6a97dca635d1af",
-   "size": 32784,
-   "packed": 32758
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/rust_o.jpg",
-   "sha256": "053efc2ce51f561464097afdcb301f818a87a6c55aea2da0f1642662855061f2",
-   "size": 98494,
-   "packed": 91977
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/snow_c.jpg",
-   "sha256": "bfb5d91ea85c2ac2c915011246ebbd4811d5d9bcc8b4b51a4d4da32abbee25b4",
-   "size": 130166,
-   "packed": 128618
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/snow_n.webp",
-   "sha256": "db56d19d32d27f0c7ed800b9e9cab92ac7a129b1d4991560bb5dd8056cb023ba",
-   "size": 440026,
-   "packed": 440184
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/snow_o.jpg",
-   "sha256": "1ac722fcd70893786088f38dad940413d39996bb8d2f96c22b6c1ddf094c71cf",
-   "size": 133801,
-   "packed": 132509
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/wear.jpg",
-   "sha256": "8a8a4a8ee299607081b59a66baa645de4ec2fff5f5e818ae291a715955452dee",
-   "size": 205031,
-   "packed": 204963
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/white_c.jpg",
-   "sha256": "c721cdf42d744af6de5eaafc27355b3f6ff6dfa31591156ee70cea40cc7fa9d1",
-   "size": 114335,
-   "packed": 113691
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/white_n.webp",
-   "sha256": "bee7404eb4540fd6959352ab53fcf3ad9f6f8c5795680eff80e37359077fb68b",
-   "size": 28970,
-   "packed": 28970
-  },
-  {
-   "path": "source/originals/games/ashen/play/tex/white_o.jpg",
-   "sha256": "0fbd019b14d147d0d85de74512242f3783562237699188d66ff45df30420b455",
-   "size": 82430,
-   "packed": 76449
   },
   {
    "path": "source/originals/games/palewick/about.json",
@@ -2313,10 +1827,16 @@
    "packed": 1381
   },
   {
+   "path": "source/os_js.go",
+   "sha256": "513d5ff4d7c2443b04d8244793d1bb2732358613e2c836180f5132e59ce3d9ce",
+   "size": 5606,
+   "packed": 2194
+  },
+  {
    "path": "source/os_other.go",
-   "sha256": "79cf32e07b8d3a6f8078216823fd5c76887256d2d386ef370ce8cfe270700494",
-   "size": 2132,
-   "packed": 917
+   "sha256": "51f21ea27db02013327ec95ffe87e6f11c0e5d37837b59b11ae2096e3857fe26",
+   "size": 2139,
+   "packed": 925
   },
   {
    "path": "source/os_windows.go",
@@ -2326,15 +1846,21 @@
   },
   {
    "path": "source/pack.go",
-   "sha256": "baf622652ef70ad327a7d0975a9b855609eef91be016ff73de21093ed038fe32",
-   "size": 7101,
-   "packed": 2772
+   "sha256": "5368fab6111355696da3c2eb26644ee16548c7c634662a7a9fdaa784e5037719",
+   "size": 8451,
+   "packed": 3151
   },
   {
    "path": "source/phone.go",
    "sha256": "980a15b3b87ff9aa7dc5d11fa62da28f8da6f42a04bb24d5264dd95ea405d77e",
    "size": 6243,
    "packed": 2662
+  },
+  {
+   "path": "source/phonesaves.go",
+   "sha256": "fb2d0bbd3a778997f5b8aa4b12db1c3d3d51a16d07d684f7869ec6aef4ed7279",
+   "size": 2435,
+   "packed": 1116
   },
   {
    "path": "source/ra.go",
@@ -2362,9 +1888,9 @@
   },
   {
    "path": "source/shell_other.go",
-   "sha256": "6229eb97fe4f41f92969e4d7485ba9a3b86b9e876343ca6ae7d1aeb4878d9b0d",
-   "size": 1905,
-   "packed": 784
+   "sha256": "9cdc3a3428373a439c5c1bbdee2a2d3d64cfe8aef82a2a074aff3b97aed1ab4f",
+   "size": 1912,
+   "packed": 790
   },
   {
    "path": "source/shell_windows.go",
@@ -2380,9 +1906,9 @@
   },
   {
    "path": "source/systems.go",
-   "sha256": "2b59b910d3875c8c616e5c03d52c3bcf53851209a3b58e9c4e651daafa5e8cb0",
-   "size": 19204,
-   "packed": 6542
+   "sha256": "ffbb9f23fdc8a00c4c5c2dc9118dd2d416d2e3c9e07e66ae7f32c3206ec95aa7",
+   "size": 19265,
+   "packed": 6569
   },
   {
    "path": "source/update.go",
@@ -2410,9 +1936,9 @@
   },
   {
    "path": "source/web/app.js",
-   "sha256": "b4a4d04c1f06c42ff5cf01c994874fd44de730067a52c229a550de9864c8d5cc",
-   "size": 122563,
-   "packed": 41317
+   "sha256": "25b78b09e52515b49afa31218e140ac7db2b244a77d808f31bfa35c85fd29163",
+   "size": 128296,
+   "packed": 43157
   },
   {
    "path": "source/web/chat.js",
@@ -2595,40 +2121,16 @@
    "packed": 12091
   },
   {
-   "path": "source/web/ejs/cores/melonds-thread-wasm.data",
-   "sha256": "2f81a605d8eab544aabdac01ada45a21c3a8d9f9ccdf4ec1238c942cbd0631ca",
-   "size": 1255844,
-   "packed": 1256252
-  },
-  {
    "path": "source/web/ejs/cores/pcsx_rearmed-LICENSE.txt",
    "sha256": "0efb4db8000c609bd2f06e61fcbc59af05519d122f5b3597b7c493224946c61d",
    "size": 18730,
    "packed": 7163
   },
   {
-   "path": "source/web/ejs/cores/pcsx_rearmed-wasm.data",
-   "sha256": "fe5515f6c29f093f0e8c01824b213804f1f76eb9cb4c97c72fe2cc17606bfbc2",
-   "size": 1039627,
-   "packed": 1039970
-  },
-  {
    "path": "source/web/ejs/cores/ppsspp-LICENSE.txt",
    "sha256": "ff265754cbb2e0d3b674f90a79ef5bbaa1f7f1075aec9f5e241524520e5049fa",
    "size": 19740,
    "packed": 7441
-  },
-  {
-   "path": "source/web/ejs/cores/ppsspp-assets.zip",
-   "sha256": "046f52792a06e3b6d07c8ff3961f11271102080760be4b2c38b1a3260054bad4",
-   "size": 10873836,
-   "packed": 10856104
-  },
-  {
-   "path": "source/web/ejs/cores/ppsspp-thread-wasm.data",
-   "sha256": "cb46c33a3a8444b707f7a03fe00414d916ab55a41e85fbf0c59611aa643252da",
-   "size": 4581537,
-   "packed": 4582960
   },
   {
    "path": "source/web/ejs/cores/reports/melonds.json",
@@ -2704,9 +2206,9 @@
   },
   {
    "path": "source/web/files.js",
-   "sha256": "a5e77bb400162709dfecd89651cfc319f19de44acbdac15969f61088098ecf51",
-   "size": 13746,
-   "packed": 5304
+   "sha256": "f7593ce8d359d97a9f73cc13da91e10bc20142bb158a38eb01f6f522797151ac",
+   "size": 14395,
+   "packed": 5535
   },
   {
    "path": "source/web/fonts/figtree.woff2",
@@ -2793,6 +2295,18 @@
    "packed": 12267
   },
   {
+   "path": "source/web/glass.css",
+   "sha256": "eb10f03afc162b8dfddd5c96a5b3ab7cd09fc5c6fc93dcfa8f0d3f170134baa3",
+   "size": 3807,
+   "packed": 1342
+  },
+  {
+   "path": "source/web/glass.js",
+   "sha256": "4723174c4d775350b0b4d36b0be7edc2c20d4fd458a2ffe64a84a77cc7294768",
+   "size": 18006,
+   "packed": 6939
+  },
+  {
    "path": "source/web/icon.svg",
    "sha256": "eb243f6c79d0cd82a5eafbf3fae62b3416754c7a47478c0da018154e2987992d",
    "size": 865,
@@ -2842,9 +2356,9 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "b8d4518de4e10bf1078b38f51164a4633557fad9c3b1fb36a9cf64500e0550d3",
-   "size": 3184,
-   "packed": 941
+   "sha256": "ed6c3e85efe253090295ce7e12383a62e241e73a135929b5d7e9a40936a4979f",
+   "size": 3258,
+   "packed": 950
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2884,9 +2398,9 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "a17d0c4e3777dc114aaecd3730a6220243d53bc8d51debedfa3754b5862dba89",
-   "size": 15474,
-   "packed": 5424
+   "sha256": "52e3426ba467bbebc1fe3814880c7801c20baaa4a8810823cb97f1b7aece173d",
+   "size": 15528,
+   "packed": 5445
   },
   {
    "path": "source/web/moments.js",
@@ -2914,9 +2428,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "746aeb3abfa3132b0f71bce79323816dbedb18435a5a5107dc4102d9e1396a82",
-   "size": 22027,
-   "packed": 7958
+   "sha256": "ce447747ffd7ab6bce628f7709c16430dcfe7cd91d2b219611fadcf0647c3a42",
+   "size": 23819,
+   "packed": 8423
   },
   {
    "path": "source/web/notes.js",
@@ -2956,15 +2470,15 @@
   },
   {
    "path": "source/web/player.js",
-   "sha256": "f835cea19d35b35aa7b10b8f8bc88de1c38ad1c66f050a8156c0e7c7e74291f1",
-   "size": 18271,
-   "packed": 6996
+   "sha256": "a461d4e5ef13dcfa711dbdd729d847abdf505034f7f4f7ce426b4a97d98bea91",
+   "size": 25114,
+   "packed": 9513
   },
   {
    "path": "source/web/players.js",
-   "sha256": "0ed6fdd4573596baabeb5a0e98df271e3c07e700007cee54784ac22eafcbe401",
-   "size": 20144,
-   "packed": 6815
+   "sha256": "aae61d83268377c8461cf4fad9dfc651853fc39aed491d0dd31e4243185ebc44",
+   "size": 20152,
+   "packed": 6823
   },
   {
    "path": "source/web/progress.js",
@@ -3028,9 +2542,81 @@
   },
   {
    "path": "source/web/together.js",
-   "sha256": "63d88c953a756666fa20c599cb666867c75b8efacb4e9915a8cf605d7a8f9b22",
-   "size": 27134,
-   "packed": 9385
+   "sha256": "b2f381eb13b5e365d86940f001f7d35877e507749b13e8adfba314b17abb5ed9",
+   "size": 27292,
+   "packed": 9455
+  },
+  {
+   "path": "source/web_other.go",
+   "sha256": "efb634e8d80f3e567b7847cf472084872432c53c0082ee19344943d5e8060d48",
+   "size": 283,
+   "packed": 205
+  },
+  {
+   "path": "source/webapp/boot.js",
+   "sha256": "ca1d9bff43747a9f6d117fe2b30f3ad92b3a67beb493a6a2c61f4d7d8181f997",
+   "size": 7618,
+   "packed": 3065
+  },
+  {
+   "path": "source/webapp/build.sh",
+   "sha256": "6f7882d2b464a97c0e8980e600cd36fcc9f14616c10180b00b5df203cc2c06f8",
+   "size": 4274,
+   "packed": 1978
+  },
+  {
+   "path": "source/webapp/disk.js",
+   "sha256": "464ccc8e7da0f8c3bed12d0b3d0a35874444506a927e7cf2ebc85f2fe342ade2",
+   "size": 13437,
+   "packed": 4499
+  },
+  {
+   "path": "source/webapp/fixcore.py",
+   "sha256": "46771775714a7148620da7f3e72d66a8b4f4ab233b354dacf5ac9f8d210bf0a5",
+   "size": 2170,
+   "packed": 1107
+  },
+  {
+   "path": "source/webapp/icon-180.png",
+   "sha256": "a13a69f6e75fd21e35d35543a40123e501ce6ea5e8ef3327d1dc7323f787441b",
+   "size": 22587,
+   "packed": 22620
+  },
+  {
+   "path": "source/webapp/icon-192.png",
+   "sha256": "f346b43cffc73074e526398f50c785c8db66873f2ee3c0700429f2ed7aa627eb",
+   "size": 27818,
+   "packed": 27851
+  },
+  {
+   "path": "source/webapp/icon-512.png",
+   "sha256": "94c68495d4c58babfd2af6d12502a217ab17b3b475ee1ffd4b7db7a8d3ef7055",
+   "size": 103230,
+   "packed": 102680
+  },
+  {
+   "path": "source/webapp/icon-mask.png",
+   "sha256": "301a38407f89f08c1dd61cc457ccc2e40e14261ac801378d44b2d89a77f9a1d8",
+   "size": 83571,
+   "packed": 83588
+  },
+  {
+   "path": "source/webapp/manifest.webmanifest",
+   "sha256": "91c2e10078a38bb8b7240270a0963ed6194431e4990e2870fb6c22cddcf16f26",
+   "size": 593,
+   "packed": 312
+  },
+  {
+   "path": "source/webapp/sw.js",
+   "sha256": "77fa749145720a2a6cd4e07571b80d2e9c1e7b775e8032a3cb35f46f1e61a572",
+   "size": 3535,
+   "packed": 1616
+  },
+  {
+   "path": "source/webapp/worker.js",
+   "sha256": "bc02257cb50a5679ec122e6d71e8d9b42ecb2b18c22467e860d1c18ac44f96ef",
+   "size": 3480,
+   "packed": 1672
   },
   {
    "path": "source/window.go",
@@ -3040,15 +2626,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "515343578b990a889eac13a1a974f29f9cc9f92bb7073e816480a3e9069bed24",
-   "size": 11741,
-   "packed": 4834
+   "sha256": "160bf03635e79ce38d20b363efcc90879d1541dd89b9431445fbece95ab1bfc7",
+   "size": 12461,
+   "packed": 5110
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "7aff3ea91840960f650fa2618f149dde8e5defcf3747c554c8e62ea6729ac2bc",
-   "size": 37411840,
-   "packed": 29061479
+   "sha256": "3b056902b2bb088acfb5086a34db32fa41699a3151e9a7bc5a1f505542c6182f",
+   "size": 41064448,
+   "packed": 31815305
   }
  ]
 }
