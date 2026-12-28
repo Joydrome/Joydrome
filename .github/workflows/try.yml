@@ -1,0 +1,28 @@
+name: Try the iPhone app
+on: { push: { branches: [ios] } }
+permissions: { contents: write }
+jobs:
+  try:
+    if: "!contains(github.event.head_commit.message, '[upload]')"
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen && xcodebuild -version
+      - run: xcodebuild -project Joydrome.xcodeproj -scheme Joydrome -configuration Debug -sdk iphonesimulator -derivedDataPath out CODE_SIGNING_ALLOWED=NO build | tail -30
+      - name: Open it on an iPhone and an iPad, and look
+        run: |
+          mkdir -p seen; xcrun simctl list devices available > seen/devices.txt
+          for kind in "iPhone .*Pro Max" "iPad Pro"; do
+            id=$(grep -E "$kind" seen/devices.txt | tail -1 | grep -oE '[0-9A-F-]{36}'); n=$(echo "$kind" | cut -c1-4); [ -n "$id" ] || continue
+            xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b; xcrun simctl install "$id" out/Build/Products/Debug-iphonesimulator/Joydrome.app
+            for play in none psx web; do
+              s=$play; [ $play = psx ] && s=ps1
+              SIMCTL_CHILD_PLAY=$([ $play = none ] || echo $s) xcrun simctl launch --terminate-running-process "$id" com.vegamorales.joydrome; sleep 75
+              xcrun simctl io "$id" screenshot "seen/$n-$play.png"; done
+            xcrun simctl spawn "$id" log show --last 6m --predicate 'eventMessage CONTAINS "JOYPROBE"' --style compact > "seen/$n.txt" || true; xcrun simctl shutdown "$id"
+          done
+      - name: Keep the pictures
+        if: always()
+        run: |
+          cd seen; git init -q; git checkout -q -b ios-seen; git config user.name joydrome; git config user.email joydrome@users.noreply.github.com; git add -A; git commit -qm "What the iPhone app looked like"; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-seen
