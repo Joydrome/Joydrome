@@ -4,10 +4,11 @@ permissions: { contents: write }
 jobs:
   try:
     if: "!contains(github.event.head_commit.message, '[upload]')"
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" || true
       - run: brew install xcodegen && xcodegen && xcodebuild -version
       - run: xcodebuild -project Joydrome.xcodeproj -scheme Joydrome -configuration Debug -sdk iphonesimulator -derivedDataPath out CODE_SIGNING_ALLOWED=NO build | tail -30
       - name: Open it on an iPhone and an iPad, and look
