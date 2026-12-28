@@ -1,0 +1,63 @@
+# GitHub often has no Mac free. Each step waits for one, and the next step only starts if none came.
+name: iPhone app
+on: { push: { branches: [ios] } }
+permissions: { contents: write }
+jobs:
+  a1:
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a2:
+    needs: a1
+    if: always() && needs.a1.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a3:
+    needs: a2
+    if: always() && needs.a2.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15-intel, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a4:
+    needs: a3
+    if: always() && needs.a3.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a5:
+    needs: a4
+    if: always() && needs.a4.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a6:
+    needs: a5
+    if: always() && needs.a5.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15-intel, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a7:
+    needs: a6
+    if: always() && needs.a6.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a8:
+    needs: a7
+    if: always() && needs.a7.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a9:
+    needs: a8
+    if: always() && needs.a8.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-26, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
+  a10:
+    needs: a9
+    if: always() && needs.a9.result == 'failure'
+    uses: ./.github/workflows/build.yml
+    with: { mac: macos-15, upload: "${{ contains(github.event.head_commit.message, '[upload]') }}" }
+    secrets: inherit
