@@ -86,7 +86,7 @@ final class Player: UIViewController, WKNavigationDelegate, WKUIDelegate {
         Timer.scheduledTimer(withTimeInterval: 6, repeats: true) { [weak self] _ in
             Task { @MainActor in
                 self?.web.evaluateJavaScript("JSON.stringify({secure:self.isSecureContext,box:!!box,games:GAMES.length,rtc:typeof RTCPeerConnection,pads:typeof navigator.getGamepads,share:!!navigator.share,edges:edges(),now:joydrome.now&&joydrome.now.g.slug,ready:!!(joydrome.now&&joydrome.now.game),frames:joydrome.now&&joydrome.now.game&&joydrome.now.game.tile?joydrome.now.game.tile.frames:0,note:document.querySelector('#toast').textContent,w:innerWidth,h:innerHeight})") { r, e in NSLog("JOYPROBE %@", (r as? String) ?? String(describing: e)) }
-                if let play { self?.web.evaluateJavaScript("window.joydrome&&GAMES.length&&!window.went?(window.went=1,joydrome.play(GAMES.find(g=>g.slug==='\(play)')),1):0", completionHandler: nil) }
+                if let play, !play.isEmpty { self?.web.evaluateJavaScript("window.joydrome&&GAMES.length&&!window.went?(window.went=1,joydrome.play(GAMES.find(g=>g.slug==='\(play)')),1):0", completionHandler: nil) }
             }
         }
     }
