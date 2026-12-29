@@ -1,5 +1,5 @@
 {
- "version": "5.22",
+ "version": "5.23",
  "subtitle": "Original games to play online",
  "privacy": "https://joydrome.github.io/Joydrome/app-privacy.html",
  "territories": [
@@ -12,11 +12,11 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false,
- "check": true,
- "prepare": false,
- "recall": false,
+ "submit": true,
+ "check": false,
+ "prepare": true,
+ "recall": true,
  "text": {},
- "least": 1010,
- "tries": 16
+ "least": 1013,
+ "tries": 2
 }
