@@ -288,6 +288,15 @@ async function getProgress(acc, first) {
   }
 }
 
+/* ---------- a board everybody can read ---------- */
+// One open, signed entry for each player and game, such as how strong their hero is. The newest one counts.
+async function boardGet(game) {
+  const out = new Map();
+  for (const e of await look({ kinds: [KIND], "#t": ["joydrome-board-" + game], limit: 500 })) { if (out.has(e.pubkey) || e.content.length > 16000) continue; try { out.set(e.pubkey, { pk: e.pubkey, at: e.created_at, o: JSON.parse(e.content) }); } catch { /* damaged */ } }
+  return [...out.values()];
+}
+async function boardPut(game, o) { await reachable(); await post(signed(Keys.unhex(A.sk), KIND, [["d", "joydrome:board:" + game], ["t", "joydrome-board-" + game]], JSON.stringify(o), nowS())); }
+
 /* ---------- notes to another player ---------- */
 const between = async (sk, pk) => aes(sha(join(utf("playdeck-note|"), Keys.secp256k1.getSharedSecret(sk, Keys.unhex("02" + pk)).slice(1))));
 const noteText = (to, n) => sha(["playdeck-note", to, n.from, n.name, n.type, n.at].join("|"));
@@ -319,6 +328,6 @@ function watchNotes(got) {
   const say = (f) => async (...a) => { try { return await f(...a); } catch (e) { throw new Error(String(e.message).replace(/computer/g, "device")); } };
   return { get me() { return A; }, async open(rec) { A = await unlock(rec); openRelays(); return A; }, become, utf, print, shapeOf,
     create: say(createAccount), signIn: say(openAccount), recover: say(recoverAccount), password: say(changePassword), erase: say(eraseAccount), forget: forgetAccount, code: () => recoveryCode(A),
-    reachable: say(reachable), getJSON: say(getJSON), putJSON: say(putJSON), getBlob: say(getBlob), putBlob: say(putBlob), claims: say(claimsOf), post: say(post), note: say(sendNote), notes: (f) => { if (A) openRelays(); watchNotes(f); },
+    reachable: say(reachable), getJSON: say(getJSON), putJSON: say(putJSON), getBlob: say(getBlob), putBlob: say(putBlob), claims: say(claimsOf), post: say(post), note: say(sendNote), board: boardGet, boardPut, notes: (f) => { if (A) openRelays(); watchNotes(f); },
     sign: (t) => Keys.hex(Keys.schnorr.sign(sha(t), Keys.unhex(A.sk))), check: (sig, t, pk) => Keys.schnorr.verify(Keys.unhex(sig), sha(t), Keys.unhex(pk)) };
 })();

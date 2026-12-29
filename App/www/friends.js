@@ -93,7 +93,11 @@ const Pals = (() => {
   }
   function report(c) { sheet((s) => [h("h2", {}, `Report ${nameOf(c)}`), h("p", {}, "They are blocked on your side right away. Then write what happened on Joydrome's help page, with their username. That page is public, so leave out anything private."), h("div", { class: "list" }, line("Block and report", "", () => { drop(c, "blocked"); s.close(); window.open(SITE + "app-support.html#report"); }, true), line("Back", "", () => s.close()))]); }
 
-  return { open, invite, share, opened, get here() { return here().length; }, get live() { return live; }, get list() { return F; }, get state() { return state; },
+  // Somebody met in a game: they come from there, so there is nothing to search for.
+  const add = safely(async (c, name) => { if (!me) return open(); if (!GOOD.test(c) || c === me.pk || is(c) || !/^[A-Za-z0-9._-]{3,20}$/.test(name)) return; if (F[c] && F[c].status === "incoming") befriend(c, name); else await ask(c, name); });
+  function stranger(c, name) { const can = me && GOOD.test(c) && /^[A-Za-z0-9._-]{3,20}$/.test(name); if (can && !F[c]) F[c] = { name, status: "gone", at: 0 }; sheet((s) => [h("h2", {}, `Report ${say(name)}`), h("p", {}, "You do not see them any more. Write what happened on Joydrome's help page, with their name. That page is public, so leave out anything private."), h("div", { class: "list" }, line("Report", "", () => { if (can) drop(c, "blocked"); s.close(); window.open(SITE + "app-support.html#report"); }, true), line("Back", "", () => s.close()))]); }
+
+  return { add, stranger, status: (c) => (F[c] ? F[c].status : ""), open, invite, share, opened, get here() { return here().length; }, get live() { return live; }, get list() { return F; }, get state() { return state; },
     async start() { const a = Acct.me; if (!a || (me && me.pk === a.pk)) return; me = a; const o = await read("pals"); if (me !== a) return; F = o && o.who === a.pk ? o.friends : {}; badge(); Acct.notes(heard); goOn(); sync(); },
     stop() { if (!me) return; goOff(); me = null; F = {}; Acct.notes(() => {}); disk.set("pals", "{}"); badge(); } };
 })();

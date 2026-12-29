@@ -51,7 +51,7 @@ function quit() { if (!now) return; const n = now; now = null; try { if (n.game 
 async function play(g, how) {
   if (now || play.wait) return; play.wait = true; try { await settled(); } finally { play.wait = false; } if (now) return; const me = now = { g, room: null, game: null }; $("#home").hidden = true; document.body.classList.add("playing"); wide();
   window.WebHost = {
-    hand: true, safe: edges, held: () => gp().length > 0, names: () => [A.name], pads: () => (sheets.length ? [] : gp()), start: () => how, friends: () => Pals.open(), mouse() {}, load: (n) => disk.get(g.slug + "-" + n), save: (n, s) => saved(g.slug, n, s),
+    hand: true, safe: edges, held: () => gp().length > 0, names: () => [A.name], pads: () => (sheets.length ? [] : gp()), start: () => how, friends: () => Pals.open(), board: { get: () => Acct.board("ashen"), put: (o) => Acct.boardPut("ashen", o) }, me: () => (Acct.me ? { pk: Acct.me.pk, name: Acct.me.name } : null), pal: (pk) => Pals.status(pk), befriend: (pk, n) => Pals.add(pk, n), report: (pk, n) => Pals.stranger(pk, n), mouse() {}, load: (n) => disk.get(g.slug + "-" + n), save: (n, s) => saved(g.slug, n, s),
     room: (on) => new Room(g.slug, on), joined: (r) => { me.room = r; if (r && how && how.make && r.host) { how = null; if (!Pals.opened(g, r)) share(r.code); } }, toast, progress() {}, status() {}, failed: (t) => { if (now === me) { quit(); toast(t); } }, quit: () => { if (now === me) quit(); }, menu,
     ready: (game) => { if (now !== me) return; me.game = game; hold(); Pals.share(); },
   };

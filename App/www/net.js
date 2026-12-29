@@ -5,7 +5,7 @@ const join = (...a) => { const out = new Uint8Array(a.reduce((n, x) => n + x.len
 async function pipe(b, s) { return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(s)).arrayBuffer()); }
 const pack = (b) => pipe(b, new CompressionStream("gzip")), unpack = (b) => pipe(b, new DecompressionStream("gzip"));
 const A = { name: "" }, prefs = {}, layers = [], seatsHere = () => ({ length: (now && now.game && now.game.players) || 1 });
-const VERSION = "5.19.0.1", SITE = "https://joydrome.github.io/Joydrome/", S = { version: VERSION };
+const VERSION = "5.20.0", SITE = "https://joydrome.github.io/Joydrome/", S = { version: VERSION };
 const CODE_LETTERS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // none that look alike
 const OPEN = 30; // how many public rooms a game can have at once
 function peerOptions() {
@@ -91,6 +91,16 @@ class Room {
       c.on("close", gone); c.on("error", gone); c.on("iceStateChanged", (s) => { if (s === "failed") c.close(); });
       c.send(JSON.stringify({ t: "hi", ver: S.version, name: myName(), more }));
     });
+  }
+  // A place that is always there: the first of a few rooms by this name that has space, or the first that nobody has opened yet.
+  async gather(name, many, max) {
+    const ver = S.version.replace(/\D/g, "-"), fail = () => new Error("Could not reach the service that connects players. Check your internet connection.");
+    for (let i = 1; i <= many * 2; i++) {
+      const code = `${name}-${ver}-${(i + 1) >> 1}`; if (this.gone) throw fail(); if (!this.peer) { if ((await this.peerWith()) !== "ok") throw fail(); }
+      const q = await this.knock(code, 9001); if (q) { if (q.m.ver === S.version && q.m.n < q.m.max) try { await this.sit(q, code); return "joined"; } catch { /* it filled up */ } q.c.close(); i |= 1; continue; }
+      if (this.gone) throw fail(); this.peer.destroy(); this.peer = null; this.host = true; const r = await this.peerWith(Room.id(this.slug, code)); if (r === "ok") { this.max = max; this.open = true; this.code = code; this.peer.on("connection", (c) => this.meet(c)); return "opened"; } this.host = false; this.peer = null; if (r !== "unavailable-id") throw fail(); // somebody was quicker: knock once more
+    }
+    throw new Error("Every place is full right now.");
   }
   // Finds a public room with space, or opens one.
   async quick(max, fits, more) {
