@@ -1,5 +1,5 @@
 {
- "version": "5.20",
+ "version": "5.21",
  "subtitle": "Original games to play online",
  "privacy": "https://joydrome.github.io/Joydrome/app-privacy.html",
  "territories": [
@@ -12,11 +12,12 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false,
- "check": true,
- "prepare": false,
- "recall": false,
+ "submit": true,
+ "check": false,
+ "prepare": true,
+ "recall": true,
  "text": {
-  "\u2022 Give a friend your code, or find a match": "\u2022 Give a friend your code, or find a match\n\u2022 Add friends, see who is online and invite them\n\u2022 Meet other players in ASHEN MERIDIAN's Lamphouse, and trade weapons, armor and paint"
+  "• Eight story missions, three strikes and the endless Long Night": "• Fourteen story missions, seven strikes and the endless Long Night",
+  "• Three classes, twelve kinds of guns, and armor in any shape and color you have found": "• Three characters of your own, three classes, twelve kinds of guns, and 23 sets of armor in any color"
  }
 }
