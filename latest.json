@@ -1,6 +1,6 @@
 {
- "version": "5.23.0",
- "notes": "- ASHEN MERIDIAN: looks lie over your armor now. Your gear always shows the armor you really wear, and a look can be locked so it stays when you change armor.\n- ASHEN MERIDIAN: color and paint belong to one look alone. Every look remembers its own.\n- ASHEN MERIDIAN: sixteen looks that no armor has. Some cost glass or medals, some come with your level, and some have to be earned. One is only for those who have stood on the stone as champion.\n- ASHEN MERIDIAN: whoever signs in at a second controller plays with their own characters, and keeps what they earn.\n",
+ "version": "5.24.0",
+ "notes": "- GRAVE TENANT, a new Joydrome Original. A dark fighting adventure about a nameless thing that lives in the dead, in a house where everybody owes rent.\n- Six bodies to live in, eight weapons with two arts each, and thirty kinds of enemies and bosses with blows of their own. Four lands with a main boss each, and the Landlord at the top of the stairs.\n- Step out of your body in the middle of a blow and leave it standing as a trap. Slam back into it, or move into an enemy who has just died and fight with their weapon.\n- Up to four on one screen or online, everybody with their own tenant. With a controller, keyboard and mouse, or touch.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -610,9 +610,9 @@
   },
   {
    "path": "source/appstore/account.js",
-   "sha256": "8c49259ebf1d34b6a03526fb1cebed40801e9dfdd90736d5af2730372567869b",
-   "size": 11127,
-   "packed": 4272
+   "sha256": "101249b9b054f7c38bc0d395ae36e873648cd3e1b767022f48fdd3540ccacdbc",
+   "size": 11426,
+   "packed": 4356
   },
   {
    "path": "source/appstore/account_head.js",
@@ -640,9 +640,9 @@
   },
   {
    "path": "source/appstore/build.sh",
-   "sha256": "a90605dbcf1e36d375d11ad86d909abfba66a4049987c11e9fddfb22cbe82d60",
-   "size": 3479,
-   "packed": 1804
+   "sha256": "cbd878fe14f9aeb7bc4dc9f6d6aeb9962bdfef1a1f553367a59d45928ae8942a",
+   "size": 3782,
+   "packed": 1839
   },
   {
    "path": "source/appstore/friends.js",
@@ -1486,9 +1486,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "b5dffcbf4d314e98aa0cd9ac0b7413e2e5770adbdcb17db88b2f0f7926233523",
-   "size": 39165,
-   "packed": 37677
+   "sha256": "07d3d8d75fd32c26159fc9267685b20db20c0ec6e04a4aeb0bc58aca38c9c322",
+   "size": 39157,
+   "packed": 37679
   },
   {
    "path": "source/import.go",
@@ -1522,7 +1522,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "774716f2b40b8fbb84ab1a6dc1fe50a8187a7d7967cdc65018a012472c439d4c",
+   "sha256": "b412c022295cf566e5f530a912d5b56b010891d1c79bc622284479fab220ae31",
    "size": 30428,
    "packed": 9298
   },
@@ -1540,9 +1540,9 @@
   },
   {
    "path": "source/originals/LICENSE.txt",
-   "sha256": "84831252822ca79d388f432422580fb9ae55cb927a8592011ea656c5ab277621",
-   "size": 2763,
-   "packed": 1486
+   "sha256": "ab8b32ffd2baffdf9ea2430228c990692a68f7e966f5f13b3ddb86ca953d0b83",
+   "size": 2777,
+   "packed": 1497
   },
   {
    "path": "source/originals/ashen/build.sh",
@@ -1618,9 +1618,9 @@
   },
   {
    "path": "source/originals/ashen/src/engine.js",
-   "sha256": "ff07362ebc731f53e79a8b421b1b7fed115a8057bc12a73d0ae19e013d904ded",
+   "sha256": "b2f6e914eb0d973db4e171ad40baca6d97269e9029dae81330e72ee787d37c7b",
    "size": 42823,
-   "packed": 15709
+   "packed": 15708
   },
   {
    "path": "source/originals/ashen/src/foes.js",
@@ -1738,9 +1738,9 @@
   },
   {
    "path": "source/originals/ashen/src/sound.js",
-   "sha256": "51db876a5136f5bea905a7e3a5cceae96251b3781a455b9320bbeea6a9c97339",
-   "size": 16134,
-   "packed": 5492
+   "sha256": "40a6e6891ff423235a65d0c22c166d6e001efee6ee7d02f017034a05838f2e6c",
+   "size": 16346,
+   "packed": 5585
   },
   {
    "path": "source/originals/ashen/src/story.js",
@@ -1792,9 +1792,9 @@
   },
   {
    "path": "source/originals/ashen/src/world.js",
-   "sha256": "32c09fb4d3ff7228073182c0854a0a8ff1fe4779e254f063513e41fb62ff1c63",
-   "size": 18079,
-   "packed": 6790
+   "sha256": "d51bd3dc81768229b6883b210a4785311f637ec50c2132e53f53ff4a42e5344d",
+   "size": 18244,
+   "packed": 6872
   },
   {
    "path": "source/originals/ashen/textures.py",
@@ -1873,6 +1873,24 @@
    "sha256": "f4020f2352b3bb0f56223750db744c7466cfd2c58e1c8deab11fa007add510d3",
    "size": 515,
    "packed": 305
+  },
+  {
+   "path": "source/originals/games/tenant/about.json",
+   "sha256": "144d6a78be340bd737120fd172b31faa065e3c6a172926cee3a03085ccee057c",
+   "size": 2526,
+   "packed": 1252
+  },
+  {
+   "path": "source/originals/games/tenant/cover.jpg",
+   "sha256": "8e28af3d923312ef3b962741fb50aab33d19d7dfbac829ab9075a4fe0620abf0",
+   "size": 128718,
+   "packed": 127008
+  },
+  {
+   "path": "source/originals/games/tenant/game.jgame",
+   "sha256": "4dc24106a8c05313bf9e51f3998da799e3d5e89991974e11ac714b9450c0053f",
+   "size": 91,
+   "packed": 110
   },
   {
    "path": "source/originals/palewick/art.py",
@@ -2061,6 +2079,264 @@
    "packed": 11658
   },
   {
+   "path": "source/originals/tenant/build.sh",
+   "sha256": "06bcdd50bd99f0018cd0664a799bdaa7c16a7c038b9515960c231a2885bcac4a",
+   "size": 838,
+   "packed": 577
+  },
+  {
+   "path": "source/originals/tenant/index.html",
+   "sha256": "d51647932f9c48c3ac1d6e6ec8a7c0c93b1a0928ed20b52462a885f7631f1fa0",
+   "size": 632,
+   "packed": 382
+  },
+  {
+   "path": "source/originals/tenant/src/arms.js",
+   "sha256": "774169d70c38e667f55a16d48b2a26086a800b82b054f8a19e85f365d2c17f6b",
+   "size": 16345,
+   "packed": 4508
+  },
+  {
+   "path": "source/originals/tenant/src/arrange.gen.js",
+   "sha256": "246342fcbb9165231fe448279f3c84de3234c4287100ddb54a885f217bde7f7d",
+   "size": 7616,
+   "packed": 3107
+  },
+  {
+   "path": "source/originals/tenant/src/data.js",
+   "sha256": "d37f3bd987576902be39fba9a691e1eef874d9ca399cd16c9b33a424eebfd5dd",
+   "size": 30630,
+   "packed": 9708
+  },
+  {
+   "path": "source/originals/tenant/src/fight.js",
+   "sha256": "b0f015018e30264c272638bbb89cd5dbfc924c4e974a9f8b6ca9326fee0f05aa",
+   "size": 17712,
+   "packed": 6719
+  },
+  {
+   "path": "source/originals/tenant/src/foe.js",
+   "sha256": "38946b032f0c93ac40a7465d9f8fd9688b888ee29254e2a64a8d225351498798",
+   "size": 20869,
+   "packed": 7525
+  },
+  {
+   "path": "source/originals/tenant/src/forms.js",
+   "sha256": "6567ac821c2d3c18ea59e9ebcff1be0bdfeb1a6df777c05d7c8c77b74faddd08",
+   "size": 55549,
+   "packed": 14750
+  },
+  {
+   "path": "source/originals/tenant/src/fx.js",
+   "sha256": "feb33abc7529319618686b09f82566397234656d402a80b6386fd0257c608691",
+   "size": 5528,
+   "packed": 2119
+  },
+  {
+   "path": "source/originals/tenant/src/g.js",
+   "sha256": "180752af4db5f7e7c9f4a9dff0d6c4e9ca93609addfc307b72d1a672f009322d",
+   "size": 757,
+   "packed": 413
+  },
+  {
+   "path": "source/originals/tenant/src/gallery.js",
+   "sha256": "c0d0e287eba86fcfd9c453dc7f573c09fd3465b6c6f772bb187ca70fd3dae818",
+   "size": 1735,
+   "packed": 980
+  },
+  {
+   "path": "source/originals/tenant/src/game.js",
+   "sha256": "39be46e93d66aea32a6417d73f484972ce98ff20c3afd565d9cac457bb2fe585",
+   "size": 21745,
+   "packed": 8154
+  },
+  {
+   "path": "source/originals/tenant/src/hud.js",
+   "sha256": "b3231b964886beecd93458a25cad2579170578212400d6f275ec3276a1e21510",
+   "size": 17577,
+   "packed": 6224
+  },
+  {
+   "path": "source/originals/tenant/src/keys.js",
+   "sha256": "3387b3a59139e56609af54f94dfd4c99ac14d84f24b21f3a5a6c0725dd8c0a72",
+   "size": 3447,
+   "packed": 1665
+  },
+  {
+   "path": "source/originals/tenant/src/land.js",
+   "sha256": "4f596707abc2b432c8be9d5c3c4580f5e2df595bf56e2bf18872bc5ff3d584d7",
+   "size": 11173,
+   "packed": 4548
+  },
+  {
+   "path": "source/originals/tenant/src/main.js",
+   "sha256": "a4b5948e2702ae9bc89cae789190c5050761a2202853b568e6ae8e3cf7865973",
+   "size": 45142,
+   "packed": 15527
+  },
+  {
+   "path": "source/originals/tenant/src/maptest.js",
+   "sha256": "1517a6bfbfcbd5d1194bb2c4b922f6cf74e7877ebf56aa8202e1a85b0226c3b0",
+   "size": 1596,
+   "packed": 893
+  },
+  {
+   "path": "source/originals/tenant/src/places.js",
+   "sha256": "eafcd6579c779ded052a3105ceadd975941745145772eef26459613323408438",
+   "size": 49704,
+   "packed": 15457
+  },
+  {
+   "path": "source/originals/tenant/src/player.js",
+   "sha256": "8208fcc12e59797f916ed6d2e5e92558aff882b492e5228b7fb3bd87435e4e83",
+   "size": 38434,
+   "packed": 12451
+  },
+  {
+   "path": "source/originals/tenant/src/rig.js",
+   "sha256": "489a1a88fb7c68e81a6f0439d48c2d2a42d46ef2fc090b78d5483beb9dae8903",
+   "size": 24872,
+   "packed": 8874
+  },
+  {
+   "path": "source/originals/tenant/src/style.css",
+   "sha256": "deb2e68049455fa980289468042660b42bb6fe5d88765ce671c66238f0153546",
+   "size": 8013,
+   "packed": 2673
+  },
+  {
+   "path": "source/originals/tenant/src/touch.js",
+   "sha256": "c035e9b7f3502ea57c17e9b329da8d184038ee39f06cf12b941ce7a5c700b138",
+   "size": 12508,
+   "packed": 5064
+  },
+  {
+   "path": "source/originals/tenant/src/tune.js",
+   "sha256": "844b6ac09bbc73f21beb7810435e22f1bdd2bdc2a05b6a638726f8808e3781b9",
+   "size": 9489,
+   "packed": 3369
+  },
+  {
+   "path": "source/originals/tenant/src/ui.js",
+   "sha256": "b1fb52ed5a3b9c05d7d8c46bbb2421e51d15f81361afd6991c074e59cf547f13",
+   "size": 27623,
+   "packed": 10189
+  },
+  {
+   "path": "source/originals/tenant/tex/bark_c.jpg",
+   "sha256": "a070e2436a6a3bf439de89a3d0e0062b7f63e0ae37c50112582970850a5177e4",
+   "size": 204402,
+   "packed": 204325
+  },
+  {
+   "path": "source/originals/tenant/tex/bark_n.webp",
+   "sha256": "6529b2c0bb27c7adec85fb5a5c40e212b1f55cd906b549a925cb542a48ec91d9",
+   "size": 675042,
+   "packed": 675275
+  },
+  {
+   "path": "source/originals/tenant/tex/bark_o.jpg",
+   "sha256": "51f5bd216cea7e84cb2c65014c38c98ceda97e34547ccee6984de9dd4581d1a8",
+   "size": 339968,
+   "packed": 339283
+  },
+  {
+   "path": "source/originals/tenant/tex/brick_c.jpg",
+   "sha256": "12062feeb04b42a4dd0edbfdd6e69312350a6570de1e9885074ca80d26d05e4d",
+   "size": 114176,
+   "packed": 113889
+  },
+  {
+   "path": "source/originals/tenant/tex/brick_n.webp",
+   "sha256": "2d3291572eba2cb6eb567ea37cb4f971218fdc8bd13f815195d0c19205b03cd7",
+   "size": 568462,
+   "packed": 568660
+  },
+  {
+   "path": "source/originals/tenant/tex/brick_o.jpg",
+   "sha256": "37c0c7530fcd26fe4f04dd0f14d700a0995dfec3eb91764ad7ce63f8854b1a49",
+   "size": 153804,
+   "packed": 153711
+  },
+  {
+   "path": "source/originals/tenant/tex/moss_c.jpg",
+   "sha256": "98d2542d733d0a9e60a07eb6c7275fe5c94f06c9dbc4537dc16dc2cd62e049d5",
+   "size": 158154,
+   "packed": 157984
+  },
+  {
+   "path": "source/originals/tenant/tex/moss_n.webp",
+   "sha256": "c730b91d699150525db64e523c789130df9187c85ed467de136e2601b4f4efcd",
+   "size": 639006,
+   "packed": 639224
+  },
+  {
+   "path": "source/originals/tenant/tex/moss_o.jpg",
+   "sha256": "9d9c84535395799bbc5dbb4dbef257bf736d0519a46a895eba492596cf5440bd",
+   "size": 219720,
+   "packed": 219653
+  },
+  {
+   "path": "source/originals/tenant/tex/mud_c.jpg",
+   "sha256": "90742c7f7b3d1f57834772ead08bd5967963dc5a8b8e0ce36481f7c800006aca",
+   "size": 57527,
+   "packed": 56460
+  },
+  {
+   "path": "source/originals/tenant/tex/mud_n.webp",
+   "sha256": "6870fb8ae62b5144c0d967dfe8f71c35766e008cb9680ee41075d3e12dc9ddaf",
+   "size": 411658,
+   "packed": 411811
+  },
+  {
+   "path": "source/originals/tenant/tex/mud_o.jpg",
+   "sha256": "e1ffd048b4d6161fb8385c4c39cd06ac1746eeba801f456fca7f21706704fe8d",
+   "size": 134773,
+   "packed": 134639
+  },
+  {
+   "path": "source/originals/tenant/tex/tile_c.jpg",
+   "sha256": "1b9283e1b08b23cc60e9303b469e265ed361b0369ef31fe051cba33ffa3eac45",
+   "size": 107810,
+   "packed": 106186
+  },
+  {
+   "path": "source/originals/tenant/tex/tile_n.webp",
+   "sha256": "c7cb088bcff52b1ae715f3b00ced6db8b76d5964c54ac4c2bcfde23e6324d283",
+   "size": 197440,
+   "packed": 197528
+  },
+  {
+   "path": "source/originals/tenant/tex/tile_o.jpg",
+   "sha256": "155ecd604564c29e129ace07e8f9ab95254d02ab2999fdab4639a65e3cbedf58",
+   "size": 108372,
+   "packed": 102378
+  },
+  {
+   "path": "source/originals/tenant/tex/wood_c.jpg",
+   "sha256": "c34ca2d5ffb1cc5f83de1182d2d8fb9b4de7a6e248b21f53c5ee15521414dd16",
+   "size": 173491,
+   "packed": 172181
+  },
+  {
+   "path": "source/originals/tenant/tex/wood_n.webp",
+   "sha256": "0b1d9f86aa53ab2d9acda70f1ab3756f3c73dde2312c13b468f9343b53a73163",
+   "size": 501878,
+   "packed": 502056
+  },
+  {
+   "path": "source/originals/tenant/tex/wood_o.jpg",
+   "sha256": "a5beb92e8194aad0e32f42b3eaad753993de8de72e767aefac23b4fc16325d84",
+   "size": 196192,
+   "packed": 194440
+  },
+  {
+   "path": "source/originals/tenant/textures.py",
+   "sha256": "95d03455b9d81e2cb5496de0ac14299b10aa14a06670f0c22ef8c8557a1ba5d2",
+   "size": 3463,
+   "packed": 1818
+  },
+  {
    "path": "source/originals.go",
    "sha256": "a5d75c582b78fe06ae9084d53128dcd373a01fcd19c03cf9a9e1108d3b5483d0",
    "size": 3415,
@@ -2086,9 +2362,9 @@
   },
   {
    "path": "source/pack.go",
-   "sha256": "5368fab6111355696da3c2eb26644ee16548c7c634662a7a9fdaa784e5037719",
-   "size": 8451,
-   "packed": 3151
+   "sha256": "e6ba35b210e3670e0cecc93c5115251416a3c967b6e23bb54019a668edd9eea7",
+   "size": 8702,
+   "packed": 3192
   },
   {
    "path": "source/phone.go",
@@ -2548,9 +2824,9 @@
   },
   {
    "path": "source/web/glass.js",
-   "sha256": "5c2cf88350999cb00514d671305ea35b8122b2fd1303b49fe7373ea60be940ca",
-   "size": 27682,
-   "packed": 10283
+   "sha256": "50ea37ca0e86ccedb29802686fff871a35038fc8db1c8cbe798e37e0c0ff445e",
+   "size": 27705,
+   "packed": 10303
   },
   {
    "path": "source/web/icon.svg",
@@ -2608,9 +2884,9 @@
   },
   {
    "path": "source/web/keys.js",
-   "sha256": "e82869ab073ed3556ddf4e6c5deb68cb5d2627c70497a38d26b2eb61f453de4b",
-   "size": 17875,
-   "packed": 6838
+   "sha256": "5e3ad203dc9f929983aeb4541e6c2f90111bed68ae5b78969df6c58c39d4a5fc",
+   "size": 17981,
+   "packed": 6891
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2680,9 +2956,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "f3352aa1cc915d68951599f964c2d02b66fd2645c4d780918091d5f523572875",
-   "size": 33985,
-   "packed": 11426
+   "sha256": "6e858b432a139339c890e7803f6625ef57541741906a0745c6ada8a9ebfc7361",
+   "size": 34763,
+   "packed": 11705
   },
   {
    "path": "source/web/notes.js",
@@ -2908,15 +3184,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "7dbbec0df19064f684bbff5d29812e84500afde8ff004d67b7b69b48e4ba26dc",
-   "size": 12524,
-   "packed": 5129
+   "sha256": "f525a1d59b993e8b2f3429a28b94f10b829180da7c094fcdf0c9a428bc4da0ce",
+   "size": 12900,
+   "packed": 5284
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "5417a7424e44dec307708d17fbae260ee617dbc3101262e874a2e454eb029f78",
-   "size": 41473024,
-   "packed": 31929701
+   "sha256": "5dfd503eb0c73f2230d52824feac4a267d89d1683133e901a06f93b112ffa1b2",
+   "size": 47849984,
+   "packed": 37531683
   }
  ]
 }
