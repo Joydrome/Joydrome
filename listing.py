@@ -53,6 +53,7 @@ if S.get('prepare'):
     if d and d.get('data'): print('contact is filled in:', all(d['data']['attributes'].get(k) for k in ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'))); patch('appStoreReviewDetails', d['data']['id'], {'notes': t, 'demoAccountRequired': False}, f'notes for review, {len(t)} letters')
     L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&sort=-uploadedDate&limit=10")['data'] if b['attributes']['processingState'] == 'VALID']
     r = L and api('PATCH', f"/v1/appStoreVersions/{v['id']}/relationships/build", {'data': {'type': 'builds', 'id': L[0]['id']}}); print('build', L and L[0]['attributes']['version'], 'NO' if r is None else 'chosen')
+    print('newest 5.18 builds', [(b['attributes']['version'], b['attributes']['processingState']) for b in api('GET', f"/v1/builds?filter[app]={APP}&limit=3&sort=-uploadedDate")['data']])
     G = [g for g in api('GET', f'/v1/apps/{APP}/betaGroups')['data'] if g['attributes'].get('isInternalGroup')]
     g = G[0] if G else (api('POST', '/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Joydrome', 'isInternalGroup': True, 'hasAccessToAllBuilds': True}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}}}}) or {}).get('data'); print('test group', bool(g))
     o = [u for u in api('GET', '/v1/users?limit=50')['data'] if 'ACCOUNT_HOLDER' in u['attributes']['roles']]

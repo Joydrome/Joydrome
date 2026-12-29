@@ -1,23 +1,25 @@
 1. SCREEN RECORDING
-A recording made on a physical iPhone is attached to our reply in App Store Connect. The app has no accounts, no sign-in, no paid content and no chat, so those flows do not exist in it.
+A recording made on a physical iPhone is attached to our reply in App Store Connect. It shows creating an account, signing in and deleting the account. There is no paid content and no chat.
 
 2. PURPOSE AND AUDIENCE
-Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games and want complete games without ads, purchases or accounts.
+Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games and want complete games without ads or purchases.
 - ASHEN MERIDIAN: a sci-fi shooter with missions, equipment and matches.
 - PALEWICK: a top-down survival game with crafting and a story.
 Both are played alone, together on one screen with game controllers, or online. All games are inside the app. It does not download, import or run other games, and it is not an emulator.
 
 3. HOW TO USE IT
-No login, code or sample file is needed. The app is played with the device held sideways.
+No login, code or sample file is needed, and everything can be played without an account. The app is played with the device held sideways.
 - On the first screen, touch Play under a game.
 - ASHEN MERIDIAN: choose a character. The left stick on the screen walks, dragging on the right side looks around, and the round buttons fire, aim, jump and reload. Touch the menu button at the top right, then Missions, to start a mission.
 - PALEWICK: move the stick to New story and touch A. The stick walks, A picks up and talks, X hits, B dodges.
 - Playing online is optional. Touch Online on the first screen, or Play with friends in PALEWICK's menu. One player gets a short code, the other types it in. Everything else can be played alone.
 - Game controllers are supported but not needed.
+- An account is optional and only brings a player's progress to their other devices. Touch Sign in at the top, then Create account, and choose any username and a password of 10 or more characters. No email or confirmation is needed, so you can make one in a few seconds. To delete it, touch Account, then Delete my account, twice.
 
 4. EXTERNAL SERVICES
-Only online play uses the network: the public PeerJS service introduces two devices to each other (peerjs.com), and public STUN and TURN servers from Google and PeerJS help them connect. After that the devices usually exchange game data directly and encrypted. There is no server of our own, no analytics, no ads, no sign-in service, no payment service and no AI service.
-The only text a player can enter is a player name of up to 20 letters, which the people in the same online game can see, and a game code. There is no chat, no voice, and no way to share pictures or other content.
+Online play: the public PeerJS service introduces two devices to each other (peerjs.com), and public STUN and TURN servers from Google and PeerJS help them connect. After that the devices usually exchange game data directly and encrypted. Optional accounts: the username and the player's progress, encrypted on the device, are stored on public servers that use the open Nostr protocol.
+There is no server of our own, no analytics, no ads, no payment service and no AI service.
+The only text other people can see is a player name of up to 20 letters, shown to those in the same online game. Offensive names are filtered. There is no chat, no voice, and no way to share pictures or other content.
 
 5. REGIONS
 The app works the same everywhere and is offered in the United States only. It is in English.
