@@ -1,12 +1,8 @@
 1. SCREEN RECORDING
-We are not able to attach a screen recording with this submission. The developer has used this version on a physical iPhone through TestFlight, signed in to an account there and found the saved ASHEN MERIDIAN progress. You can go through the steps you asked about in about two minutes:
-- Open the app. It starts on the list of games. There is no paid content.
-- Touch Sign in, then Create account. Choose any username and password; no email is needed.
-- Touch Play under a game to play it.
-- Touch Account to sign out and in again, or to delete the account (Delete my account, twice).
+We are not able to attach a screen recording with this submission. The developer has used an earlier build of this app on a physical iPhone through TestFlight, signed in to an account there and found the saved ASHEN MERIDIAN progress. The steps you asked about take about two minutes: open the app, touch Sign in, then Create account (any username and password, no email), touch Play under a game, and touch Account to sign out or to delete the account. There is no paid content.
 
 2. PURPOSE AND AUDIENCE
-Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games and want complete games without ads or purchases.
+Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games.
 - ASHEN MERIDIAN: a sci-fi shooter with missions, equipment and matches.
 - PALEWICK: a top-down survival game with crafting and a story.
 Both are played alone, together on one screen with game controllers, or online. All games are inside the app. It does not download, import or run other games, and it is not an emulator.
@@ -14,22 +10,24 @@ Both are played alone, together on one screen with game controllers, or online. 
 3. HOW TO USE IT
 No login, code or sample file is needed, and everything can be played without an account. The app is played with the device held sideways.
 - On the first screen, touch Play under a game.
-- ASHEN MERIDIAN: choose a character. The left stick on the screen walks, dragging on the right side looks around, and the round buttons fire, aim, jump and reload. Touch the menu button at the top right, then Missions, to start a mission.
-- PALEWICK: move the stick to New story and touch A. The stick walks, A picks up and talks, X hits, B dodges.
+- ASHEN MERIDIAN: choose a character. The left stick walks, dragging on the right looks around, round buttons do the rest. Touch the menu button at the top right, then Missions, to start a mission.
+- PALEWICK: move the stick to New story and touch A.
 - Playing online is optional. Touch Online on the first screen, or Play with friends in PALEWICK's menu. One player gets a short code, the other types it in. Everything else can be played alone.
+- Friends: with an account, touch Friends on the first screen to add somebody by username, see who is online and invite them. Touch a friend to remove, block or report them.
+- The Lamphouse is the first place in ASHEN MERIDIAN. Players who are there at the same time see each other. Walk up to somebody and touch the hand button to see their equipment, add, invite, trade items earned in the game, hide or report. A statue shows the strongest player. Both can be switched off in the settings.
 - Game controllers are supported but not needed.
-- An account is optional and only brings a player's progress to their other devices. Touch Sign in at the top, then Create account, and choose any username and a password of 10 or more characters. No email or confirmation is needed, so you can make one in a few seconds. To delete it, touch Account, then Delete my account, twice.
+- An account is optional. It brings a player's progress to their other devices and is needed for friends. The password needs 10 or more characters. To delete it, touch Account, then Delete my account, twice.
 
 4. EXTERNAL SERVICES
-Online play: the public PeerJS service introduces two devices to each other (peerjs.com), and public STUN and TURN servers from Google and PeerJS help them connect. After that the devices usually exchange game data directly and encrypted. Optional accounts: the username and the player's progress, encrypted on the device, are stored on public servers that use the open Nostr protocol.
+Online play: the public PeerJS service introduces two devices to each other (peerjs.com), and public STUN and TURN servers from Google and PeerJS help them connect. After that the devices usually exchange game data directly and encrypted. Optional accounts: the username and the player's progress, encrypted on the device, are stored on public servers that use the open Nostr protocol. The name, level and equipment of a player's ASHEN MERIDIAN hero are stored there openly, to find the strongest player.
 There is no server of our own, no analytics, no ads, no payment service and no AI service.
-The only text other people can see is a player name of up to 20 letters, shown to those in the same online game. Offensive names are filtered. There is no chat, no voice, and no way to share pictures or other content.
+The only text other people can see is a player name of up to 20 letters, shown to those in the same online game, to players in the Lamphouse and, for the strongest player, on the statue there. Offensive names are filtered, and every player can be hidden, blocked and reported. There is no chat, no voice, and no way to share pictures or other content.
 
 5. REGIONS
 The app works the same everywhere and is offered in the United States only. It is in English.
 
 6. INDUSTRY AND THIRD-PARTY MATERIAL
-It is a game and not part of a regulated industry. The names, stories, characters, levels, art, music and code of both games belong to Alier Vega-Morales. Parts by others are used under open licences that allow it: three.js, three-mesh-bvh and PeerJS (MIT), the fonts Saira, Figtree and IM FELL (SIL Open Font License), a small font by Adafruit (BSD) and one public domain photograph (CC0). Their licences are in the app under About.
+Not a regulated industry. The names, stories, characters, levels, art, music and code of both games belong to Alier Vega-Morales. Parts by others are used under open licences that allow it: three.js, three-mesh-bvh and PeerJS (MIT), three fonts (SIL Open Font License), a small font (BSD) and one photograph (CC0). Licences: About in the app.
 
 7. IN-APP PURCHASE
-There is nothing to buy. "Glass" and "medals" in ASHEN MERIDIAN are earned only by playing and cannot be bought with real money.
+There is nothing to buy. "Glass" and "medals" are earned only by playing.

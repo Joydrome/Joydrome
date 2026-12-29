@@ -17,6 +17,18 @@ if S.get('check'): # only looks: does the key work, is it the new one, may it si
     for r in (q or {}).get('data', []): print('submission', r['id'], json.dumps(r['attributes']))
     for r in (q or {}).get('included', []): print('  item', json.dumps(r['attributes']))
     raise SystemExit(0)
+# Takes back a version that still waits, so a newer one can take its place. Only when the newer build is there.
+if S.get('recall'):
+    for _ in range(16):
+        L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&limit=5")['data'] if b['attributes']['processingState'] == 'VALID']
+        if L: break
+        time.sleep(30)
+    if not L: raise SystemExit('the build of ' + S['version'] + ' is not ready; nothing was taken back')
+    for o in api('GET', f'/v1/reviewSubmissions?filter[app]={APP}&filter[platform]=IOS&filter[state]=WAITING_FOR_REVIEW')['data']: r = api('PATCH', f"/v1/reviewSubmissions/{o['id']}", {'data': {'type': 'reviewSubmissions', 'id': o['id'], 'attributes': {'canceled': True}}}); print('taken back' if r else 'NOT taken back')
+    for _ in range(20):
+        time.sleep(6); q = api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS')['data'][0]['attributes'].get('appStoreState')
+        if q in ('PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED'): break
+    print('now', q)
 v = api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS')['data'][0]; print('version', v['attributes']['versionString'], v['attributes'].get('appStoreState'))
 if v['attributes']['versionString'] != S['version']: patch('appStoreVersions', v['id'], {'versionString': S['version']}, 'version ' + S['version'])
 for i in api('GET', f'/v1/apps/{APP}/appInfos')['data']:
@@ -31,6 +43,7 @@ if have != 200: # Apple wants every country named, with yes or no
     if r: q = api('GET', f"/v2/appAvailabilities/{r['data']['id']}/territoryAvailabilities?limit=200&include=territory"); print('now on:', [t['relationships']['territory']['data']['id'] for t in q['data'] if t['attributes']['available']])
 if 'rights' in S: patch('apps', APP, {'contentRightsDeclaration': S['rights']}, 'content rights ' + S['rights'])
 loc = api('GET', f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data'][0]
+print('text on the page:', json.dumps({k: x for k, x in loc['attributes'].items() if k in ('description', 'keywords', 'promotionalText', 'whatsNew', 'supportUrl')}, indent=1))
 sets = {s['attributes']['screenshotDisplayType']: s['id'] for s in api('GET', f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets")['data']}
 for kind, typ in (('iphone', 'APP_IPHONE_67'), ('ipad', 'APP_IPAD_PRO_3GEN_129')):
     files = sorted(glob.glob(f'shots/{kind}-*.jpg'));
