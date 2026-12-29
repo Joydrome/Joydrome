@@ -10,7 +10,8 @@ const disk = {
 let GAMES = [], now = null, wasPad = false; const sheets = [];
 function toast(t) { const e = $("#toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("on"), 4200); }
 const chime = () => {}, guard = (f) => async (...a) => { try { return await f(...a); } catch (e) { toast(e.message); } };
-const edges = () => { const s = getComputedStyle($("#edges")), [t, r, b, l] = ["Top", "Right", "Bottom", "Left"].map((k) => parseFloat(s["padding" + k]) || 0), wide = innerWidth > innerHeight; return wide && t > 30 && l < 1 && r < 1 ? [0, t, Math.min(b, 21), t] : !wide && t < 1 && Math.max(l, r) > 30 ? [Math.max(l, r), 0, Math.max(b, 21), 0] : [t, r, b, l]; }; // also right after the phone was turned
+const edges = () => { if (turn.on) return turn.edges(); const [t, r, b, l] = turn.raw(), wide = innerWidth > innerHeight; return wide && t > 30 && l < 1 && r < 1 ? [0, t, Math.min(b, 21), t] : !wide && t < 1 && Math.max(l, r) > 30 ? [Math.max(l, r), 0, Math.max(b, 21), 0] : [t, r, b, l]; }; // also right after the phone was turned
+const wide = () => { if (turn.set(!!now)) dispatchEvent(new Event("resize")); }; addEventListener("resize", () => wide()); setInterval(() => wide(), 300); // games are always wide (turn.js)
 const rude = /f+u+c+k|sh[i1]t|n[i1]gg|c+u+n+t|b[i1]tch|wh[o0]re|f[a4]gg|r[e3]tard|p[o0]rn|n[a4]z[i1]|h[i1]tler|r[a4]pe|d[i1]ck|p[e3]n[i1]s|p[u]ssy|s[e3]x/i, okName = (n) => (rude.test(n.replace(/[^a-z0-9]/gi, "")) ? "Player" : n);
 
 /* ---------- sheets ---------- */
@@ -48,9 +49,9 @@ function menu() { // from the small button on the screen, or Select and Start to
 }
 function quit() { if (!now) return; const n = now; now = null; try { if (n.game && n.game.flush) n.game.flush(); } catch (e) { console.warn(e); } if (n.mp) n.mp.close(); else if (n.room) n.room.close(); if (n.game && n.game.close) n.game.close(); $("#game").hidden = true; $("#game").src = "about:blank"; window.WebHost = null; document.body.classList.remove("playing"); while (sheets.length) sheets.at(-1).close(true); $("#home").hidden = false; home(); if (wasPad) focusFirst(); }
 async function play(g, how) {
-  if (now) return; const me = now = { g, room: null, mp: null, game: null }; $("#home").hidden = true; document.body.classList.add("playing");
+  if (now) return; const me = now = { g, room: null, mp: null, game: null }; $("#home").hidden = true; document.body.classList.add("playing"); wide();
   window.WebHost = {
-    safe: edges, held: () => gp().length > 0, names: () => [A.name], pads: () => (sheets.length ? [] : gp()), start: () => (g.online === "web" ? how : null), mouse() {}, load: (n) => disk.get(g.slug + "-" + n), save: (n, s) => disk.set(g.slug + "-" + n, s),
+    hand: true, safe: edges, held: () => gp().length > 0, names: () => [A.name], pads: () => (sheets.length ? [] : gp()), start: () => (g.online === "web" ? how : null), mouse() {}, load: (n) => disk.get(g.slug + "-" + n), save: (n, s) => disk.set(g.slug + "-" + n, s),
     room: (on) => new Room(g.slug, on), joined: (r) => { me.room = r; if (r && how && how.make && r.host) { how = null; share(r.code); } }, toast, progress() {}, status() {}, failed: (t) => { if (now === me) { quit(); toast(t); } }, quit: () => { if (now === me) quit(); }, menu,
     ready: guard(async (game) => { if (now !== me) return; me.game = game; hold(); if (g.online === "lockstep" && how) await enter(me, how); }),
   };
@@ -70,7 +71,7 @@ async function enter(me, how) {
 const gp = () => [...navigator.getGamepads()].filter((g) => g && g.connected && g.buttons.length > 9);
 const field = () => (sheets.length ? sheets.at(-1).el : now ? null : $("#home")), able = () => { const f = field(); return f ? [...f.querySelectorAll("button:not([disabled]),input")].filter((b) => b.offsetParent) : []; };
 function focusFirst() { const l = able(); const g = l.find((b) => b.classList.contains("go")) || l[0]; if (g) g.focus({ preventScroll: true }); }
-function move(dx, dy) { const l = able(), a = document.activeElement; if (!l.includes(a)) return focusFirst(); const r = a.getBoundingClientRect(), X = r.x + r.width / 2, Y = r.y + r.height / 2; let best = null, bd = 1e9; for (const b of l) { if (b === a) continue; const q = b.getBoundingClientRect(), x = q.x + q.width / 2 - X, y = q.y + q.height / 2 - Y, f = x * dx + y * dy, s = Math.abs(x * dy) + Math.abs(y * dx); if (f < 6) continue; const d = f + s * 2.2; if (d < bd) { bd = d; best = b; } } if (best) { best.focus({ preventScroll: true }); best.scrollIntoView({ block: "nearest" }); } }
+function move(dx, dy) { const l = able(), a = document.activeElement; if (!l.includes(a)) return focusFirst(); const r = turn.box(a), X = r.x + r.width / 2, Y = r.y + r.height / 2; let best = null, bd = 1e9; for (const b of l) { if (b === a) continue; const q = turn.box(b), x = q.x + q.width / 2 - X, y = q.y + q.height / 2 - Y, f = x * dx + y * dy, s = Math.abs(x * dy) + Math.abs(y * dx); if (f < 6) continue; const d = f + s * 2.2; if (d < bd) { bd = d; best = b; } } if (best) { best.focus({ preventScroll: true }); best.scrollIntoView({ block: "nearest" }); } }
 let was = 0, again = 0; const heard = new Set();
 function pads(t) {
   requestAnimationFrame(pads); let b = 0; const l = gp(); for (const g of l) { const p = (i) => g.buttons[i] && g.buttons[i].pressed; if (p(0)) b |= 1; if (p(1)) b |= 2; if (p(12) || g.axes[1] < -0.6) b |= 4; if (p(13) || g.axes[1] > 0.6) b |= 8; if (p(14) || g.axes[0] < -0.6) b |= 16; if (p(15) || g.axes[0] > 0.6) b |= 32; if (p(8) && p(9)) b |= 64; }

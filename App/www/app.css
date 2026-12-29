@@ -26,5 +26,4 @@ button.go{background:var(--lamp);color:#1a1208}button:active{transform:scale(.97
 dl{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;margin:12px 0}dt{font-weight:700}dd{margin:0;color:var(--dim)}.legal{white-space:pre-wrap;font-size:13px;user-select:text;-webkit-user-select:text}
 #toast{position:fixed;z-index:40;left:50%;bottom:calc(20px + var(--b));transform:translateX(-50%);max-width:min(520px,88vw);padding:10px 16px;border-radius:10px;background:#f1ece2;color:#17171b;font-weight:600;opacity:0;transition:opacity .15s;pointer-events:none;text-align:center}#toast.on{opacity:1}
 body.playing #toast{bottom:auto;top:calc(14px + var(--t))}
-#edges{position:fixed;visibility:hidden;padding:var(--t) var(--r) var(--b) var(--l)}
 @media (prefers-reduced-motion:no-preference){.sheet{animation:in .12s}@keyframes in{from{opacity:0}}}

@@ -49,6 +49,7 @@ final class Player: UIViewController, WKNavigationDelegate, WKUIDelegate {
     private var web: WKWebView!
 
     override var prefersHomeIndicatorAutoHidden: Bool { true }
+    override var supportedInterfaceOrientations: UIInterfaceOrientationMask { .landscape } // games are always wide; where iPadOS does not listen, web/turn.js lays the page on its side
     override var preferredScreenEdgesDeferringSystemGestures: UIRectEdge { .all }
 
     override func viewDidLoad() {
