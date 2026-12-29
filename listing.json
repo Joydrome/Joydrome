@@ -12,5 +12,6 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false
+ "submit": false,
+ "check": true
 }
