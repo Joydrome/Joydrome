@@ -1,5 +1,5 @@
 {
- "version": "5.18.0.2",
+ "version": "5.18.0.3",
  "notes": "",
  "files": [
   {
@@ -609,28 +609,46 @@
    "packed": 1985
   },
   {
+   "path": "source/appstore/account.js",
+   "sha256": "ed5f2ebb0b8e6b26a0bc512941442fea14153421d98e5d4e3e5c6597651bb27c",
+   "size": 10931,
+   "packed": 4182
+  },
+  {
+   "path": "source/appstore/account_head.js",
+   "sha256": "4f286b154f5b3fe24e2f59816decc99491a3994847bdfa1a24190e2cedea201b",
+   "size": 497,
+   "packed": 356
+  },
+  {
+   "path": "source/appstore/account_tail.js",
+   "sha256": "7397c5b9f98c505df827d085eff1c424480330e33ce64a5cc4b5caf5ef5fed80",
+   "size": 653,
+   "packed": 365
+  },
+  {
    "path": "source/appstore/app.css",
-   "sha256": "0a3d8af1d5a2a1e3efb7a2ab1b10f15396b8e517e59ae5612ddef94d2b71e827",
-   "size": 4337,
-   "packed": 1671
+   "sha256": "48db8eba0dccea4a64c5c9d26d0cb58ae02aa602137c6f0409cf5648ffcd9bef",
+   "size": 5002,
+   "packed": 1828
   },
   {
    "path": "source/appstore/app.js",
-   "sha256": "f074205f1d0048ac41a5b4d9c0e30abec99a991a7314aa687c5b91f200055713",
-   "size": 13128,
-   "packed": 4964
+   "sha256": "5008f520c8a58f142b1f44c5715906dde4e199facb76d59646db0dbe16be68f7",
+   "size": 13428,
+   "packed": 5082
   },
   {
    "path": "source/appstore/build.sh",
-   "sha256": "1b54b9ebbb7d4b1350e7ac42547dcafd911bb3496df725dc84d0095829a818fe",
-   "size": 3571,
-   "packed": 1847
+   "sha256": "b18a7ed1a1bdaee78962a18e491564b02360d8dfaa84c6b6d25b579c5d4e1dc8",
+   "size": 3726,
+   "packed": 1896
   },
   {
    "path": "source/appstore/index.html",
-   "sha256": "185c35ec3570e50d124900d4356ef196b8355010654dfb60a44c7f706a21d8ea",
-   "size": 818,
-   "packed": 452
+   "sha256": "ab8047addd2fa35682580590b8e0ab44d53fd6dfe6571f080f42b047fd32854f",
+   "size": 961,
+   "packed": 474
   },
   {
    "path": "source/appstore/licences.txt",
@@ -1516,7 +1534,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "ae15001851653060641696418314bb0808e8b4480b44aa0d43cc39e2b7e65ce0",
+   "sha256": "829af8afa912c65f2a8732694a5f274ba7674ebe5178df73a9486f03dcffe048",
    "size": 30325,
    "packed": 9262
   },
@@ -1768,9 +1786,9 @@
   },
   {
    "path": "source/originals/games/palewick/game.exe",
-   "sha256": "a83fa4587dd4ba5609a6eb7e61204c5d283d80e4a59a87411f6363b43e28dbe7",
+   "sha256": "40b212f413a34dc3f4c85d3b4727c4c4b0c8ccde472cfde810b123d901821e34",
    "size": 411648,
-   "packed": 213687
+   "packed": 213823
   },
   {
    "path": "source/originals/palewick/art.py",
@@ -1846,9 +1864,9 @@
   },
   {
    "path": "source/originals/palewick/main.c",
-   "sha256": "e0280bbd58cbf1466847b5ad0f813361aa667dc228983b266c8bbc89291d797b",
-   "size": 39568,
-   "packed": 13617
+   "sha256": "af704528b964883f14546c208916e9d5658d842c3a918551af2b342192b0a36b",
+   "size": 39638,
+   "packed": 13661
   },
   {
    "path": "source/originals/palewick/perks.h",
@@ -2680,15 +2698,15 @@
   },
   {
    "path": "source/webapp/app-privacy.html",
-   "sha256": "bb5ee2d321d7b253544e0f88f65a99cec2a02275a35fb1efb9a49763c2712860",
-   "size": 2021,
-   "packed": 1132
+   "sha256": "8917d9a9a751e4c9d76d61e682eaf537a0815188a8636fba11ff37d8094a9b11",
+   "size": 2956,
+   "packed": 1478
   },
   {
    "path": "source/webapp/app-support.html",
-   "sha256": "12fc708ff4c0bf1ad50c890c662c11d6e48d03b13f906586267c91098fcd96ad",
-   "size": 1722,
-   "packed": 954
+   "sha256": "e5ea646162bb5cdc2e379ad7ae434752029cd5e68b875280ca036b3b1582cd4f",
+   "size": 2315,
+   "packed": 1186
   },
   {
    "path": "source/webapp/boot.js",
@@ -2782,9 +2800,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "6b152dc6599c595230468ff333da6527fb336c5b942abef360c964d7e892fce9",
+   "sha256": "41c11d9a5fd9dcc5be41708f1bcb373c8b6c52356ed4daeb871e38e1f7560073",
    "size": 41207296,
-   "packed": 31869636
+   "packed": 31869743
   }
  ]
 }
