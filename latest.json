@@ -1,6 +1,6 @@
 {
- "version": "5.17.0",
- "notes": "- ASHEN MERIDIAN: Gear, Look and Paint show you on a plain backdrop. Drag to turn yourself around: only you turn, not the world, and nobody else sees it.\n- ASHEN MERIDIAN: the quartermaster sells weapons and armour in a shop of his own. What he has follows how strong you are, so weak pieces catch up.\n- ASHEN MERIDIAN: painting takes two touches. Pick a paint, then touch what it should go on. If you have no can, it buys one.\n- ASHEN MERIDIAN: menus are sorted into Missions, Character, Shops, Players and Game, each with its own pages.\n",
+ "version": "5.18.0",
+ "notes": "- Play and use all of Joydrome with a keyboard, on Windows and on a Mac: every menu, every console and every Original.\n- Settings has a page called Keyboard and mouse. Change every key, give each console keys of its own, and let the mouse move the right stick.\n- ASHEN MERIDIAN: change every key and mouse button in its menu, under Game.\n- Games are always wide on phones and tablets, however you hold them and even with rotation locked. A phone used as a controller is wide too.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -610,27 +610,27 @@
   },
   {
    "path": "source/appstore/app.css",
-   "sha256": "42bf8389f8e22f9afa15e70077b7b037602688db7959f61b420d26cdf20c34a0",
-   "size": 4422,
-   "packed": 1698
+   "sha256": "0a3d8af1d5a2a1e3efb7a2ab1b10f15396b8e517e59ae5612ddef94d2b71e827",
+   "size": 4337,
+   "packed": 1671
   },
   {
    "path": "source/appstore/app.js",
-   "sha256": "4419523fcf86c8e1569980806b4b2f0a0037a48d862496aeee7d46194d16353a",
-   "size": 13017,
-   "packed": 4943
+   "sha256": "f074205f1d0048ac41a5b4d9c0e30abec99a991a7314aa687c5b91f200055713",
+   "size": 13128,
+   "packed": 4964
   },
   {
    "path": "source/appstore/build.sh",
-   "sha256": "7982cbaa857b2e3ace637925961d735b2e2112d6771a37f55dbc72e69d64e582",
-   "size": 3559,
-   "packed": 1842
+   "sha256": "1b54b9ebbb7d4b1350e7ac42547dcafd911bb3496df725dc84d0095829a818fe",
+   "size": 3571,
+   "packed": 1847
   },
   {
    "path": "source/appstore/index.html",
-   "sha256": "2b651021f900eeba5c1dcb58992d62d9ab364da865feb6768b94ad6f535084dc",
-   "size": 809,
-   "packed": 453
+   "sha256": "185c35ec3570e50d124900d4356ef196b8355010654dfb60a44c7f706a21d8ea",
+   "size": 818,
+   "packed": 452
   },
   {
    "path": "source/appstore/licences.txt",
@@ -1480,9 +1480,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "eb0d7e518b9bdb814adb0f603d89f9a228f88498b0672d338b27b850bc0e935c",
+   "sha256": "ab3db421d42f2f78067f569e707c1f57a8524665a27666b85b1aad340f6ac08a",
    "size": 39157,
-   "packed": 37679
+   "packed": 37680
   },
   {
    "path": "source/import.go",
@@ -1516,7 +1516,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "33ca2413228e17391dbe633a6d49e49a01545d682e9d14e64d9ef1117691720a",
+   "sha256": "5c3fe48a4806942c910f5b1064601d18d294aec853dfef16b4d9942e03120628",
    "size": 30323,
    "packed": 9260
   },
@@ -1570,9 +1570,9 @@
   },
   {
    "path": "source/originals/ashen/src/arrange.gen.js",
-   "sha256": "288452318ff58253f338e52a711a5aed92c2775130b9652c6e15867568afe8c4",
-   "size": 7526,
-   "packed": 3034
+   "sha256": "246342fcbb9165231fe448279f3c84de3234c4287100ddb54a885f217bde7f7d",
+   "size": 7616,
+   "packed": 3107
   },
   {
    "path": "source/originals/ashen/src/art.js",
@@ -1636,9 +1636,15 @@
   },
   {
    "path": "source/originals/ashen/src/hud.js",
-   "sha256": "37dde76db127f6050d9a2479173edccfcc72aed0fe828864e581e5dac6882cc9",
-   "size": 26181,
-   "packed": 9245
+   "sha256": "90733bdecd84cfada96a16ee01f95f6e6cceeade031af9bd9b5877e4894d7e09",
+   "size": 26235,
+   "packed": 9263
+  },
+  {
+   "path": "source/originals/ashen/src/keys.js",
+   "sha256": "7cf5fe61f223100c1db6bd577ca5efe2dd2b28045893c8d0950de0f78563c70a",
+   "size": 3463,
+   "packed": 1675
   },
   {
    "path": "source/originals/ashen/src/kit.js",
@@ -1648,9 +1654,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "2cd14cb3e18e215a3b89099b2558e1b377f3e0e34feb78e5d5b56742de7029cc",
-   "size": 42265,
-   "packed": 15609
+   "sha256": "9743e5449b6bde8a50560ea151ccc575dd8a6a68f16657d9d3b3dfc1671beffd",
+   "size": 43492,
+   "packed": 16020
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1696,9 +1702,9 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "5a999c51eedc3d17e6ddbd03ce7c48963a5726813cbc62e647c43aefb5c2da9f",
-   "size": 23650,
-   "packed": 6291
+   "sha256": "7d569ae62f9ed1b1bb599a06ae471b75998078e20e1fb62bf361523032ee8e23",
+   "size": 24226,
+   "packed": 6393
   },
   {
    "path": "source/originals/ashen/src/touch.js",
@@ -1708,9 +1714,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "98228dd55767525068ba4405e5c4ba49a0b0cf4a5fd8c94b039cc413078565c9",
-   "size": 40225,
-   "packed": 13273
+   "sha256": "f9a04de9b08146f9d49afaace379659dbe7481aa8015103f30e868ec88173415",
+   "size": 42229,
+   "packed": 13890
   },
   {
    "path": "source/originals/ashen/src/view.js",
@@ -1732,9 +1738,9 @@
   },
   {
    "path": "source/originals/games/ashen/about.json",
-   "sha256": "12b1f25b4cf7e8bcea3fa47c079b077e569f63ff7d22afb1d885c2ad9f80b80e",
-   "size": 2546,
-   "packed": 1217
+   "sha256": "f2e95945df0dbc6e73ff190ebb3e8ea758dfa66ae523a5466322678ad52b6e2d",
+   "size": 2583,
+   "packed": 1232
   },
   {
    "path": "source/originals/games/ashen/cover.jpg",
@@ -2032,21 +2038,21 @@
   },
   {
    "path": "source/web/app.css",
-   "sha256": "e84c379f1e8e02e1f59c76eb72447c225efdef3b86653cbe623441acfab81c56",
-   "size": 17598,
-   "packed": 4614
+   "sha256": "eb728cfc4ad4639cfa7e78fa85f0eca175bdc80df9e2a25882e3985968eded76",
+   "size": 18730,
+   "packed": 4830
   },
   {
    "path": "source/web/app.js",
-   "sha256": "1773a865df3e0c5c400b3ac72442aaf758718da1ccef61092fc5e959efe8786f",
-   "size": 130040,
-   "packed": 43761
+   "sha256": "aa24e43fab6ca9ceeefb31cf73e8e5d7b9121f3d4f0dd7e402baf55faa560a06",
+   "size": 130228,
+   "packed": 43702
   },
   {
    "path": "source/web/arrange.js",
-   "sha256": "3792ea3facab49e31ac8fdfba5c19e245d6b70def9b1d0c090462033478ca67b",
-   "size": 7506,
-   "packed": 3022
+   "sha256": "3e60d5e57b0fd9410a16e029b53076138585af68d2a70ef59c7dab32c7f7ddcb",
+   "size": 7596,
+   "packed": 3096
   },
   {
    "path": "source/web/chat.js",
@@ -2176,9 +2182,9 @@
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "81763c71c19bbb76a476d93d2b86c509a9940085c9055c99ce9a99604ed46b0b",
-   "size": 13797,
-   "packed": 5166
+   "sha256": "325fee0e93ecd65c8b07699e77d9e5b9980c9dcd6bbfd3a6dbca2c81ed2d1008",
+   "size": 14058,
+   "packed": 5267
   },
   {
    "path": "source/web/crew.js",
@@ -2278,9 +2284,9 @@
   },
   {
    "path": "source/web/ejs/src/emulator.js",
-   "sha256": "24ebac4baf739892046b82c3bdf01d5b6795b801b77d289e43a4c7d59f9666be",
-   "size": 341775,
-   "packed": 64875
+   "sha256": "4621e102ba7a28f7a3504c61749552f70995068c049c2bd44fced916d1bc887f",
+   "size": 341731,
+   "packed": 64852
   },
   {
    "path": "source/web/ejs/src/gamepad.js",
@@ -2392,27 +2398,27 @@
   },
   {
    "path": "source/web/frames.js",
-   "sha256": "e733f0658dc444f997a58bc4ccfbdb64c99bbad3a6792a75bce39a2ddc953381",
-   "size": 13386,
-   "packed": 4085
+   "sha256": "1ded5ad434d06e4cfdf73872afd1bcbdd5479233ee799b9049ca6b64e4e76737",
+   "size": 13381,
+   "packed": 4087
   },
   {
    "path": "source/web/friends.js",
-   "sha256": "723abe5a578c3cccedd6160adebad3ce34de33074e95b9402ad30d7f44c26f5d",
-   "size": 37733,
-   "packed": 12270
+   "sha256": "eb4e4044fb8b2f117f67661d9b69546280be126e77a4f6597f9b20097be7d5c8",
+   "size": 37755,
+   "packed": 12282
   },
   {
    "path": "source/web/glass.css",
-   "sha256": "1583b3f7a78d6d288421b7e00e16b683fb3f46b1c7d6d48d85ce0249cf262f56",
-   "size": 5727,
-   "packed": 1944
+   "sha256": "c0a2a1014877e79f3fb0bf5b3cc62ccac98af7ba834f09e13ccf5088a4427382",
+   "size": 6053,
+   "packed": 2046
   },
   {
    "path": "source/web/glass.js",
-   "sha256": "70f71a08bec91b69acafc1405b8c42b930d2cf7f19af1c23ec9e47965baaaabf",
-   "size": 27414,
-   "packed": 10170
+   "sha256": "5c2cf88350999cb00514d671305ea35b8122b2fd1303b49fe7373ea60be940ca",
+   "size": 27682,
+   "packed": 10283
   },
   {
    "path": "source/web/icon.svg",
@@ -2464,9 +2470,15 @@
   },
   {
    "path": "source/web/index.html",
-   "sha256": "b83b782a8b83bd1352840105586489e56d4be320c7794cfaaa3c329056503dab",
-   "size": 3293,
-   "packed": 955
+   "sha256": "7b25db705ef014dbf9ea20fe4a0c8ef9614c39934d820ef6e78faa174a733c7a",
+   "size": 3357,
+   "packed": 963
+  },
+  {
+   "path": "source/web/keys.js",
+   "sha256": "b6e2b5742f85065a11a7686dc108997ada005720161e51c450dd04c66f0099bb",
+   "size": 17835,
+   "packed": 6815
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2506,15 +2518,15 @@
   },
   {
    "path": "source/web/looks.js",
-   "sha256": "52e3426ba467bbebc1fe3814880c7801c20baaa4a8810823cb97f1b7aece173d",
-   "size": 15528,
-   "packed": 5445
+   "sha256": "25009efea2f268961462a2dc6a566d1c30a882905b43f3bce6b3601c18a9ef0b",
+   "size": 15523,
+   "packed": 5443
   },
   {
    "path": "source/web/moments.js",
-   "sha256": "75c02c41e252acc5ae7a89c79db49428f9f31aefb1521aec65917b2a45176642",
-   "size": 16598,
-   "packed": 6232
+   "sha256": "481950627d4b66e8adb893710af71d1f9554d2b15f8b11aea1a44421e8f4888b",
+   "size": 16269,
+   "packed": 6072
   },
   {
    "path": "source/web/music.js",
@@ -2524,9 +2536,9 @@
   },
   {
    "path": "source/web/native.js",
-   "sha256": "1db7ba228f9a4704ec531eab129f607210461815ee499af054bb9989ad99e19c",
-   "size": 32826,
-   "packed": 12263
+   "sha256": "1c80648866f7e848e2e7aa897617af65383f1c9be14b7f241a9cbc1a0f29d2d1",
+   "size": 32821,
+   "packed": 12264
   },
   {
    "path": "source/web/net.js",
@@ -2536,9 +2548,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "e9db7210db25dfb66bafb6cc840562b30be6e74283282c365035bd85a97b8e00",
-   "size": 27665,
-   "packed": 9588
+   "sha256": "1a5ccf764e1ca0e11fbab2cee8a7526b4584ff3ed113722e1058998634ec0384",
+   "size": 28449,
+   "packed": 9847
   },
   {
    "path": "source/web/notes.js",
@@ -2554,9 +2566,9 @@
   },
   {
    "path": "source/web/pad.html",
-   "sha256": "283d9cd96cdff319199c8269da5165ba4ecaaf8781c0388b0686d144c142970c",
-   "size": 11112,
-   "packed": 4468
+   "sha256": "d57749fa5a7d6fc918a3710f2b79b09b83c18d15b9d20fd9b84aa0342b3c75e8",
+   "size": 11277,
+   "packed": 4539
   },
   {
    "path": "source/web/party.js",
@@ -2596,9 +2608,9 @@
   },
   {
    "path": "source/web/quality.js",
-   "sha256": "bfef896002c33631222608e0336bbdfefc33fc684f230afea8e277b7ff01db15",
-   "size": 16650,
-   "packed": 6531
+   "sha256": "63f30077d80804cf0e50d5f6435469b9df9d032b437d47295d20799979df5f4a",
+   "size": 16686,
+   "packed": 6553
   },
   {
    "path": "source/web/scene.js",
@@ -2644,15 +2656,21 @@
   },
   {
    "path": "source/web/split.js",
-   "sha256": "d69c7896deb57fea7f654bb663b1b3d7612db2d4eb853d2eff22473909e27dae",
-   "size": 7103,
-   "packed": 2689
+   "sha256": "b3b26df9dc3ac926efae76b7fd01d2ee3cf0076abf5e78d9ae845fd1b281568d",
+   "size": 7107,
+   "packed": 2685
   },
   {
    "path": "source/web/together.js",
-   "sha256": "b2f381eb13b5e365d86940f001f7d35877e507749b13e8adfba314b17abb5ed9",
-   "size": 27292,
-   "packed": 9455
+   "sha256": "3922e02c27192f1c9665fb67e470cd94f422d015696b03c1082d6f1564a6b663",
+   "size": 27299,
+   "packed": 9462
+  },
+  {
+   "path": "source/web/turn.js",
+   "sha256": "ef7319455b81c96677ec75a26715f100f24eec21cbc0c9a0fcf186e22eda5ea9",
+   "size": 3092,
+   "packed": 1357
   },
   {
    "path": "source/web_other.go",
@@ -2674,9 +2692,9 @@
   },
   {
    "path": "source/webapp/boot.js",
-   "sha256": "15e93a174b8fc10bed03f1aa9c0a78201c3ccfbd8a9912eb2a00c637a22b8b09",
-   "size": 7777,
-   "packed": 3138
+   "sha256": "1e9258ccb084bc389ab8a570f7606ecfe63e3ec5d5d61e1e0a1b95f716b17f33",
+   "size": 7955,
+   "packed": 3195
   },
   {
    "path": "source/webapp/build.sh",
@@ -2758,15 +2776,15 @@
   },
   {
    "path": "README.txt",
-   "sha256": "1aee8af89ce107842032f15e1df638c3b6d8a368ef3420a49bc285f3df63e8b4",
-   "size": 12461,
-   "packed": 5110
+   "sha256": "06079d8d40c5b2c03e70bca3f7b30ac720dcbc7af2835ddfa696a18b1f21a220",
+   "size": 12524,
+   "packed": 5130
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "3b6dd4d7925442a2542378b54562019c53b3f2f019d49e79bb0e00c2b21220c7",
-   "size": 41177088,
-   "packed": 31859030
+   "sha256": "23e93795164aecc05d2a73538d0164474c4f8bbc2c5c474ee62315dfa893a7cb",
+   "size": 41206272,
+   "packed": 31864940
   }
  ]
 }
