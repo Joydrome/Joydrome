@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="description" content="Joydrome in your browser: play the games you own on your phone, tablet or Mac, with a controller or on the screen.">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Joydrome"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#101016">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
+<title>Joydrome</title>
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="skins.css">
+<link rel="stylesheet" href="glass.css">
+</head>
+<body class="no-mouse">
+<div id="back"><canvas id="scene"></canvas><div id="wall" class="wall"></div><canvas id="fx" class="fx"></canvas></div>
+<div id="browse">
+  <header>
+    <h1><img id="logo" src="icon-192.png" alt="">Joydrome</h1>
+    <button id="where" class="quiet" tabindex="-1"></button>
+    <button id="newChip" class="chip up" tabindex="-1" hidden></button>
+    <button id="crewChip" class="chip" tabindex="-1" hidden></button>
+    <button id="bell" class="chip" tabindex="-1" aria-label="Notifications" hidden></button>
+    <button id="meChip" class="quiet" tabindex="-1"></button>
+    <button id="padChip" class="chip" tabindex="-1"></button>
+    <time id="clock"></time>
+  </header>
+
+  <main id="viewport"><div id="screen"></div></main>
+  <footer id="legend"></footer>
+</div>
+
+<div id="stage" hidden>
+  <div id="stageWall" class="wall"></div>
+  <canvas id="stageFx" class="fx"></canvas>
+  <canvas id="glow" hidden></canvas>
+  <div id="native" hidden></div>
+  <div id="frame"><iframe id="player" title="Game" allow="autoplay; fullscreen; gamepad; cross-origin-isolated"></iframe></div>
+  <div id="bezel" hidden></div>
+  <video id="remote" autoplay playsinline hidden></video>
+  <p id="remoteNote" hidden></p>
+  <div id="loading"><div class="spin"><i></i><i></i><i></i></div><p id="loadTitle"></p><div class="bar"><i id="loadBar"></i></div><p id="loadText"></p></div>
+</div>
+
+<div id="hud"></div>
+<div id="stats" hidden></div>
+<div id="show" hidden></div>
+
+<div id="drop" hidden><p>Drop to add to Joydrome</p></div>
+<div id="layers"></div>
+<div id="nomouse" hidden></div>
+<footer id="hint" hidden></footer>
+<canvas id="pop" hidden></canvas>
+<div id="splash" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="boot"><img src="icon-192.png" alt=""><i></i><p id="bootNote" role="status">Starting</p></div>
+<script>window.JOY_SCRIPTS = ["lib/peerjs.min.js", "lib/keys.min.js", "lib/mp4-muxer.js", "lib/qrcode.js", "turn.js", "app.js", "net.js", "native.js", "quality.js", "controls.js", "keys.js", "files.js", "scene.js", "looks.js", "progress.js", "friends.js", "together.js", "online.js", "account.js", "players.js", "split.js", "news.js", "shelf.js", "frames.js", "clips.js", "moments.js", "music.js", "chat.js", "faces.js", "notes.js", "crew.js", "accounts.js", "phone.js", "dares.js", "party.js", "arrange.js", "glass.js"];</script>
+<script src="boot.js"></script>
+</body>
+</html>

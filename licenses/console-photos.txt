@@ -1,0 +1,21 @@
+PHOTOGRAPHS OF THE CONSOLES (source/web/consoles)
+
+By Evan Amos, https://commons.wikimedia.org/wiki/User:Evan-Amos. Backgrounds were
+removed and the pictures made smaller.
+
+Public domain:
+  a26  Atari-2600-Wood-4Sw-Set      gb   Game-Boy-FL
+  gba  Nintendo-Game-Boy-Advance-Purple-FL   gbc  Game-Boy-Color-Purple
+  gg   Game-Gear-Handheld           n3ds Nintendo-3DS-AquaOpen
+  nds  Nintendo-DS-Fat-Blue         nes  NES-Console-Set
+  ps1  PSX-Console-wController      ps2  PS2-Fat-Console-Set
+  ps3  Sony-PlayStation-3-CECHA01-wController-L
+  psp  Psp-1000                     sms  Sega-Master-System-Set
+  snes SNES-Mod1-Console-Set        vita PlayStation-Vita-1101-FL
+  x360 Xbox-360-Elite-Console-Set   xbox Xbox-Console-Set
+CC BY-SA 3.0 (this picture stays under it): a78  Atari-7800-Console-Set
+CC BY 4.0: gen  Sega-Genesis-Mk2-6button, with changes by ReneeWrites
+
+Many of the cut-outs come from https://github.com/RcadeStation/rcadestation
+The consoles and their names belong to their makers. Joydrome is not connected
+with any of them; the pictures only show which console is which.

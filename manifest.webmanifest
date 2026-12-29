@@ -1,0 +1,9 @@
+{
+  "name": "Joydrome", "short_name": "Joydrome", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "any",
+  "description": "Every console you grew up with, and games made for Joydrome, in one place.",
+  "background_color": "#101016", "theme_color": "#101016", "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

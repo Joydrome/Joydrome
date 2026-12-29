@@ -1,0 +1,52 @@
+JOYDROME ORIGINALS - LICENCE
+
+Copyright (c) 2026 Alier Vega-Morales (https://github.com/Joydrome). All rights reserved.
+
+This covers every game made for Joydrome, found under source/originals and
+built into the program: PALEWICK, ASHEN MERIDIAN and GRAVE TENANT. Their names, stories, characters,
+levels, artwork, covers, music, sounds and program code belong to
+Alier Vega-Morales, the owner of Joydrome.
+
+You may
+ - play these games, alone or with others, for free
+ - share Joydrome, with the games inside it, as it is
+ - show them in videos, streams and reviews
+
+Without written permission from Alier Vega-Morales you may not
+ - sell them, or charge for access to them
+ - publish them, or parts of them, on their own or in another program
+ - publish changed versions
+ - remove these notices, or claim that you made or own them
+
+They are separate works that Joydrome only starts. Joydrome's own program code
+is under GPL-3.0, and the engines have licences of their own.
+
+THE GAMES COME AS THEY ARE, WITHOUT ANY WARRANTY.
+
+Parts by others, used with permission and still theirs:
+ - PALEWICK's small letters are based on a font by Adafruit Industries
+   (BSD licence, source/originals/palewick/font5x7-license.txt)
+ - PALEWICK's cover uses a photograph by Bara Cross (CC0, public domain) and
+   letters by Igino Marini, "IM FELL Double Pica SC" (SIL Open Font License)
+ - ASHEN MERIDIAN draws with three.js (Copyright 2010-2024 Three.js Authors)
+   and three-mesh-bvh (Copyright 2018 Garrett Johnson), both under the MIT
+   License below, and uses the letters "Saira" by Omnibus-Type (SIL Open Font
+   License). Its name, story, places, shapes, surfaces, sounds, music and cover
+   were made for Joydrome.
+
+The MIT License for three.js and three-mesh-bvh:
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

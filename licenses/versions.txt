@@ -1,0 +1,15 @@
+pcsx_rearmed built from commit e18c57469424764a191275868fa292da5899cb42
+ppsspp built from commit bd751b9e7060618a7f9747385ca2afaaafc69e48
+melonds-ds built from commit f394adbacb5722ee97c1b37c8064da9a25818310
+pcsx2 (LRPS2, https://github.com/libretro/ps2) built from commit 1f5986521823917203b2cead1497f960d2c35268, with newer Direct3D headers from mingw-w64
+rpcs3, xemu, xenia_edge, azahar and vita3k are not in this folder. Joydrome downloads them from libretro's build server.
+
+Cartridge consoles, all from https://github.com/libretro, built with mingw-w64:
+libretro-fceumm commit 2423a0bf4649611a8218561b4e51b8518a6aecb7
+snes9x commit af870e0e46e02c64818d02db221040cc06d4aafc
+gambatte-libretro commit 5ab5012179b54dd2f8c142f324d3e714c98cecac
+mgba commit 0756cfb071bf1031b60777cfa02efa360a015c32
+Genesis-Plus-GX commit 5d0164bc3f6795c84bc1f0035554743d14604acc
+stella2014-libretro commit 7d1361e407e63f29e52892655069e5fb4096e691
+prosystem-libretro commit 8a88014287c7a01cd568067e5a557d0a2b2a051f
+gambatte has the changes in gambatte-playdeck.patch (link cable on this computer only).
