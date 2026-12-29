@@ -47,6 +47,18 @@ time.sleep(45)
 for typ, i in sets.items():
     if i: print(typ, [(o['attributes']['fileName'], (o['attributes'].get('assetDeliveryState') or {}).get('state'), (o['attributes'].get('assetDeliveryState') or {}).get('errors')) for o in api('GET', f'/v1/appScreenshotSets/{i}/appScreenshots')['data']])
 print('builds', [(b['attributes']['version'], b['attributes']['processingState']) for b in api('GET', f'/v1/builds?filter[app]={APP}&limit=5')['data']]); print('problems:', bad)
+# What Apple asked for, the build, and TestFlight for the owner. Nothing here goes to review.
+if S.get('prepare'):
+    d = api('GET', f"/v1/appStoreVersions/{v['id']}/appStoreReviewDetail"); t = open('notes.txt').read().strip()
+    if d and d.get('data'): print('contact is filled in:', all(d['data']['attributes'].get(k) for k in ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'))); patch('appStoreReviewDetails', d['data']['id'], {'notes': t, 'demoAccountRequired': False}, f'notes for review, {len(t)} letters')
+    L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&sort=-uploadedDate&limit=10")['data'] if b['attributes']['processingState'] == 'VALID']
+    r = L and api('PATCH', f"/v1/appStoreVersions/{v['id']}/relationships/build", {'data': {'type': 'builds', 'id': L[0]['id']}}); print('build', L and L[0]['attributes']['version'], 'NO' if r is None else 'chosen')
+    G = [g for g in api('GET', f'/v1/apps/{APP}/betaGroups')['data'] if g['attributes'].get('isInternalGroup')]
+    g = G[0] if G else (api('POST', '/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Joydrome', 'isInternalGroup': True, 'hasAccessToAllBuilds': True}, 'relationships': {'app': {'data': {'type': 'apps', 'id': APP}}}}}) or {}).get('data'); print('test group', bool(g))
+    o = [u for u in api('GET', '/v1/users?limit=50')['data'] if 'ACCOUNT_HOLDER' in u['attributes']['roles']]
+    if g and o and not api('GET', f"/v1/betaGroups/{g['id']}/betaTesters")['data']:
+        u = o[0]['attributes']; r = api('POST', '/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': u['username'], 'firstName': u['firstName'], 'lastName': u['lastName']}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g['id']}]}}}}); print('owner invited to TestFlight:', bool(r), r and r['data']['attributes'].get('inviteType'), r and r['data']['attributes'].get('state'))
+    print('version now', [(x['attributes']['versionString'], x['attributes'].get('appStoreState')) for x in api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS')['data']]); print('problems:', bad)
 # Only when listing.json says so: chooses the build and sends the version to review.
 if S.get('submit'):
     L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&sort=-uploadedDate&limit=10")['data'] if b['attributes']['processingState'] == 'VALID' and not b['attributes'].get('expired')]
