@@ -11,7 +11,12 @@ def patch(t, i, a, say): r = api('PATCH', f'/v1/{t}/{i}', {'data': {'type': t, '
 if S.get('check'): # only looks: does the key work, is it the new one, may it sign
     print('new key id:', os.environ['KEY_ID'].strip() != '6SHBPFR422', len(os.environ['KEY_ID'].strip()))
     for w, p in (('app', f'/v1/apps/{APP}'), ('admin', '/v1/users?limit=1'), ('certificates', '/v1/certificates?limit=1')): print(w, 'NO' if api('GET', p) is None else 'works')
-    q = api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS'); print('review:', q and [(x['attributes']['versionString'], x['attributes'].get('appStoreState')) for x in q['data']]); raise SystemExit(0)
+    q = api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS'); print('review:', q and [(x['attributes']['versionString'], x['attributes'].get('appStoreState')) for x in q['data']])
+    q = api('GET', f'/v1/apps/{APP}/builds?limit=5') or api('GET', f'/v1/builds?filter[app]={APP}&limit=5&sort=-uploadedDate'); print('builds:', q and [(b['attributes']['version'], b['attributes']['processingState']) for b in q['data']])
+    q = api('GET', f'/v1/apps/{APP}/reviewSubmissions?limit=5&include=items')
+    for r in (q or {}).get('data', []): print('submission', r['id'], json.dumps(r['attributes']))
+    for r in (q or {}).get('included', []): print('  item', json.dumps(r['attributes']))
+    raise SystemExit(0)
 v = api('GET', f'/v1/apps/{APP}/appStoreVersions?filter[platform]=IOS')['data'][0]; print('version', v['attributes']['versionString'], v['attributes'].get('appStoreState'))
 if v['attributes']['versionString'] != S['version']: patch('appStoreVersions', v['id'], {'versionString': S['version']}, 'version ' + S['version'])
 for i in api('GET', f'/v1/apps/{APP}/appInfos')['data']:
