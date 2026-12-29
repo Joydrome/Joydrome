@@ -12,12 +12,9 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": true,
- "check": false,
- "prepare": true,
- "recall": true,
- "text": {
-  "• Eight story missions, three strikes and the endless Long Night": "• Fourteen story missions, seven strikes and the endless Long Night",
-  "• Three classes, twelve kinds of guns, and armor in any shape and color you have found": "• Three characters of your own, three classes, twelve kinds of guns, and 23 sets of armor in any color"
- }
+ "submit": false,
+ "check": true,
+ "prepare": false,
+ "recall": false,
+ "text": {}
 }
