@@ -10,7 +10,7 @@ const u32s = (...a) => new Uint8Array(new Uint32Array(a).buffer);
 class Lockstep {
   constructor(game, room, host) {
     this.game = game; this.room = room; this.host = host; this.tile = null; this.live = false; this.wr = 0; this.rd = 0; this.again = 0;
-    this.seats = [null, null, null, null]; // who sits where: a room member's id; 0 is the host
+    this.nicks = ["", "", "", ""]; this.told = ""; this.seats = [null, null, null, null]; // who sits where: a room member's id; 0 is the host
     this.pads = Array.from({ length: 4 }, () => ({ now: new Uint8Array(6), queue: [] })); this.sums = new Map(); this.queue = []; this.sent = new Map(); this.held = 0;
   }
   poke(at, bytes) { this.tile.say("P", join(u32s(at), bytes)); }
@@ -31,11 +31,14 @@ class Lockstep {
     if (this.host) this.press(s, u); else { const last = this.sent.get(s); if (last && last.every((x, i) => x === u[i])) return; this.sent.set(s, u); this.room.bytes(join([3, s], u)); }
   }
   press(s, u) { const p = this.pads[s], l = p.queue.at(-1) || p.now; if (l.every((x, i) => x === u[i])) return; if (l[0] === u[0] && l[1] === u[1] && p.queue.length) p.queue[p.queue.length - 1] = u; else p.queue.push(u); }
-  news() { this.poke(BOX.view, u32s(this.view())); this.room.tell({ t: "seats", seats: this.seats, names: this.names() }); }
+  news() { this.poke(BOX.view, u32s(this.view())); this.call(); this.room.tell({ t: "seats", seats: this.seats, names: this.names(), nicks: this.nicks }); }
+  // What stands over everybody's head: the name of whoever sits there, and of each one when several share a screen.
+  call() { const n = new Map(); this.nicks = this.seats.map((o) => { if (o === null) return ""; const k = n.get(o) || 0; n.set(o, k + 1); if (o === 0) return this.game.nick(k); const p = this.room.people.get(o); return (p && ((p.nicks && p.nicks[k]) || (k ? "" : p.name))) || ""; }); }
+  named() { if (this.host) { const was = this.nicks.join("\n"); this.call(); if (was !== this.nicks.join("\n")) this.news(); } else { const l = [0, 1, 2, 3].map((k) => this.game.nick(k)), s = l.join("\n"); if (this.inside && s !== this.told) { this.told = s; this.room.tell({ t: "nicks", l }); } } }
   names() { return this.room.list ? this.room.list().map((p) => [p.id, p.name]) : []; }
   // Called right before the engine is asked for its next frames.
   before(frames) {
-    if (!this.live) return;
+    if (!this.live) return; if (!((this.beat = (this.beat || 0) + 1) % 60)) this.named();
     if (this.host) {
       if (this.wr - this.rd > 12) frames = 0; // the game is busy building a new region
       for (let n = 0; n < frames; n++) {
@@ -79,9 +82,10 @@ class Lockstep {
   msg(p, m) {
     if (this.host) {
       if (m.t === "ready" && this.waiting) { for (let i = 0; i < 4; i++) if (this.seats[i] === p.id) this.waiting.delete(i); this.game.says(`${p.name} joined`); }
+      else if (m.t === "nicks" && Array.isArray(m.l)) { p.nicks = m.l.slice(0, 4).map((x) => String(x || "").slice(0, 20)); this.named(); }
       else if (m.t === "seat") { const f = this.seats.indexOf(null); if (f >= 0) { this.seats[f] = p.id; this.news(); } }
       else if (m.t === "sum" && this.sums.has(m.at) && this.sums.get(m.at) !== m.s && !p.giving && performance.now() - (p.at || 0) > 6000) { console.warn("online: a computer drifted, sending the game again"); this.drifts = (this.drifts || 0) + 1; this.give(p); }
-    } else if (m.t === "seats") { this.seats = m.seats; if (this.live) this.poke(BOX.view, u32s(this.view())); }
+    } else if (m.t === "seats") { this.seats = m.seats; if (Array.isArray(m.nicks)) this.nicks = m.nicks; if (this.live) this.poke(BOX.view, u32s(this.view())); }
     else if (m.t === "game") { this.coming = m; this.seats = m.seats; this.live = false; this.queue = []; this.expect = m.from; } // from here on every turn is kept for the copy that is on its way
     else if (m.t === "full") { this.game.gone("That game is full"); }
   }
