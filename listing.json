@@ -12,11 +12,11 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": true,
- "check": false,
- "prepare": true,
- "recall": true,
+ "submit": false,
+ "check": true,
+ "prepare": false,
+ "recall": false,
  "text": {},
  "least": 1010,
- "tries": 2
+ "tries": 16
 }
