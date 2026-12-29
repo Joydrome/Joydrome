@@ -1,6 +1,6 @@
 {
- "version": "5.22.0",
- "notes": "- ASHEN MERIDIAN: two daily missions, and a crate for each. The Dawn crate and the Dusk crate stand in the Lamphouse. New missions come every day, as strong as you are, with a twist of their own.\n- ASHEN MERIDIAN: four sets of armor, eight weapons and four paints that are only in the daily crates.\n- ASHEN MERIDIAN: every piece of armor now does something of its own, such as more loot, more glass, faster health or faster grenades. Armor you already have got its own too.\n- ASHEN MERIDIAN: Builds. See what your armor adds up to, look for pieces that fit, and save up to four builds for each character.\n",
+ "version": "5.22.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1486,9 +1486,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "eb90b80978bb58e31916ca380d1f741e8c62d6199d91f1f8fd13e517d5162e0c",
-   "size": 39157,
-   "packed": 37680
+   "sha256": "b5dffcbf4d314e98aa0cd9ac0b7413e2e5770adbdcb17db88b2f0f7926233523",
+   "size": 39165,
+   "packed": 37677
   },
   {
    "path": "source/import.go",
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "1b279cb74decedd2a5df30ac807a57ff6b9f51ff1cc05b463ea23fc81f0cb6ff",
-   "size": 30323,
-   "packed": 9260
+   "sha256": "5000f916edb016b44e703fc4aaf5dc26279550f85ac179330b7495b15fa01acb",
+   "size": 30325,
+   "packed": 9262
   },
   {
    "path": "source/native.go",
@@ -1591,6 +1591,12 @@
    "sha256": "0b9e04c4278d8810074e7ed6bc015d6ab90e5b9f35a078c1611d6b3cc9e7c472",
    "size": 6743,
    "packed": 3104
+  },
+  {
+   "path": "source/originals/ashen/src/binds.js",
+   "sha256": "26315c38ab3717b52f95dd799cb21f62275fc5ff4232426287a8b9a060c4e09a",
+   "size": 4740,
+   "packed": 1825
   },
   {
    "path": "source/originals/ashen/src/champ.js",
@@ -1660,15 +1666,15 @@
   },
   {
    "path": "source/originals/ashen/src/hud.js",
-   "sha256": "12521d755583223decb09f2f4a9e2d281df6df5812db0f06e53097e75b20dbdf",
-   "size": 26623,
-   "packed": 9349
+   "sha256": "74e67572ed2485cf32dc8daab751e44e59f51fac6cd3aa3fc4819a274b9beba5",
+   "size": 30073,
+   "packed": 10554
   },
   {
    "path": "source/originals/ashen/src/keys.js",
-   "sha256": "7cf5fe61f223100c1db6bd577ca5efe2dd2b28045893c8d0950de0f78563c70a",
-   "size": 3463,
-   "packed": 1675
+   "sha256": "499eedd98c902fd3e4b5447439495167e87b4f1453df7bcf4244de3b69cefeeb",
+   "size": 3510,
+   "packed": 1697
   },
   {
    "path": "source/originals/ashen/src/kit.js",
@@ -1678,9 +1684,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "8689d329cdea27cac38711a828a550c43e16f292d1c8f5d2be2fd0bb2a3eb3d7",
-   "size": 52621,
-   "packed": 19045
+   "sha256": "98c0cc28d39b5c85c2f09981735e93b6e1ec83c80b997607704ed04c88d48337",
+   "size": 53301,
+   "packed": 19258
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1738,9 +1744,9 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "77f674e60186d427b892c62188f9313264b174d96d24ebdf4c5c746bc87972b1",
-   "size": 33976,
-   "packed": 8601
+   "sha256": "33a83996ececf908894c61968e5858671fc20ef4bca994eb1193a6a9db7f6c0d",
+   "size": 34710,
+   "packed": 8822
   },
   {
    "path": "source/originals/ashen/src/touch.js",
@@ -1756,9 +1762,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "bffe3792f14c4b0a8c65bdbf82274571b58107f121dcb0ce62a4665fe8a85469",
-   "size": 61856,
-   "packed": 19752
+   "sha256": "23c602c3b533dcb372cfc14fd22fafc8715229b5cd5c356e75529706cf886c78",
+   "size": 64929,
+   "packed": 20658
   },
   {
    "path": "source/originals/ashen/src/vault.js",
@@ -2152,9 +2158,9 @@
   },
   {
    "path": "source/web/app.css",
-   "sha256": "eb728cfc4ad4639cfa7e78fa85f0eca175bdc80df9e2a25882e3985968eded76",
-   "size": 18730,
-   "packed": 4830
+   "sha256": "9ba75e77d421379b1e03dd388a4971c05206cfa2a3b761a291661aea94426ceb",
+   "size": 18869,
+   "packed": 4863
   },
   {
    "path": "source/web/app.js",
@@ -2296,9 +2302,9 @@
   },
   {
    "path": "source/web/controls.js",
-   "sha256": "325fee0e93ecd65c8b07699e77d9e5b9980c9dcd6bbfd3a6dbca2c81ed2d1008",
-   "size": 14058,
-   "packed": 5267
+   "sha256": "d836f8bfa92720e13aa36bfa4fad016d0d719796476524fa6d16eda14b624cea",
+   "size": 14719,
+   "packed": 5487
   },
   {
    "path": "source/web/crew.js",
@@ -2590,9 +2596,9 @@
   },
   {
    "path": "source/web/keys.js",
-   "sha256": "1d1b8cc5cbc5de862850602a60e017c2d74f214e41d43252ef11b48583233d57",
-   "size": 17853,
-   "packed": 6833
+   "sha256": "e82869ab073ed3556ddf4e6c5deb68cb5d2627c70497a38d26b2eb61f453de4b",
+   "size": 17875,
+   "packed": 6838
   },
   {
    "path": "source/web/lib/keys.min.js",
@@ -2896,9 +2902,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "5cc1bf700e7b6f395eb682b4db10787e7f6d94f25aedcbc1ad7f9b8e9928ab6e",
-   "size": 41409536,
-   "packed": 31911073
+   "sha256": "07766bbd657f0da84d56f34dfcb34bf4c8c42fcdd155582245382433f7f2cbe9",
+   "size": 41418752,
+   "packed": 31912031
   }
  ]
 }
