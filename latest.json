@@ -1,5 +1,5 @@
 {
- "version": "5.22.0.1",
+ "version": "5.22.0.2",
  "notes": "",
  "files": [
   {
@@ -1522,7 +1522,7 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "5000f916edb016b44e703fc4aaf5dc26279550f85ac179330b7495b15fa01acb",
+   "sha256": "7f1ce97518efb3d37fb8e7a1c00d8d85241918982cf7bbd3754c628314e64798",
    "size": 30325,
    "packed": 9262
   },
@@ -1642,9 +1642,9 @@
   },
   {
    "path": "source/originals/ashen/src/gear.js",
-   "sha256": "21e7107d5383fcb085ed4de46f75bf339aabbcf7899747cc65c8fcda8c84f4ba",
-   "size": 18172,
-   "packed": 7067
+   "sha256": "be0a648fc57a24974f16b4e6598144f85c866e5280ac1a6a47141c19aeb56e14",
+   "size": 18384,
+   "packed": 7148
   },
   {
    "path": "source/originals/ashen/src/guns.js",
@@ -1684,9 +1684,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "98c0cc28d39b5c85c2f09981735e93b6e1ec83c80b997607704ed04c88d48337",
-   "size": 53301,
-   "packed": 19258
+   "sha256": "f2914ac468d54f1bbe30daa23f10e5ba2b50f03dba056a37e74ae6ed292730a9",
+   "size": 53322,
+   "packed": 19270
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1762,9 +1762,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "23c602c3b533dcb372cfc14fd22fafc8715229b5cd5c356e75529706cf886c78",
-   "size": 64929,
-   "packed": 20658
+   "sha256": "c73efafa2d4e450d31c58114802a7c7d4a58b9ec9b43b20d358da634ab69eef7",
+   "size": 64974,
+   "packed": 20679
   },
   {
    "path": "source/originals/ashen/src/vault.js",
@@ -2902,9 +2902,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "07766bbd657f0da84d56f34dfcb34bf4c8c42fcdd155582245382433f7f2cbe9",
-   "size": 41418752,
-   "packed": 31912031
+   "sha256": "da43e052ed6776ab8bed034a072186edf714a1611e30cecd4978cdf4733f8271",
+   "size": 41419264,
+   "packed": 31912032
   }
  ]
 }
