@@ -1,6 +1,6 @@
 {
- "version": "5.18.0",
- "notes": "- Play and use all of Joydrome with a keyboard, on Windows and on a Mac: every menu, every console and every Original.\n- Settings has a page called Keyboard and mouse. Change every key, give each console keys of its own, and let the mouse move the right stick.\n- ASHEN MERIDIAN: change every key and mouse button in its menu, under Game.\n- Games are always wide on phones and tablets, however you hold them and even with rotation locked. A phone used as a controller is wide too.\n",
+ "version": "5.18.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1516,9 +1516,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "5c3fe48a4806942c910f5b1064601d18d294aec853dfef16b4d9942e03120628",
-   "size": 30323,
-   "packed": 9260
+   "sha256": "9c659753b4cee25f95ce993b36463d8f843bf646265252c6a9a68d764c2f2300",
+   "size": 30325,
+   "packed": 9262
   },
   {
    "path": "source/native.go",
@@ -2548,9 +2548,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "1a5ccf764e1ca0e11fbab2cee8a7526b4584ff3ed113722e1058998634ec0384",
-   "size": 28449,
-   "packed": 9847
+   "sha256": "08d0755a74263902e165bc80ddabd3eb6f75b53baa50c25282c73db357f1669d",
+   "size": 29119,
+   "packed": 10060
   },
   {
    "path": "source/web/notes.js",
@@ -2692,9 +2692,9 @@
   },
   {
    "path": "source/webapp/boot.js",
-   "sha256": "1e9258ccb084bc389ab8a570f7606ecfe63e3ec5d5d61e1e0a1b95f716b17f33",
-   "size": 7955,
-   "packed": 3195
+   "sha256": "33a6ff473c7d7ba0f343b02600b01262a3a1be4541ff24683f0c9dbb4591f114",
+   "size": 8749,
+   "packed": 3494
   },
   {
    "path": "source/webapp/build.sh",
@@ -2758,9 +2758,9 @@
   },
   {
    "path": "source/webapp/sw.js",
-   "sha256": "77fa749145720a2a6cd4e07571b80d2e9c1e7b775e8032a3cb35f46f1e61a572",
-   "size": 3535,
-   "packed": 1616
+   "sha256": "7eb1f8052a20248d851c5609dbb8adc946961ae2b28288850088e115fdf70214",
+   "size": 3824,
+   "packed": 1731
   },
   {
    "path": "source/webapp/worker.js",
@@ -2782,9 +2782,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "23e93795164aecc05d2a73538d0164474c4f8bbc2c5c474ee62315dfa893a7cb",
-   "size": 41206272,
-   "packed": 31864940
+   "sha256": "797a765eb836b4d5d454d26077e5f9c99469550686cf59d51977e7927be3c3a7",
+   "size": 41207296,
+   "packed": 31869623
   }
  ]
 }
