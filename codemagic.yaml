@@ -39,6 +39,14 @@ workflows:
     name: Joydrome for the App Store
     instance_type: mac_mini_m2
     max_build_duration: 60
+    triggering: # every new version pushed here goes to Apple by itself; [skip ci] in the message leaves it out
+      events:
+      - push
+      branch_patterns:
+      - pattern: ios
+        include: true
+        source: true
+      cancel_previous_builds: true
     environment:
       xcode: latest
       groups:
