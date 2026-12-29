@@ -2,7 +2,7 @@
 /* PALEWICK on its own: the picture, the sound, the buttons and the save. © 2026 Alier Vega-Morales. */
 const J = window.parent !== window && window.parent.WebHost, $ = (q) => document.querySelector(q), scr = $("#scr"), sx = scr.getContext("2d", { alpha: false }), glow = $("#glow").getContext("2d", { alpha: false }), small = document.createElement("canvas"); small.width = 320; small.height = 240; const st = small.getContext("2d");
 const B = { sel: 1, l3: 2, r3: 4, start: 8, up: 16, right: 32, down: 64, left: 128, lt: 256, rt: 512, lb: 1024, rb: 2048, y: 4096, b: 8192, a: 16384, x: 32768 };
-let m, img, cards = {}, paused = false, last = 0, owed = 0, frames = 0, dirty = 0, ctx = null, node = null, sent = 0;
+let m, img, cards = {}, paused = false, last = 0, owed = 0, frames = 0, dirty = 0, ctx = null, node = null, gain = null, loud = 1, sent = 0;
 const mem = () => new Uint8Array(m.memory.buffer);
 /* ---- the save: 1024 small pieces, only the used ones are kept ---- */
 function card(n) { if (cards[n]) return cards[n]; const b = new Uint8Array(128); if (n === 0) { b[0] = 77; b[1] = 67; } else if (n < 16) { b[0] = 0xA0; b[8] = b[9] = 255; b[127] = 0xA0; } return b; }
@@ -10,7 +10,7 @@ const env = { card_get(n, p) { mem().set(card(n), p); return 0; }, card_put(n, p
 const t64 = (u) => btoa(String.fromCharCode(...u)), f64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 function flush() { if (!dirty) return; dirty = 0; const o = {}; for (const k in cards) o[k] = t64(cards[k]); if (J) J.save("card", JSON.stringify(o)); }
 /* ---- sound ---- */
-async function speaker() { try { ctx = new AudioContext({ sampleRate: 44100, latencyHint: "interactive" }); await ctx.audioWorklet.addModule("speaker.js"); node = new AudioWorkletNode(ctx, "speaker", { outputChannelCount: [2] }); node.connect(ctx.destination); } catch (e) { console.warn("no sound", e); ctx = null; } }
+async function speaker() { try { ctx = new AudioContext({ sampleRate: 44100, latencyHint: "interactive" }); await ctx.audioWorklet.addModule("speaker.js"); node = new AudioWorkletNode(ctx, "speaker", { outputChannelCount: [2] }); gain = ctx.createGain(); gain.gain.value = loud; node.connect(gain); gain.connect(ctx.destination); } catch (e) { console.warn("no sound", e); ctx = null; } }
 const wake = () => { if (ctx && ctx.state !== "running" && !document.hidden) ctx.resume().catch(() => {}); }; for (const t of ["pointerdown", "touchend", "keydown"]) addEventListener(t, wake, true);
 function hear(quiet) { if (!node || ctx.state !== "running") return; const nowAt = Math.round(ctx.currentTime * 44100); if (sent < nowAt) sent = nowAt; const n = Math.min(2048, Math.round(44100 * 0.06) - (sent - nowAt)); if (n < 64) return; const a = quiet ? new Float32Array(n * 2) : new Float32Array(m.memory.buffer, m.sound(n), n * 2).slice(); sent += n; node.port.postMessage(a, [a.buffer]); }
 /* ---- buttons on the glass ---- */
@@ -35,16 +35,20 @@ touch.addEventListener("pointerdown", (e) => { e.preventDefault(); try { touch.s
 touch.addEventListener("pointermove", (e) => { const f = fingers.get(e.pointerId); if (!f) return; f.x = e.clientX; f.y = e.clientY; if (!f.i || f.i.id !== "stick") { const i = hit(f.x, f.y); if (i && i.id !== "stick") f.i = i; } feel(); });
 for (const t of ["pointerup", "pointercancel"]) touch.addEventListener(t, (e) => { fingers.delete(e.pointerId); feel(); });
 document.addEventListener("touchmove", (e) => { if (!fixing) e.preventDefault(); }, { passive: false }); document.addEventListener("contextmenu", (e) => e.preventDefault());
-$("#home").onclick = () => J && J.menu();
+$("#home").onclick = () => J && J.menu && J.menu(); if (J && J.hand === false) $("#home").hidden = true;
 function arrangeThem() { if (fixing) return; fixing = 1; touch.hidden = false; const keep = () => { const o = {}; for (const i of list) o[i.id] = { x: i.x / innerWidth, y: i.y / innerHeight, s: i.s, off: !!i.off }; return o; }; game.setPaused(true); arrange({ dim: 0.35, items: list, safe: safe(), alpha: { get: () => alpha, set: (v) => { alpha = v; touch.style.setProperty("--a", v); } }, put: show, reset() { delete place[way()]; lay(); fixed = false; return list; }, done() { if (fixed) place[way()] = keep(); fixing = null; if (J) J.save("buttons", JSON.stringify({ place, alpha })); game.setPaused(false); lay(); } }); fixed = true; }
 let fixed = false;
-/* ---- controllers and keys ---- */
-const PADMAP = ["a", "b", "x", "y", "lb", "rb", "lt", "rt", "sel", "start", "l3", "r3", "up", "down", "left", "right"], KEYS = { KeyE: "a", Space: "b", KeyJ: "x", KeyQ: "y", KeyK: "rb", ShiftLeft: "rt", KeyR: "lb", KeyH: "lt", KeyF: "r3", KeyM: "sel", Enter: "start", ArrowUp: "up", ArrowDown: "down", ArrowLeft: "left", ArrowRight: "right" }, keys = new Set();
-addEventListener("keydown", (e) => { if (e.code === "Escape") return J && J.menu(); if (!e.repeat) keys.add(e.code); if (KEYS[e.code]) e.preventDefault(); }); addEventListener("keyup", (e) => keys.delete(e.code)); addEventListener("blur", () => keys.clear());
+/* ---- controllers, keys and the mouse ---- */
+const PADMAP = ["a", "b", "x", "y", "lb", "rb", "lt", "rt", "sel", "start", "l3", "r3", "up", "down", "left", "right"], keys = new Set();
+// The same numbers as in Joydrome's key settings, which can change every one of them.
+const SAYS = { 0: "a", 8: "b", 1: "x", 9: "y", 10: "lb", 11: "rb", 12: "lt", 13: "rt", 15: "r3", 2: "sel", 3: "start" }, KEYS = { 19: ["KeyW", "ArrowUp"], 18: ["KeyS", "ArrowDown"], 17: ["KeyA", "ArrowLeft"], 16: ["KeyD", "ArrowRight"], 0: ["KeyE"], 1: ["KeyJ", "Mouse0"], 11: ["KeyK", "Mouse2"], 8: ["Space"], 13: ["ShiftLeft"], 10: ["KeyR"], 12: ["KeyH"], 9: ["KeyQ", "KeyB"], 15: ["KeyF"], 2: ["KeyM"], 3: ["Enter"] };
+const keysNow = () => (J && J.keys ? J.keys() : KEYS), down = (k, id) => (k[id] || []).some((c) => keys.has(c)), used = (c) => Object.values(keysNow()).some((l) => l.includes(c));
+addEventListener("keydown", (e) => { if (e.code === "Escape") { e.preventDefault(); return J && J.menu && J.menu(); } if (e.ctrlKey || e.metaKey) return; if (used(e.code)) { e.preventDefault(); keys.add(e.code); } }); addEventListener("keyup", (e) => keys.delete(e.code)); addEventListener("blur", () => keys.clear());
+addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse" && !fixing && !e.target.closest("#home,.b") && used("Mouse" + e.button)) keys.add("Mouse" + e.button); }); addEventListener("pointerup", (e) => { if (e.pointerType === "mouse") for (const c of ["Mouse0", "Mouse1", "Mouse2"]) keys.delete(c); }); addEventListener("mousemove", (e) => { if (J && J.mouse) J.mouse(e.clientX, e.clientY); });
 const dead = (v) => (Math.abs(v || 0) < 0.22 ? 0 : v);
 function read() { // one entry for each person at this device
-  const out = [], g = J ? J.pads() : [...navigator.getGamepads()].filter(Boolean); for (const p of g.slice(0, 4)) { let b = 0; PADMAP.forEach((n, i) => { const q = p.buttons[i]; if (q && (q.pressed || q.value > 0.35)) b |= B[n]; }); if (b & B.sel && b & B.start) b = 0; out.push([b, dead(p.axes[0]), dead(p.axes[1]), dead(p.axes[2]), dead(p.axes[3])]); }
-  if (!out.length) out.push([0, 0, 0, 0, 0]); const f = out[0]; for (const k in held) f[0] |= B[k]; if (stick.x || stick.y) { f[1] = stick.x; f[2] = stick.y; } for (const k of keys) if (KEYS[k]) f[0] |= B[KEYS[k]]; const kx = keys.has("KeyD") - keys.has("KeyA"), ky = keys.has("KeyS") - keys.has("KeyW"); if (kx || ky) { f[1] = kx; f[2] = ky; } return out;
+  const out = [], g = (J ? J.pads() : [...navigator.getGamepads()]).filter((p) => p && p.connected); for (const p of g.slice(0, 4)) { let b = 0; PADMAP.forEach((n, i) => { const q = p.buttons[i]; if (q && (q.pressed || q.value > 0.35)) b |= B[n]; }); if (b & B.sel && b & B.start) b = 0; out.push([b, dead(p.axes[0]), dead(p.axes[1]), dead(p.axes[2]), dead(p.axes[3])]); }
+  if (!out.length) out.push([0, 0, 0, 0, 0]); const f = out[0]; for (const k in held) f[0] |= B[k]; if (stick.x || stick.y) { f[1] = stick.x; f[2] = stick.y; } if (keys.size) { const q = keysNow(); for (const id in SAYS) if (down(q, id)) f[0] |= B[SAYS[id]]; const kx = down(q, 16) - down(q, 17), ky = down(q, 18) - down(q, 19); if (kx || ky) { f[1] = kx; f[2] = ky; } } return out;
 }
 const IDS = [[0, 14], [1, 15], [2, 0], [3, 3], [4, 4], [5, 6], [6, 7], [7, 5], [8, 13], [9, 12], [10, 10], [11, 11], [12, 8], [13, 9], [14, 1], [15, 2]];
 function give(l) {
@@ -62,8 +66,20 @@ const tile = {
   get frames() { return frames; }, async ask(k, d) { const at = m.box(); if (k === "X") return "1"; if (k === "J") { const v = new DataView(d.buffer, d.byteOffset), a = v.getUint32(0, true), n = v.getUint32(4, true); return mem().slice(at + a, at + a + n).buffer; } if (k === "S") return mem().slice().buffer; if (k === "L") { if (d.length !== mem().length) return "0"; mem().set(d); return "1"; } },
   say(k, d) { if (k === "P") mem().set(d.subarray(4), m.box() + new DataView(d.buffer, d.byteOffset).getUint32(0, true)); },
 };
-const game = { mp: null, tile, players: 1, setPaused(v) { paused = !!v || !!fixing; keys.clear(); fingers.clear(); feel(); }, setVolume() {}, flush, arrange: can ? arrangeThem : null, close() { flush(); if (ctx) ctx.close().catch(() => {}); } }; window.pale = game;
+/* ---- with others ---- */
+const wait = (t) => { $("#wait").textContent = t; $("#wait").hidden = !t; };
+let over = false; const gone = (t) => { if (over) return; over = true; if (J) { J.quit(); J.toast(t); } };
+// The room and the turns belong together; whatever arrives before the turns are ready waits for them.
+function seat() {
+  let l = null; const early = [], to = (k) => (...a) => (l ? l[k](...a) : early.push([k, ...a])), r = J.room({ join: (p) => { if (r.host) to("joined")(p); }, leave: (p) => { if (p.host) return gone(`${p.name} closed the game`); if (r.host) to("left")(p); else J.toast(`${p.name} left`); }, msg: to("msg"), bytes: to("bytes"), big: to("big"), progress: (k) => { if (!l || !l.inside) wait(`Getting the game from the host, ${Math.round(k * 100)}%`); } });
+  return { r, async go(host) { const q = new Lockstep(game, r, host); q.tile = tile; if (host) await q.begin(tile); else q.opened = () => wait(""); l = game.mp = q; for (const [k, ...a] of early.splice(0)) await l[k](...a); if (J.joined) J.joined(r); } };
+}
+async function make(open) { if (game.mp) return; const s = seat(); try { await s.r.create(open, 4); await s.go(true); } catch (e) { s.r.close(); throw e; } }
+async function enter(how) {
+  const s = seat(); wait(how.quick ? "Looking for others" : "Connecting"); try { const q = how.quick ? await s.r.quick(4) : (await s.r.enter(how.code), "joined"); await s.go(q === "opened"); if (q === "opened") { wait(""); J.toast("Nobody else is waiting right now. Your game is open, and others can join while you play"); } } catch (e) { s.r.close(); gone(e.message); }
+}
+const game = { mp: null, tile, players: 1, bare: true, make, says: (t) => J && J.toast(t), gone, setPaused(v) { paused = !!v || !!fixing; keys.clear(); fingers.clear(); feel(); }, setVolume(v) { loud = v * v; if (gain) gain.gain.value = loud; }, flush, arrange: can ? arrangeThem : null, close() { over = true; if (game.mp) game.mp.close(); flush(); if (ctx) ctx.close().catch(() => {}); } }; window.pale = game;
 (async () => {
   const [wasm, c, b] = await Promise.all([fetch("palewick.wasm").then((r) => r.arrayBuffer()), J ? J.load("card") : null, J ? J.load("buttons") : null]); try { const o = JSON.parse(c || "{}"); for (const k in o) cards[k] = f64(o[k]); } catch { cards = {}; } try { const o = JSON.parse(b || "{}"); place = o.place || {}; alpha = o.alpha || alpha; } catch { /* the usual places */ }
-  m = (await WebAssembly.instantiate(wasm, { env })).instance.exports; m.boot(); addEventListener("resize", () => { fingers.clear(); lay(); }); lay(); speaker(); last = performance.now(); requestAnimationFrame(loop); if (J) J.ready(game);
+  m = (await WebAssembly.instantiate(wasm, { env })).instance.exports; m.boot(); addEventListener("resize", () => { fingers.clear(); lay(); }); lay(); speaker(); last = performance.now(); requestAnimationFrame(loop); if (J) { J.ready(game); const st = J.start && J.start(); if (st && (st.quick || st.code)) await enter(st); else if (st && st.make) try { await make(false); } catch (e) { J.toast(e.message); } }
 })().catch((e) => { console.error(e); if (J) J.failed("PALEWICK could not start: " + e.message); });

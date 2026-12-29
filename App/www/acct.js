@@ -319,5 +319,6 @@ function watchNotes(got) {
   const say = (f) => async (...a) => { try { return await f(...a); } catch (e) { throw new Error(String(e.message).replace(/computer/g, "device")); } };
   return { get me() { return A; }, async open(rec) { A = await unlock(rec); openRelays(); return A; }, become, utf, print, shapeOf,
     create: say(createAccount), signIn: say(openAccount), recover: say(recoverAccount), password: say(changePassword), erase: say(eraseAccount), forget: forgetAccount, code: () => recoveryCode(A),
-    reachable: say(reachable), getJSON: say(getJSON), putJSON: say(putJSON), getBlob: say(getBlob), putBlob: say(putBlob), claims: say(claimsOf), post: say(post) };
+    reachable: say(reachable), getJSON: say(getJSON), putJSON: say(putJSON), getBlob: say(getBlob), putBlob: say(putBlob), claims: say(claimsOf), post: say(post), note: say(sendNote), notes: (f) => { if (A) openRelays(); watchNotes(f); },
+    sign: (t) => Keys.hex(Keys.schnorr.sign(sha(t), Keys.unhex(A.sk))), check: (sig, t, pk) => Keys.schnorr.verify(Keys.unhex(sig), sha(t), Keys.unhex(pk)) };
 })();
