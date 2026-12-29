@@ -1,6 +1,6 @@
 {
- "version": "5.21.0",
- "notes": "- ASHEN MERIDIAN: three characters. Each has a class, level, gear, glass, missions and talents of its own. Your hero from before is already in the first place, with everything it had.\n- ASHEN MERIDIAN: sixteen new sets of armor from eight factions, each with its own shape, its own lights and a bonus for wearing three or five pieces.\n- ASHEN MERIDIAN: six new story missions and four new strikes, in a greenhouse, a clockwork and a sea without water.\n- ASHEN MERIDIAN: fifteen new enemies in three new factions, ten new bosses, five new maps for matches in the Yard and two new places for the Long Night.\n",
+ "version": "5.21.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1486,9 +1486,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "f209c80c331fe68e9240424ffa46bb1e3d7e2cd7fbc57e4b56f63eaee81ccd1f",
-   "size": 39157,
-   "packed": 37680
+   "sha256": "3be7b1e86db7d4812b10c6d7d5334984278b4edd868e9c8c4cf528ab0faa258e",
+   "size": 39165,
+   "packed": 37677
   },
   {
    "path": "source/import.go",
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "ed15b4ea329cacc2bb6daf76e8bb5527ff1a0f64382685326dfef999c19a7f72",
-   "size": 30323,
-   "packed": 9260
+   "sha256": "23627d0ce6fc34e279769d21b6a7efde3b72be19e7117cb2f61b295c2d7b325a",
+   "size": 30325,
+   "packed": 9262
   },
   {
    "path": "source/native.go",
@@ -1564,9 +1564,9 @@
   },
   {
    "path": "source/originals/ashen/src/actors.js",
-   "sha256": "6c023474c5e109a51cd136ccf169cbbcd62d970ed40fc42c24cb6b501aa32b06",
-   "size": 43755,
-   "packed": 14086
+   "sha256": "6d8a367359d35c90e9516711948a09a3096ba5f5b54c881c400d77def074464e",
+   "size": 43916,
+   "packed": 14160
   },
   {
    "path": "source/originals/ashen/src/armor.js",
@@ -1606,15 +1606,15 @@
   },
   {
    "path": "source/originals/ashen/src/engine.js",
-   "sha256": "c39d600dfcdbea0b818efde464ffcca6471f1241a1898cc4600031581c30472c",
-   "size": 37567,
-   "packed": 13763
+   "sha256": "893db075b2adbc8ff4a8915cc7f80565c7dd538c4d5ea2b78c50290261c8f47b",
+   "size": 41229,
+   "packed": 15105
   },
   {
    "path": "source/originals/ashen/src/foes.js",
-   "sha256": "588883d42c94766dbffd94d73f6cc455c9be6f92b885ebe4eb9bad30717f41dd",
-   "size": 34893,
-   "packed": 11345
+   "sha256": "358ffafae87213a4788a4db4fd51bdcbb3dca4d0d86a2da26c3c4397b624d15b",
+   "size": 37351,
+   "packed": 12455
   },
   {
    "path": "source/originals/ashen/src/g.js",
@@ -1636,9 +1636,9 @@
   },
   {
    "path": "source/originals/ashen/src/guns.js",
-   "sha256": "f4f4b6cbcf458b796e8d3a91dfc3464736a7402fe9027f09344e911e1c627ef1",
-   "size": 41265,
-   "packed": 12927
+   "sha256": "678165f0782fd55d70a0b2c7be9af305e7a32e6fda891b738fb672a68af3acc1",
+   "size": 41320,
+   "packed": 12957
   },
   {
    "path": "source/originals/ashen/src/handinfo.js",
@@ -1666,15 +1666,15 @@
   },
   {
    "path": "source/originals/ashen/src/kit.js",
-   "sha256": "d21122a0c5664564e982aee8b5034269cb189b3c9ee4f525e6b5b578e826473a",
-   "size": 6162,
-   "packed": 2366
+   "sha256": "a8fc5a54ac927d4b24cf06af79a435c40abed7bf38c47415dedb718874db3f01",
+   "size": 9475,
+   "packed": 3684
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "cffb5b17aad01b8c72306a56720cc34497a4e9dffa3ca901faa95a12f7dcf103",
-   "size": 49948,
-   "packed": 18095
+   "sha256": "90938f3fa7d173c0d9d2bd9090b539d018b5b7ea5477cd74fa0390618c851d96",
+   "size": 51981,
+   "packed": 18771
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1690,9 +1690,9 @@
   },
   {
    "path": "source/originals/ashen/src/people.js",
-   "sha256": "17c03a4802391239e70f4e54f693c3f6b1a7444e3b2046b9ecc3c4ec241d489d",
-   "size": 43375,
-   "packed": 13125
+   "sha256": "fd382fa7b3e89ab9ad108ddfed79ee071f7cc8c849ea35f06392a890cc6e62d6",
+   "size": 43484,
+   "packed": 13159
   },
   {
    "path": "source/originals/ashen/src/plaza.js",
@@ -1702,15 +1702,15 @@
   },
   {
    "path": "source/originals/ashen/src/rigs.js",
-   "sha256": "e28cc01262c415cfc0df317172a4ce14d96eb828333e7410844d76b1a5bc229b",
-   "size": 8245,
-   "packed": 2638
+   "sha256": "764018ee75380b629582d1d373e2cc5e45abc2300889cd3805236fba8c8e98e9",
+   "size": 8344,
+   "packed": 2681
   },
   {
    "path": "source/originals/ashen/src/sound.js",
-   "sha256": "0016597a64b9f54a797abbba5519124c8fd16cac288cf0cecdee0bfb02c06946",
-   "size": 13380,
-   "packed": 4442
+   "sha256": "51db876a5136f5bea905a7e3a5cceae96251b3781a455b9320bbeea6a9c97339",
+   "size": 16134,
+   "packed": 5492
   },
   {
    "path": "source/originals/ashen/src/story.js",
@@ -1756,9 +1756,9 @@
   },
   {
    "path": "source/originals/ashen/src/world.js",
-   "sha256": "89b4f12f2615d77e2cb1f85bd5b7a907c55ce26ba88a4ed294cf9cf5ada37489",
-   "size": 18041,
-   "packed": 6772
+   "sha256": "32c09fb4d3ff7228073182c0854a0a8ff1fe4779e254f063513e41fb62ff1c63",
+   "size": 18079,
+   "packed": 6790
   },
   {
    "path": "source/originals/ashen/textures.py",
@@ -2878,9 +2878,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "787b26e24fcb24d74221e663d756137f6ef2defebceed3cb60e21f5ab77cae2f",
-   "size": 41359360,
-   "packed": 31894995
+   "sha256": "e220663fcad715870d3bdcce4d8d97e2792ef08b5e7b52e9d775f6632ddf7e31",
+   "size": 41369088,
+   "packed": 31902050
   }
  ]
 }
