@@ -1,6 +1,6 @@
 {
- "version": "5.24.0",
- "notes": "- GRAVE TENANT, a new Joydrome Original. A dark fighting adventure about a nameless thing that lives in the dead, in a house where everybody owes rent.\n- Six bodies to live in, eight weapons with two arts each, and thirty kinds of enemies and bosses with blows of their own. Four lands with a main boss each, and the Landlord at the top of the stairs.\n- Step out of your body in the middle of a blow and leave it standing as a trap. Slam back into it, or move into an enemy who has just died and fight with their weapon.\n- Up to four on one screen or online, everybody with their own tenant. With a controller, keyboard and mouse, or touch.\n",
+ "version": "5.24.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -604,9 +604,9 @@
   },
   {
    "path": "source/appstore/OFL.txt",
-   "sha256": "b0fed3e578f2f0632eb4e7ab748ce522fc20269272d9a79843ef1ae9ad3cf731",
-   "size": 4354,
-   "packed": 1985
+   "sha256": "b71c2ebcab0703ef6833f75208697d5e30056a669943021f58637523601405e4",
+   "size": 4511,
+   "packed": 2037
   },
   {
    "path": "source/appstore/account.js",
@@ -628,15 +628,15 @@
   },
   {
    "path": "source/appstore/app.css",
-   "sha256": "655badd8c66df41717bcf9846e9e8bf18cfbaa9364bea18850af6ee2bd742222",
-   "size": 5473,
-   "packed": 1952
+   "sha256": "bd7c7e3a8e45fc60999ae89ee4aa921273f46f9d7978fe04490e055f80bce610",
+   "size": 5870,
+   "packed": 2096
   },
   {
    "path": "source/appstore/app.js",
-   "sha256": "7c5d83a568d26240e94a5064df35c697aaf317c6fe440375cafeed728b5bb378",
-   "size": 12464,
-   "packed": 4751
+   "sha256": "14f7495ea02c8609c5e5278917378aae41982466520e198acc1522e669dae0ea",
+   "size": 12536,
+   "packed": 4768
   },
   {
    "path": "source/appstore/build.sh",
@@ -1486,9 +1486,9 @@
   },
   {
    "path": "source/icon_windows_amd64.syso",
-   "sha256": "07d3d8d75fd32c26159fc9267685b20db20c0ec6e04a4aeb0bc58aca38c9c322",
-   "size": 39157,
-   "packed": 37679
+   "sha256": "e3a755eec52a30833f350140526ed884227dfecbd1876f6a535507f476dd7bef",
+   "size": 39165,
+   "packed": 37678
   },
   {
    "path": "source/import.go",
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "b412c022295cf566e5f530a912d5b56b010891d1c79bc622284479fab220ae31",
-   "size": 30428,
-   "packed": 9298
+   "sha256": "f73ed83d988a37ee9192b2c7c0c61c0abff5b576461281507a2673b352500bab",
+   "size": 30430,
+   "packed": 9299
   },
   {
    "path": "source/native.go",
@@ -2152,9 +2152,9 @@
   },
   {
    "path": "source/originals/tenant/src/hud.js",
-   "sha256": "b3231b964886beecd93458a25cad2579170578212400d6f275ec3276a1e21510",
-   "size": 17577,
-   "packed": 6224
+   "sha256": "798f341ff238a8ea70f1f81b8ace8a6bd9281d22676c690fbc1a2e9ffc7c6385",
+   "size": 17694,
+   "packed": 6262
   },
   {
    "path": "source/originals/tenant/src/keys.js",
@@ -3190,9 +3190,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "5dfd503eb0c73f2230d52824feac4a267d89d1683133e901a06f93b112ffa1b2",
+   "sha256": "90e0f7930ad1d7027128fc99f1b69795c7c11476b7420a7f9ea315bf1decc4b8",
    "size": 47849984,
-   "packed": 37531683
+   "packed": 37531693
   }
  ]
 }
