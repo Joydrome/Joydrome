@@ -1,5 +1,5 @@
 {
- "version": "5.23",
+ "version": "5.24",
  "subtitle": "Original games to play online",
  "privacy": "https://joydrome.github.io/Joydrome/app-privacy.html",
  "territories": [
@@ -12,11 +12,15 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false,
- "check": true,
- "prepare": false,
- "recall": false,
- "text": {},
- "least": 1013,
- "tries": 16
+ "submit": true,
+ "check": false,
+ "prepare": true,
+ "recall": true,
+ "text": {
+  "Two are built in, and new ones arrive with updates.": "Three are built in, and new ones arrive with updates.",
+  "\n\nMADE FOR TOUCH AND FOR CONTROLLERS": "\n\nGRAVE TENANT\nA dark fighting adventure about a nameless thing that lives in the dead, in a house where everybody owes rent.\n\u2022 Six bodies to live in, each with its own strength, ability and upgrades\n\u2022 Leave your body in the middle of a blow, and slam back into it\n\u2022 Four lands with a main boss each, eight weapons, and thirty kinds of enemies and bosses\n\u2022 Dodge, parry and strike back, alone or with up to four\n\nMADE FOR TOUCH AND FOR CONTROLLERS"
+ },
+ "least": 1014,
+ "tries": 4,
+ "promo": "Three original games in one app, with nothing to buy and no ads. Play alone, with friends in the same room, or online."
 }

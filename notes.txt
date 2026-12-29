@@ -1,21 +1,22 @@
 1. SCREEN RECORDING
-We are not able to attach a screen recording with this submission. The developer has used an earlier build of this app on a physical iPhone through TestFlight, signed in to an account there and found the saved ASHEN MERIDIAN progress. The steps you asked about take about two minutes: open the app, touch Sign in, then Create account (any username and password, no email), touch Play under a game, and touch Account to sign out or to delete the account. There is no paid content.
+We are not able to attach a screen recording with this submission. The developer has used an earlier build of this app on a physical iPhone through TestFlight, signed in to an account there and found the saved ASHEN MERIDIAN progress. The steps take about two minutes: open the app, touch Sign in, then Create account (any username and password, no email), touch Play under a game, and touch Account to sign out or delete the account.
 
 2. PURPOSE AND AUDIENCE
-Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games.
+Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. For players who like action and survival games.
 - ASHEN MERIDIAN: a sci-fi shooter with missions, equipment and matches.
+- GRAVE TENANT (new): a dark fantasy fighting adventure with bosses.
 - PALEWICK: a top-down survival game with crafting and a story.
-Both are played alone, together on one screen with game controllers, or online. All games are inside the app. It does not download, import or run other games, and it is not an emulator.
+All are played alone, together on one screen with game controllers, or online. All games are inside the app. It does not download, import or run other games, and it is not an emulator.
 
 3. HOW TO USE IT
-No login, code or sample file is needed, and everything can be played without an account. The app is played with the device held sideways.
+No login or sample file is needed; everything can be played without an account. The app is played sideways; controllers are supported but not needed.
 - On the first screen, touch Play under a game.
-- ASHEN MERIDIAN: choose a character. The left stick walks, dragging on the right looks around, round buttons do the rest. Touch the menu button at the top right, then Missions, to start a mission.
+- ASHEN MERIDIAN: choose a character. The left stick walks, dragging on the right looks around, round buttons do the rest. The menu button at the top right, then Missions, starts a mission.
+- GRAVE TENANT: touch New tenant, walk to one of the doors in the hall and touch the hand button. The large button attacks.
 - PALEWICK: move the stick to New story and touch A.
-- Playing online is optional. Touch Online on the first screen, or Play with friends in PALEWICK's menu. One player gets a short code, the other types it in. Everything else can be played alone.
-- Friends: with an account, touch Friends on the first screen to add somebody by username, see who is online and invite them. Touch a friend to remove, block or report them.
-- The Lamphouse is the first place in ASHEN MERIDIAN. Players who are there at the same time see each other. Walk up to somebody and touch the hand button to see their equipment, add, invite, trade items earned in the game, hide or report. A statue shows the strongest player. Both can be switched off in the settings.
-- Game controllers are supported but not needed.
+- Playing online is optional. Touch Online on the first screen, or Play with friends in PALEWICK's menu. One player gets a short code, the other types it in.
+- Friends: with an account, touch Friends on the first screen to add somebody by username, see who is online and invite them. Touch a friend to block or report them.
+- The Lamphouse is the first place in ASHEN MERIDIAN. Players who are there at the same time see each other. Walk up to somebody and touch the hand button to see their equipment, add, invite, trade items earned in the game, hide or report. A statue shows the strongest player. Both can be switched off.
 - An account is optional. It brings a player's progress to their other devices and is needed for friends. The password needs 10 or more characters. To delete it, touch Account, then Delete my account, twice.
 
 4. EXTERNAL SERVICES
@@ -27,7 +28,7 @@ The only text other people can see is a player name of up to 20 letters, shown t
 The app works the same everywhere and is offered in the United States only. It is in English.
 
 6. INDUSTRY AND THIRD-PARTY MATERIAL
-Not a regulated industry. The names, stories, characters, levels, art, music and code of both games belong to Alier Vega-Morales. Parts by others are used under open licences that allow it: three.js, three-mesh-bvh and PeerJS (MIT), three fonts (SIL Open Font License), a small font (BSD) and one photograph (CC0). Licences: About in the app.
+The names, stories, characters, levels, art, music and code of all three games belong to Alier Vega-Morales. Parts by others are used under open licences that allow it: three.js, three-mesh-bvh and PeerJS (MIT), several fonts (SIL Open Font License), a small font (BSD) and one photograph (CC0). Licences: About in the app.
 
 7. IN-APP PURCHASE
 There is nothing to buy. "Glass", "medals" and the two daily crates are earned only by playing.
