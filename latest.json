@@ -1,6 +1,6 @@
 {
- "version": "5.19.0",
- "notes": "- PALEWICK plays online between every device: Windows, browsers, phones, tablets and the iPhone app, up to four people in one world.\n- The iPhone app has friends: add them by username, see who is online, and invite each other into a game. Friends on a computer show up there too.\n- ASHEN MERIDIAN: other players and enemies move smoothly online, also on a shaky connection. Nobody bounces up and down any more.\n- ASHEN MERIDIAN: invite your friends right from its Players page.\n",
+ "version": "5.19.0.1",
+ "notes": "",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "5e7495c2e417436028e69b240a63097b82330e66ddcd7f1164fc7070b166d9d9",
-   "size": 30323,
-   "packed": 9262
+   "sha256": "c0ac0461069089f961aa19b3c6cff3289b69246eab51a872dd81c161960ebf6a",
+   "size": 30325,
+   "packed": 9264
   },
   {
    "path": "source/native.go",
@@ -1660,9 +1660,9 @@
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "370a63cf79b9b623270995d4a65323d29af4f35da729fb85f80e02fda2f4232b",
-   "size": 43544,
-   "packed": 16039
+   "sha256": "80b93c5913927b0f796a68bd3089544614a51efc9fd77d071326292671dd7b04",
+   "size": 43551,
+   "packed": 16041
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1714,9 +1714,9 @@
   },
   {
    "path": "source/originals/ashen/src/touch.js",
-   "sha256": "4fbbfe2fe21906c9bed355261592c2215907ae7da7d571d8f22bb77539965bf4",
-   "size": 12345,
-   "packed": 4914
+   "sha256": "34e1281af6f506345dfdbc6a3af12000c9c68f9532afa32a967d671dfb6c3fb1",
+   "size": 13847,
+   "packed": 5442
   },
   {
    "path": "source/originals/ashen/src/track.js",
@@ -1726,9 +1726,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "8a874a6b4cf1a9a0736c837e3f0e6ce4cea28403c93df622abaab824ba35b9e2",
-   "size": 42462,
-   "packed": 13952
+   "sha256": "ebe72b6d9f6c9bdbd62bb688301f4385bbc634cc372b9a7813ddbf4226390209",
+   "size": 42977,
+   "packed": 14106
   },
   {
    "path": "source/originals/ashen/src/view.js",
@@ -2860,9 +2860,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "9f77e3c8637bbe490d19abb29510bff6a4a032e636beaa826ce83150912018b0",
-   "size": 41246208,
-   "packed": 31858646
+   "sha256": "0b26594fb8c9a3fe5ab398170ea8bc31bd7eeabdcd1a5dc23179f7100bb71a3f",
+   "size": 41247232,
+   "packed": 31859233
   }
  ]
 }
