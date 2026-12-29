@@ -12,11 +12,9 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": true,
- "check": false,
- "prepare": true,
- "recall": true,
- "text": {
-  "• Three characters of your own, three classes, twelve kinds of guns, and 23 sets of armor in any color": "• Three characters of your own, three classes, twelve kinds of guns, and 27 sets of armor in any color\n• Two daily missions with a crate each, earned only by playing"
- }
+ "submit": false,
+ "check": true,
+ "prepare": false,
+ "recall": false,
+ "text": {}
 }
