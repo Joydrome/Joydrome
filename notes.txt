@@ -1,5 +1,9 @@
 1. SCREEN RECORDING
-A recording made on a physical iPhone is attached to our reply in App Store Connect. It shows creating an account, signing in and deleting the account. There is no paid content and no chat.
+We are not able to attach a screen recording with this submission. The developer has used this version on a physical iPhone through TestFlight, signed in to an account there and found the saved ASHEN MERIDIAN progress. You can go through the steps you asked about in about two minutes:
+- Open the app. It starts on the list of games. There is no paid content.
+- Touch Sign in, then Create account. Choose any username and password; no email is needed.
+- Touch Play under a game to play it.
+- Touch Account to sign out and in again, or to delete the account (Delete my account, twice).
 
 2. PURPOSE AND AUDIENCE
 Joydrome is a small collection of original games made by one independent developer, Alier Vega-Morales. It is for players who like action and survival games and want complete games without ads or purchases.
