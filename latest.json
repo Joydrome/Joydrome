@@ -1,6 +1,6 @@
 {
- "version": "5.22.0.4",
- "notes": "",
+ "version": "5.23.0",
+ "notes": "- ASHEN MERIDIAN: looks lie over your armor now. Your gear always shows the armor you really wear, and a look can be locked so it stays when you change armor.\n- ASHEN MERIDIAN: color and paint belong to one look alone. Every look remembers its own.\n- ASHEN MERIDIAN: sixteen looks that no armor has. Some cost glass or medals, some come with your level, and some have to be earned. One is only for those who have stood on the stone as champion.\n- ASHEN MERIDIAN: whoever signs in at a second controller plays with their own characters, and keeps what they earn.\n",
  "files": [
   {
    "path": "engine/corehost.exe",
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "f4850caac39e3023f984030499d40962f386dfeac05f5999d247f7776355d11c",
-   "size": 30430,
-   "packed": 9299
+   "sha256": "774716f2b40b8fbb84ab1a6dc1fe50a8187a7d7967cdc65018a012472c439d4c",
+   "size": 30428,
+   "packed": 9298
   },
   {
    "path": "source/native.go",
@@ -1570,9 +1570,9 @@
   },
   {
    "path": "source/originals/ashen/src/armor.js",
-   "sha256": "559c7f8bddd071b419c982b616767ccffa01527992ed3f34f5a677e64bc376f4",
-   "size": 72084,
-   "packed": 17111
+   "sha256": "42fd0fbe7b2f63345e38fad09fdad2f68df14c059ae8dd6277f08a61086b3b9b",
+   "size": 72214,
+   "packed": 17187
   },
   {
    "path": "source/originals/ashen/src/armview.js",
@@ -1600,9 +1600,9 @@
   },
   {
    "path": "source/originals/ashen/src/champ.js",
-   "sha256": "24c68c2dc22cfb0529d6fe8497da2e659f70d24277e6d2b4c0f7fc74333e2c71",
-   "size": 8350,
-   "packed": 3725
+   "sha256": "2bda2f67ab0b63034b4c0f5532761ab9082595680fce45ae36d104e0ce6eb62c",
+   "size": 8493,
+   "packed": 3786
   },
   {
    "path": "source/originals/ashen/src/citadel.js",
@@ -1642,9 +1642,9 @@
   },
   {
    "path": "source/originals/ashen/src/gear.js",
-   "sha256": "be0a648fc57a24974f16b4e6598144f85c866e5280ac1a6a47141c19aeb56e14",
-   "size": 18384,
-   "packed": 7148
+   "sha256": "253f7654397ebb22a21a89fba2cb90705648f9d228e859a7a0807ed5847b1062",
+   "size": 19284,
+   "packed": 7437
   },
   {
    "path": "source/originals/ashen/src/guns.js",
@@ -1683,16 +1683,22 @@
    "packed": 3684
   },
   {
+   "path": "source/originals/ashen/src/looks.js",
+   "sha256": "ff0c462b64db26194498394c0d92bad6e8771d025775b7117965bf1ba7a9cb0d",
+   "size": 4797,
+   "packed": 2119
+  },
+  {
    "path": "source/originals/ashen/src/lookset.js",
-   "sha256": "2d71beabfc2d6b82ae9149d198d1007a1e4ee254963b243630d785917eaa5733",
-   "size": 50941,
-   "packed": 12239
+   "sha256": "579086300f3953f5d7fbe5e8797abacd9ef8e4d06ff80e69d4b2ef195046c734",
+   "size": 50949,
+   "packed": 12244
   },
   {
    "path": "source/originals/ashen/src/main.js",
-   "sha256": "21fa09c1a17b8721b1f39f1a8061f7ac684cfc6efc1efaa0bd468fa678f8384a",
-   "size": 56697,
-   "packed": 20383
+   "sha256": "e7e29532cc29047f146bafdcfca98923daa2836a61c20d7dde6edba6a9b2615f",
+   "size": 58428,
+   "packed": 20989
   },
   {
    "path": "source/originals/ashen/src/maps.js",
@@ -1750,9 +1756,9 @@
   },
   {
    "path": "source/originals/ashen/src/style.css",
-   "sha256": "33a83996ececf908894c61968e5858671fc20ef4bca994eb1193a6a9db7f6c0d",
-   "size": 34710,
-   "packed": 8822
+   "sha256": "75da479f7b10bc9178e2e0cd50e630a8814511ef6fe80529dd8342c7075c60b2",
+   "size": 36064,
+   "packed": 9131
   },
   {
    "path": "source/originals/ashen/src/touch.js",
@@ -1768,9 +1774,9 @@
   },
   {
    "path": "source/originals/ashen/src/ui.js",
-   "sha256": "c73efafa2d4e450d31c58114802a7c7d4a58b9ec9b43b20d358da634ab69eef7",
-   "size": 64974,
-   "packed": 20679
+   "sha256": "42a71a6bb9d19a85cac1eb59e25e55e0fa32969c225a96ac152af6eda408446c",
+   "size": 70195,
+   "packed": 22163
   },
   {
    "path": "source/originals/ashen/src/vault.js",
@@ -2674,9 +2680,9 @@
   },
   {
    "path": "source/web/news.js",
-   "sha256": "1f37f3055fa6399d4b725086d66a3f951d086f8b83f18e7a53f46240af46f3fa",
-   "size": 32946,
-   "packed": 11151
+   "sha256": "f3352aa1cc915d68951599f964c2d02b66fd2645c4d780918091d5f523572875",
+   "size": 33985,
+   "packed": 11426
   },
   {
    "path": "source/web/notes.js",
@@ -2908,9 +2914,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "e98243154a98e3ff531b09b44adc891696c334c093d53696ae02a7bf1d1f9116",
-   "size": 41427456,
-   "packed": 31915138
+   "sha256": "5417a7424e44dec307708d17fbae260ee617dbc3101262e874a2e454eb029f78",
+   "size": 41473024,
+   "packed": 31929701
   }
  ]
 }
