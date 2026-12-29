@@ -13,6 +13,6 @@
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
  "submit": false,
- "check": false,
- "prepare": true
+ "check": true,
+ "prepare": false
 }
