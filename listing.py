@@ -24,6 +24,8 @@ if S.get('recall'):
         if L: break
         time.sleep(30)
     if not L: print('builds', [(b['attributes']['version'], b['attributes']['processingState'], b['attributes']['uploadedDate']) for b in api('GET', f"/v1/builds?filter[app]={APP}&limit=4&sort=-uploadedDate")['data']])
+    if not L:
+        for u in (api('GET', f'/v1/apps/{APP}/buildUploads?limit=4&sort=-uploadedDate') or {}).get('data', []): print('upload', json.dumps(u['attributes'])[:900])
     if not L: raise SystemExit('the build of ' + S['version'] + ' is not ready; nothing was taken back')
     for o in api('GET', f'/v1/reviewSubmissions?filter[app]={APP}&filter[platform]=IOS&filter[state]=WAITING_FOR_REVIEW')['data']: r = api('PATCH', f"/v1/reviewSubmissions/{o['id']}", {'data': {'type': 'reviewSubmissions', 'id': o['id'], 'attributes': {'canceled': True}}}); print('taken back' if r else 'NOT taken back')
     for _ in range(20):
