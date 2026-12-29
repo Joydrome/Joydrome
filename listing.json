@@ -12,9 +12,10 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false,
- "check": true,
- "prepare": false,
- "recall": false,
- "text": {}
+ "submit": true,
+ "check": false,
+ "prepare": true,
+ "recall": true,
+ "text": {},
+ "least": 1010
 }

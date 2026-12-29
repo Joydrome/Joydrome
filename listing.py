@@ -20,7 +20,7 @@ if S.get('check'): # only looks: does the key work, is it the new one, may it si
 # Takes back a version that still waits, so a newer one can take its place. Only when the newer build is there.
 if S.get('recall'):
     for _ in range(16):
-        L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&limit=5")['data'] if b['attributes']['processingState'] == 'VALID']
+        L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&limit=20")['data'] if b['attributes']['processingState'] == 'VALID' and int(b['attributes']['version']) >= S.get('least', 0)]
         if L: break
         time.sleep(30)
     if not L: raise SystemExit('the build of ' + S['version'] + ' is not ready; nothing was taken back')
