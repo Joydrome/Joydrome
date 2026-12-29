@@ -1,5 +1,5 @@
 {
- "version": "5.22.0.3",
+ "version": "5.22.0.4",
  "notes": "",
  "files": [
   {
@@ -1522,9 +1522,9 @@
   },
   {
    "path": "source/main.go",
-   "sha256": "741d5e297d5b939c6c1d404d0c15021aa9557d102383d52ad7e39170379b2e84",
+   "sha256": "f4850caac39e3023f984030499d40962f386dfeac05f5999d247f7776355d11c",
    "size": 30430,
-   "packed": 9300
+   "packed": 9299
   },
   {
    "path": "source/native.go",
@@ -1681,6 +1681,12 @@
    "sha256": "a8fc5a54ac927d4b24cf06af79a435c40abed7bf38c47415dedb718874db3f01",
    "size": 9475,
    "packed": 3684
+  },
+  {
+   "path": "source/originals/ashen/src/lookset.js",
+   "sha256": "2d71beabfc2d6b82ae9149d198d1007a1e4ee254963b243630d785917eaa5733",
+   "size": 50941,
+   "packed": 12239
   },
   {
    "path": "source/originals/ashen/src/main.js",
@@ -1840,21 +1846,21 @@
   },
   {
    "path": "source/originals/games/palewick/play/lock.js",
-   "sha256": "2518082ad65e22fa6618a640f2e62685d5b6c293de8da2f40b9c7bfeda36e912",
-   "size": 9659,
-   "packed": 3559
+   "sha256": "ce20bc393e14d06c57c8ec6cff4f278de4116e51e3aeb6ddf2e90a2d0a6eb107",
+   "size": 10693,
+   "packed": 3922
   },
   {
    "path": "source/originals/games/palewick/play/pale.js",
-   "sha256": "36f2e280ce288aeffbe00b4051fbfe2a41742646708882c4f53aa02146b3aa91",
-   "size": 16321,
-   "packed": 6636
+   "sha256": "cd7cfc658673621fe30fa9297cb65af3a4a813105afb2a76a8522e97f25b879a",
+   "size": 18793,
+   "packed": 7556
   },
   {
    "path": "source/originals/games/palewick/play/palewick.wasm",
-   "sha256": "c1454b1dd0b9c058a8530f8cb124e088a7349befadb918d764f0f85a7cc22bfe",
-   "size": 429196,
-   "packed": 187545
+   "sha256": "8720e2f7614b99ac332a301d1b212aad3da36378f330f566611558c108a6f5a8",
+   "size": 429268,
+   "packed": 187639
   },
   {
    "path": "source/originals/games/palewick/play/speaker.js",
@@ -1942,9 +1948,9 @@
   },
   {
    "path": "source/originals/palewick/main.c",
-   "sha256": "af704528b964883f14546c208916e9d5658d842c3a918551af2b342192b0a36b",
-   "size": 39638,
-   "packed": 13661
+   "sha256": "acda43374c0bd1b564c4145233637eec1c135b11ec5c7cfb5da2d7c02e3d0881",
+   "size": 39697,
+   "packed": 13686
   },
   {
    "path": "source/originals/palewick/perks.h",
@@ -1954,9 +1960,9 @@
   },
   {
    "path": "source/originals/palewick/plat.h",
-   "sha256": "a6286da0d31652d5d3d234d9b76f82da6ae8b9faa9db93885fb3d7a6157a3299",
-   "size": 1915,
-   "packed": 995
+   "sha256": "88fedfa2cfbb48a43cfc7d46ba6dfb5a96cdf9742df47b8b8202f112f6d398f1",
+   "size": 2036,
+   "packed": 1059
   },
   {
    "path": "source/originals/palewick/plat_pc.c",
@@ -1972,15 +1978,15 @@
   },
   {
    "path": "source/originals/palewick/plat_web.c",
-   "sha256": "b655329fd021f12bdeb91e0eb18f3344cc8a26d07e14018dac48fd485b13886e",
-   "size": 10458,
-   "packed": 3967
+   "sha256": "e816dc01927f08170caa9ab9a2c5bc09f58eacec0695e7aa987269ce5e285f27",
+   "size": 10576,
+   "packed": 4014
   },
   {
    "path": "source/originals/palewick/player.c",
-   "sha256": "7d82bb439beea40962d80307089509cb7505378babe2e37a28d1374bc188d8ab",
-   "size": 32722,
-   "packed": 10808
+   "sha256": "7440db4c54fadfa2ce6d94f93ba0d027cbe0bef0fff68b12f1d2797968017de7",
+   "size": 32745,
+   "packed": 10821
   },
   {
    "path": "source/originals/palewick/save.c",
@@ -2026,15 +2032,15 @@
   },
   {
    "path": "source/originals/palewick/web/lock.js",
-   "sha256": "2518082ad65e22fa6618a640f2e62685d5b6c293de8da2f40b9c7bfeda36e912",
-   "size": 9659,
-   "packed": 3559
+   "sha256": "ce20bc393e14d06c57c8ec6cff4f278de4116e51e3aeb6ddf2e90a2d0a6eb107",
+   "size": 10693,
+   "packed": 3922
   },
   {
    "path": "source/originals/palewick/web/pale.js",
-   "sha256": "36f2e280ce288aeffbe00b4051fbfe2a41742646708882c4f53aa02146b3aa91",
-   "size": 16321,
-   "packed": 6636
+   "sha256": "cd7cfc658673621fe30fa9297cb65af3a4a813105afb2a76a8522e97f25b879a",
+   "size": 18793,
+   "packed": 7556
   },
   {
    "path": "source/originals/palewick/web/speaker.js",
@@ -2902,9 +2908,9 @@
   },
   {
    "path": "Joydrome.exe",
-   "sha256": "3a141ff47f20b961ea00b4a790258021d4a623eccebeee55457c926f74948040",
-   "size": 41423872,
-   "packed": 31913476
+   "sha256": "e98243154a98e3ff531b09b44adc891696c334c093d53696ae02a7bf1d1f9116",
+   "size": 41427456,
+   "packed": 31915138
   }
  ]
 }
