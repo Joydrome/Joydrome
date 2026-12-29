@@ -17,5 +17,6 @@
  "prepare": true,
  "recall": true,
  "text": {},
- "least": 1010
+ "least": 1010,
+ "tries": 2
 }

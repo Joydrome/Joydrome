@@ -19,10 +19,11 @@ if S.get('check'): # only looks: does the key work, is it the new one, may it si
     raise SystemExit(0)
 # Takes back a version that still waits, so a newer one can take its place. Only when the newer build is there.
 if S.get('recall'):
-    for _ in range(16):
+    for _ in range(S.get('tries', 16)):
         L = [b for b in api('GET', f"/v1/builds?filter[app]={APP}&filter[preReleaseVersion.version]={S['version']}&limit=20")['data'] if b['attributes']['processingState'] == 'VALID' and int(b['attributes']['version']) >= S.get('least', 0)]
         if L: break
         time.sleep(30)
+    if not L: print('builds', [(b['attributes']['version'], b['attributes']['processingState'], b['attributes']['uploadedDate']) for b in api('GET', f"/v1/builds?filter[app]={APP}&limit=4&sort=-uploadedDate")['data']])
     if not L: raise SystemExit('the build of ' + S['version'] + ' is not ready; nothing was taken back')
     for o in api('GET', f'/v1/reviewSubmissions?filter[app]={APP}&filter[platform]=IOS&filter[state]=WAITING_FOR_REVIEW')['data']: r = api('PATCH', f"/v1/reviewSubmissions/{o['id']}", {'data': {'type': 'reviewSubmissions', 'id': o['id'], 'attributes': {'canceled': True}}}); print('taken back' if r else 'NOT taken back')
     for _ in range(20):
