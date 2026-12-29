@@ -12,8 +12,11 @@
   "advertising": false
  },
  "rights": "USES_THIRD_PARTY_CONTENT",
- "submit": false,
+ "submit": true,
  "check": false,
  "prepare": true,
- "recall": true
+ "recall": false,
+ "text": {
+  "\u2022 Give a friend your code, or find a match": "\u2022 Give a friend your code, or find a match\n\u2022 Add friends, see who is online and invite them\n\u2022 Meet other players in ASHEN MERIDIAN's Lamphouse, and trade weapons, armor and paint"
+ }
 }

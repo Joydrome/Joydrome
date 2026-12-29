@@ -44,6 +44,9 @@ if have != 200: # Apple wants every country named, with yes or no
 if 'rights' in S: patch('apps', APP, {'contentRightsDeclaration': S['rights']}, 'content rights ' + S['rights'])
 loc = api('GET', f"/v1/appStoreVersions/{v['id']}/appStoreVersionLocalizations")['data'][0]
 print('text on the page:', json.dumps({k: x for k, x in loc['attributes'].items() if k in ('description', 'keywords', 'promotionalText', 'whatsNew', 'supportUrl')}, indent=1))
+D = loc['attributes']['description']; N = S.get('text') or {}
+for x, y in N.items(): D = D if y in D else D.replace(x, y)
+if D != loc['attributes']['description']: patch('appStoreVersionLocalizations', loc['id'], {'description': D}, 'description')
 sets = {s['attributes']['screenshotDisplayType']: s['id'] for s in api('GET', f"/v1/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets")['data']}
 for kind, typ in (('iphone', 'APP_IPHONE_67'), ('ipad', 'APP_IPAD_PRO_3GEN_129')):
     files = sorted(glob.glob(f'shots/{kind}-*.jpg'));
