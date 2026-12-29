@@ -30,4 +30,4 @@ The app works the same everywhere and is offered in the United States only. It i
 Not a regulated industry. The names, stories, characters, levels, art, music and code of both games belong to Alier Vega-Morales. Parts by others are used under open licences that allow it: three.js, three-mesh-bvh and PeerJS (MIT), three fonts (SIL Open Font License), a small font (BSD) and one photograph (CC0). Licences: About in the app.
 
 7. IN-APP PURCHASE
-There is nothing to buy. "Glass" and "medals" are earned only by playing.
+There is nothing to buy. "Glass", "medals" and the two daily crates are earned only by playing.
