@@ -24,7 +24,7 @@ const line = (t, n, f, go) => h("button", { class: go && "go", onclick: f }, h("
 
 /* ---------- the first screen ---------- */
 function home() {
-  $("#me").textContent = A.name || "Your name"; $("#acc").textContent = Acct.me ? "Account" : "Sign in"; $("#doors").replaceChildren(...GAMES.map((g) => h("section", { class: "door", "aria-label": g.title }, h("img", { src: `games/${g.slug}/cover.jpg`, alt: g.title, style: `object-position:${g.at || "50% 50%"}` }),
+  $("#me").textContent = A.name || "Your name"; $("#acc").textContent = Acct.me ? "Account" : "Sign in"; $("#doors").replaceChildren(...GAMES.map((g) => h("section", { class: "door", "aria-label": g.title }, h("img", { class: "back", src: `games/${g.slug}/cover.jpg`, alt: "" }), h("img", { src: `games/${g.slug}/cover.jpg`, alt: g.title, style: `object-position:${g.at || "50% 50%"}` }),
     h("div", {}, h("p", {}, g.tagline), h("div", { class: "row" }, h("button", { class: "go", onclick: () => play(g) }, "Play"), h("button", { onclick: () => online(g) }, "Online"), h("button", { onclick: () => controls(g) }, "Controls"))))));
 }
 function controls(g) { sheet((s) => [h("h2", {}, g.title), h("p", {}, g.about), h("p", {}, g.players), h("h3", {}, "On the screen"), h("p", {}, g.touch), h("h3", {}, "With a controller"), h("dl", {}, g.controls.map(([a, b]) => [h("dt", {}, a), h("dd", {}, b)])), h("p", { class: "legal" }, g.rights), h("div", { class: "list" }, line("Done", "", () => s.close(), true))]); }

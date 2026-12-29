@@ -5,7 +5,7 @@ const join = (...a) => { const out = new Uint8Array(a.reduce((n, x) => n + x.len
 async function pipe(b, s) { return new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(s)).arrayBuffer()); }
 const pack = (b) => pipe(b, new CompressionStream("gzip")), unpack = (b) => pipe(b, new DecompressionStream("gzip"));
 const A = { name: "" }, prefs = {}, layers = [], seatsHere = () => ({ length: (now && now.game && now.game.players) || 1 });
-const VERSION = "5.23.0", SITE = "https://joydrome.github.io/Joydrome/", S = { version: VERSION };
+const VERSION = "5.24.0.1", SITE = "https://joydrome.github.io/Joydrome/", S = { version: VERSION };
 const CODE_LETTERS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // none that look alike
 const OPEN = 30; // how many public rooms a game can have at once
 function peerOptions() {

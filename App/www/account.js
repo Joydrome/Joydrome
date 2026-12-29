@@ -4,7 +4,7 @@
 
 /* ---------- the saves, as every other Joydrome knows them ---------- */
 const CARD = "saves/ps1/PCSX-ReARMed/palewick_576cba.srm"; // PALEWICK keeps a memory card, 1024 pieces of 128 bytes
-const HEROES = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => [`ashen-hero${i}`, `saves/web/ashen/hero${i}.json`]), SAVES = [...HEROES, ["palewick-card", CARD]], titleOf = (k) => (k.startsWith("ashen") ? ((n) => "ASHEN MERIDIAN" + (n % 4 ? ", player " + (n % 4 + 1) : "") + (n > 3 ? ", character " + ((n >> 2) + 1) : ""))(+k.replace(/\D+/g, "")) : "PALEWICK");
+const HEROES = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => [`ashen-hero${i}`, `saves/web/ashen/hero${i}.json`]), LIVES = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => [`tenant-life${i}`, `saves/web/tenant/life${i}.json`]), SAVES = [...HEROES, ...LIVES, ["palewick-card", CARD]], titleOf = (k) => (k.startsWith("tenant") ? ((n) => "GRAVE TENANT" + (n > 2 ? ", player " + (Math.floor(n / 3) + 1) : "") + (n % 3 ? ", tenant " + ((n % 3) + 1) : ""))(+k.replace(/\D+/g, "")) : k.startsWith("ashen") ? ((n) => "ASHEN MERIDIAN" + (n % 4 ? ", player " + (n % 4 + 1) : "") + (n > 3 ? ", character " + ((n >> 2) + 1) : ""))(+k.replace(/\D+/g, "")) : "PALEWICK");
 const blank = (n) => { const b = new Uint8Array(128); if (n === 0) { b[0] = 77; b[1] = 67; b[127] = 14; } else if (n < 16) { b[0] = 0xA0; b[8] = b[9] = 255; b[127] = 0xA0; } return b; };
 const enc64 = (u) => btoa(String.fromCharCode(...u)), dec64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 function toBytes(k, s) { if (k !== "palewick-card") return Acct.utf(s); const o = JSON.parse(s), out = new Uint8Array(131072); for (let i = 0; i < 1024; i++) out.set(o[i] ? dec64(o[i]) : blank(i), i * 128); return out; }

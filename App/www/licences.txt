@@ -83,7 +83,7 @@ CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
 ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
 POSSIBILITY OF SUCH DAMAGE.
 
-The letters Figtree (Copyright 2022 The Figtree Project Authors, https://github.com/erikdkennedy/figtree), Saira (Copyright 2020 The Saira Project Authors, https://github.com/Omnibus-Type/Saira) and IM FELL Double Pica SC (Copyright (c) 2010 Igino Marini) are used under this licence:
+The letters Figtree (Copyright 2022 The Figtree Project Authors, https://github.com/erikdkennedy/figtree), Saira (Copyright 2020 The Saira Project Authors, https://github.com/Omnibus-Type/Saira) IM FELL Double Pica SC, IM FELL English and IM FELL English SC (Copyright (c) 2010 Igino Marini) and Alegreya Sans (Copyright 2013 The Alegreya Sans Project Authors, https://github.com/huertatipografica/Alegreya-Sans) are used under this licence:
 
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------
